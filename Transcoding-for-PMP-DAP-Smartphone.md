@@ -12,9 +12,9 @@ The intended purpose is that you can easily copy all the generated output folder
 ## How to:
 
 1. Ensure FFMPEG is avaliable.
- - For Windows, download ffmpeg from https://ffmpeg.org/ and place 'ffmpeg.exe' in encoder directory. To find this folder press F9 while the Tauon Music Box window is focused.
- - For Linux, install ffmpeg using your distro's package manager.
- - If you need MP3 output, repeat above steps for LAME (lame.exe). For Windows you may find lame.exe on the internet. For Linux consult your package manager.
+     - For Windows, download ffmpeg from https://ffmpeg.org/ and place 'ffmpeg.exe' in encoder directory. To find this folder press F9 while the Tauon Music Box window is focused.
+     - For Linux, install ffmpeg using your distro's package manager.
+     - If you need MP3 output, repeat above steps for LAME (lame.exe). For Windows you may find lame.exe on the internet. For Linux consult your package manager.
 
 2. Set **codec** and **bitrate** settings in `MENU -> SETTINGS...-> TRANSCODE`
      - 64Kbps OPUS provides decent sound quality with small file size, but not many players are compatible with it.
