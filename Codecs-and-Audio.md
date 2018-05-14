@@ -16,7 +16,7 @@
 | OGG | Y        | Y        |         |
 | OPUS| Y        | Y        |         |
 | WMA | Windows  | Windows  |         |
-| WAV | Y        |          |         |
+| WAV | Y        | N/A      | N/A     |
 | MPC |          |          |         |
 | AIFF|          |          |         |
 | CD  |          |          |         |
