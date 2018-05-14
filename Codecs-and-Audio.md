@@ -1,7 +1,7 @@
 ### Technical
 
-- Uses the proprietary BASS Audio Library for audio processing and output
-- Output audio sample-rate is fixed to 48000 hz
+- Tauon Music Box uses the proprietary BASS Audio Library for audio processing and output
+- Output audio sample-rate is re-sampled to 48000 hz
 
 ### Codec and tag support
 
@@ -23,4 +23,4 @@
 | MOD |          |          |         |
 
 
-Only standard tags for a particual codec are supported. i.e Ape tags in MP3 files are not supported.
+Only standard tags for a particular codec are supported. i.e Ape tags in MP3 files are not supported.
