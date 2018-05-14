@@ -41,7 +41,7 @@ For best experience you should have an organized and structured music library, i
 
 #### Extra UI Functions
 
-   ![Screenshot - Panel](https://user-images.githubusercontent.com/17271572/39978580-7c4fdb36-5795-11e8-9ebe-d95a39f5d29c.png)
+   ![Screenshot - Panel](https://user-images.githubusercontent.com/17271572/39978934-700b390e-5797-11e8-82bc-0576072c5f4f.png)
 
 
 #### Playlist Scrolling
