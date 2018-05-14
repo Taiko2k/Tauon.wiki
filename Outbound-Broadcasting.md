@@ -1,10 +1,8 @@
-### Outbound Streaming / Broadcasting
+**To begin**: 
 
-To begin: 
+ - From player top bar click MENU and select `Start Broadcast` 
 
- - From player top bar click **MENU** and select **'Start Broadcast'**. 
-
-You should then see a blue highlight that shows the currently streaming track. You can right click a track and select **'Broadcast This'** to stream a track immediately.
+You should then see a blue highlight that shows the currently streaming track. You can right click a track and select `Broadcast This` to stream a track immediately.
 
 The raw stream can be reached at http://localhost:8000. 
 
