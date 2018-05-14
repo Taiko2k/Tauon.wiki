@@ -29,15 +29,6 @@ For best experience you should have an organized and structured music library, i
 
  - With shuffle mode on, **Back** plays songs from playback history.
 
-### Extra functions:
-
- - **Radio Random**: Plays a random track with a random starting time.
-
- > Useful for helping discover songs you may have previously disregarded
-
- - **Revert**: Resumes from the previous position of the previous track played.
-
- > Useful if you accidentally change track and want to return immediately back where you left off on the pervious track
 
 ### Extra UI Functions
 
@@ -70,3 +61,13 @@ For best experience you should have an organized and structured music library, i
  - Single tracks can be repositioned within a playlist by holding shift while dragging.
  - To move a block selection, click and drag.
  - To make a selection, click the first track, then hold shift and click the last track. Alternatively just click a block title to select that block.
+
+### Extra functions:
+
+ - **Radio Random**: Plays a random track with a random starting time.
+
+ > Useful for helping discover songs you may have previously disregarded
+
+ - **Revert**: Resumes from the previous position of the previous track played.
+
+ > Useful if you accidentally change track and want to return immediately back where you left off on the pervious track
