@@ -1,35 +1,35 @@
-#### Preface
+### Preface
 
-This music player is based around disposable playlists and the assumption that **folders are albums**.
+Tauon Music Box is a music player based around disposable playlists and the assumption that **folders are albums**.
 
 While playlists can be used as traditional *playlists*. They are also intended to function as a kind of *workspace* or to keep different libraries separate.
 
 For best experience you should have an organized and structured music library, ideally with each album in its own folder.
 
->**Suggestion:** If you have a large and varied music library, try keeping albums in respective folders based on genre in order to keep similar albums together.
+> **Suggestion:** If you have a large and varied music library, try keeping albums in respective folders based on genre in order to keep similar albums together.
 
-#### Importing Music
+### Importing Music
 
  - Drag and drop files and folders from your file manager. Tracks will be added to the currently open playlist.
 
   > **Tip:** Try importing all your music to a single playlist to get started
 
- > If you need to update / re-scan, just clear playlist and re-import. It should be faster the second time.
+  > **Tip:** If you need to update, just clear playlist and re-import. It should be faster the second time.
 
-#### Playback
+### Playback
 
  - Double click a track to start playing
  - Right click the play button to **show / jump** to the currently playing track.
 
  > **Feature:** If there is a matching track in the currently viewed playlist, it will be jumped to and will be set to be the playing track.
 
-#### Track Navigation
+### Track Navigation
 
  - **Forward** and **Back** buttons play the next and previous tracks as they appear in the playlist.
 
  - With shuffle mode on, **Back** plays songs from playback history.
 
-##### Extra functions:
+### Extra functions:
 
  - **Radio Random**: Plays a random track with a random starting time.
 
@@ -39,12 +39,12 @@ For best experience you should have an organized and structured music library, i
 
  > Useful if you accidentally change track and want to return immediately back where you left off on the pervious track
 
-#### Extra UI Functions
+### Extra UI Functions
 
    ![Screenshot - Panel](https://user-images.githubusercontent.com/17271572/39978934-700b390e-5797-11e8-82bc-0576072c5f4f.png)
 
 
-#### Playlist Scrolling
+### Playlist Scrolling
 
  - The playlist scroll bar is to the **left** of the playlist, hidden until moused over.
  - Click above or below the scroll bar to scroll quickly in that direction.
@@ -52,23 +52,19 @@ For best experience you should have an organized and structured music library, i
 
 > **Feature:** Each playlist remembers its position individually
 
-#### Gallery View
+### Gallery View
 
  - To enter gallery view, click **MENU** then click the second icon from top **or** press mouse button 4 *(if you have a 5 button mouse).*
  - Clicking an album picture plays the album.
  - Right clicking an album shows its position in the playlist on the left.
  - To select an album using the keyboard only: Press tab to toggle keyboard control mode.
 
-
-
-#### Moving Playlist Tabs
+### Moving Playlist Tabs
 
  - Playlist tabs can be rearranged by dragging them onto one another.
  - If shift is held when dragging, the playlist will be merged and appended.
 
-
-
-#### Moving Tracks
+### Moving Tracks
 
  - A single track can be quickly copied to the end of another playlist by dragging it onto a playlist's tab.
  - Single tracks can be repositioned within a playlist by holding shift while dragging.
