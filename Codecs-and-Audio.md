@@ -15,7 +15,7 @@
 | M4A | Y        | Y        | Y       |
 | OGG | Y        | Y        |         |
 | OPUS| Y        | Y        |         |
-| WMA | Windows  | Windows  |         |
+| WMA |   |    |         |
 | WAV | Y        | N/A      | N/A     |
 | MPC |          |          |         |
 | AIFF|          |          |         |
