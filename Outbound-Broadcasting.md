@@ -8,7 +8,7 @@ The raw stream can be reached at http://localhost:8000.
 
 > **Hint:** You can connect by opening the link in a media player or web browser (tends to be a little bit unreliable with some browsers, try refreshing the page if playback stalls).
 
-Title and Album art is avaliable at http://localhost:7590/radio/  provided you have enabled the web server option (Restart required when enabling)
+Title and Album art is avaliable at http://localhost:7590/radio/  provided you have enabled the web server option
 
 > __Note__: The codec used is OGG. Bit-rate can be set in 'config.txt'. Higher bit-rates may help reduce latency. Lower bit-rates will conserve bandwidth at cost of audio quality.
 
