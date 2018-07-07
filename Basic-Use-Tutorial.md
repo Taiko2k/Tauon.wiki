@@ -10,7 +10,7 @@ For best experience you should have an organized and structured music library, i
 
 ### Importing Music
 
- - Drag and drop files and folders from your file manager. Tracks will be added to the currently open playlist.
+ - Drag and drop files and folders from your file manager to anywhere in the window. Tracks will be added to the currently open playlist.
 
   > **Tip:** Try importing all your music to a single playlist to get started
 
