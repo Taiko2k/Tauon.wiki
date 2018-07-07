@@ -2,7 +2,7 @@
 
 Tauon Music Box is a music player based around disposable playlists and the assumption that **folders are albums**.
 
-While playlists can be used as traditional *playlists*. They are also intended to function as a kind of *workspace* or to keep different libraries separate.
+While playlists can be used as traditional *playlists*. They are also intended to function as a kind of workspace.
 
 For best experience you should have an organized and structured music library, ideally with each album in its own folder.
 
