@@ -1,10 +1,22 @@
 **Q: Is the application lightweight?**
 
-Depends on what you mean by that. A design goal of Tauon Music Box to provide a smooth user experience. In terms of optimisation of resource usage, this is not as much of a priority as you may find with other projects. You can expect ram usage to be around 250MB with a medium sized music library.
+Depends on what you mean by that. The design goal is to provide a smooth user experience. In terms of optimisation of resource usage, this is not as much of a priority as you may find with other projects. You can expect ram usage to be around 250MB with a medium sized music library.
+
+**Q: Does Tauon Music Box respect my privacy?**
+
+Yes. User privacy has been a major design priority.
+
+A design decision has been to not include any telemetry or automatic update checking. Standard use of the application should not produce any network activity unless implicitly required such as in the following actions:
+
+- Enabling the 'artist info' panel sends the currently playing artist name to Last.fm
+- Enabling last.fm and/or ListenBrainz sends metadata of the currently playing track to respective websites.
+- Selecting 'fetch lyrics' sends track metadata to LyricWiki
+- Activating 'Start Broadcast' listens and accepts network connections to stream audio
+- Activating web server listens and accepts network connections to serve metadata and image files from imported folders. Allows limited playback control and serves playlist information.
 
 **Q: Is gapless playback supported?**
 
-No. Cross-fades are always used. Some improvement is needed in the transitioning code but you shouldn't notice an issue in most cases so this isn't a priority. If you rip and import an album as a single file plus .CUE sheet; gapless playback should work perfectly in this case. 
+No, not at the moment. Currently; cross-fades are always used. Some improvement is needed in the track transitioning code but you shouldn't notice an issue in most cases so this hasn't been a high priority to fix. If you rip and import an album as a single file plus .CUE sheet; gapless playback should work perfectly in this case. 
 
 **Q: What is the license?**
 
