@@ -20,7 +20,7 @@ No, not at the moment. Currently; cross-fades are always used. Some improvement 
 
 **Q: What is the license?**
 
-The source code and files written by me in this git repository are released under the GPLv3. However included BASS libraries in packages are closed source / proprietary and cannot be used for commercial purposes.
+The source code and files written by me in this git repository are released under the GPLv3. However included BASS libraries in packages are closed source / proprietary and cannot be used for commercial purposes. See http://www.un4seen.com/ for further details on BASS.
 
 **Q: What toolkit is this program using?**
 
