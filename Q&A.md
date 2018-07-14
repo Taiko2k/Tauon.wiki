@@ -6,7 +6,7 @@ Depends on what you mean by that. The design goal is to provide a smooth user ex
 
 User privacy has been a major design priority.
 
-A design decision has been to not include any telemetry or automatic update checking. Standard use of the application should not produce any network activity unless implicitly required such as in the following actions:
+A design decision has been to not include any telemetry or automatic update checking. Standard use of the application should not produce any network activity unless implicitly required by user action. User data may be sent out as required such as in the following actions:
 
 - Enabling the 'artist info' panel sends the currently playing artist name to Last.fm
 - Enabling last.fm and/or ListenBrainz sends metadata of the currently playing track to respective websites.
