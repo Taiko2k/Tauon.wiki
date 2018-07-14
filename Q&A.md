@@ -4,7 +4,7 @@ Depends on what you mean by that. The design goal is to provide a smooth user ex
 
 **Q: Does Tauon Music Box respect my privacy?**
 
-Yes. User privacy has been a major design priority.
+User privacy has been a major design priority.
 
 A design decision has been to not include any telemetry or automatic update checking. Standard use of the application should not produce any network activity unless implicitly required such as in the following actions:
 
