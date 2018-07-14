@@ -4,7 +4,7 @@ Depends on what you mean by that. A design goal of Tauon Music Box to provide a 
 
 **Q: Is gapless playback supported?**
 
-No. Cross-fades are always used. Some improvement is needed in the transitioning code but you shouldn't notice any issue in most cases so this isn't a priority. If you rip and import an album as a single file plus .CUE sheet; gapless playback should work perfectly in this case. 
+No. Cross-fades are always used. Some improvement is needed in the transitioning code but you shouldn't notice an issue in most cases so this isn't a priority. If you rip and import an album as a single file plus .CUE sheet; gapless playback should work perfectly in this case. 
 
 **Q: What is the license?**
 
@@ -12,4 +12,4 @@ The source code and files written by me in this git repository are released unde
 
 **Q: What toolkit is this program using?**
 
-It's using a custom hardware accelerated UI written in Python and built upon SDL with dependency on GObject
+It's using a custom hardware accelerated UI written in Python built upon SDL with dependency on GObject
