@@ -2,7 +2,7 @@ There are two ways to search for tracks.
 
 1. The quick find box
 
-2. The search overlay
+2. The global search
 
 ### Quick Find
 
