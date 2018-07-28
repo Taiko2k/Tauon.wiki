@@ -1,10 +1,18 @@
-There are two ways to search for tracks.
+## Global Search
 
-1. The quick find box
+The global search is always ready to go. Just start typing!
 
-2. The global search
+This search overly shows results for albums, artists, tracks and genres from all playlists.
 
-### Quick Find
+Use UP and DOWN keys to navigate shown results and press ENTER to select.
+
+- For albums and tracks, the first matching result will be played.
+
+- For artists and genres, a new playlist of matching results will be created.
+
+- Right clicking a result will show the result without playing
+
+## Find Box
 
 This find box:
 
@@ -21,22 +29,7 @@ To use:
  - Press Shift+Enter to create a new playlist of all matching results
  - Press F4 to search currently playing artist name
 
-### Global search
-
-This search overly searchs albums, artists, tracks and genres from all playlists.
-
-To begin: simply start typing a search query.
-
-Use UP and DOWN keys to navigate shown results and press ENTER to select.
-
-- For albums and tracks, the first matching result will be played.
-
-- For artists and genres, a new playlist of matching results will be created.
-
-- Right clicking a result will show the result without playing
-
-
-### New Playlist from folder path fragment:
+#### New Playlist from folder path fragment:
 
 This function filters tracks to a new playlist that only contains tracks that have a given folder name fragment in their file path.
 
