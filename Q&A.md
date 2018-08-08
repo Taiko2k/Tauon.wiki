@@ -1,4 +1,9 @@
-**Q: Is the application lightweight?**
+
+**Q: Are there downloads for Windows?**
+
+No. Support for Windows has been dropped entirely.
+
+**Q: Is this application lightweight?**
 
 Depends on what you mean by that. The design goal has been to provide a smooth user experience. In terms of optimisation of resource usage, this is not as much of a priority as you may find with other projects. You can expect system RAM usage to be around 250MB with a medium sized music library, and VRAM usage up to around 150MB.
 
@@ -16,7 +21,9 @@ A design decision has been to not include any telemetry or automatic update chec
 
 **Q: Is gapless playback supported?**
 
-No, not at the moment. Currently; cross-fades are always used. Some improvement is needed in the track transitioning code but you shouldn't notice an issue in most cases so this hasn't been a high priority to fix. If you rip and import an album as a single file plus .CUE sheet; gapless playback should work perfectly in this case. 
+Not exactly. Currently cross-fades are always used, so generally transitions should be smooth without and audible 'tic' between tracks, but tracks will overlap. 
+
+If you rip and import an album as a single file plus .CUE sheet; true gapless playback will work perfectly in this case. 
 
 **Q: What is the license?**
 
@@ -24,4 +31,4 @@ The source code and files written by me in this git repository are released unde
 
 **Q: What toolkit is this program using?**
 
-It's using a custom hardware accelerated UI written in Python built upon SDL with dependency on GObject
+It's using a custom hardware accelerated UI written in Python built upon SDL with dependency on GObject.
