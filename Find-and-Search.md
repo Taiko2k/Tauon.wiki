@@ -6,11 +6,11 @@ This search overly shows results for albums, artists, tracks and genres from all
 
 Use UP and DOWN keys to navigate shown results and press ENTER to select.
 
-- For albums and tracks, the first matching result will be played.
+- Albums will be jumped to.
 
-- For artists and genres, a new playlist of matching results will be created.
+- Tracks will be played.
 
-- Right clicking a result will show the result without playing
+- For artists and genres, a new playlist will be created.
 
 ## Find Box
 
