@@ -8,7 +8,7 @@ Performing this is a two step process:
 
   2. Find an already imported track that exists in a location you wish to copy the folder to, Right click it and click `Drop Folder Here`.
 
-This function will attempt to find the upper most directory level that is used for artist names. It will then create a directory for the artist and move the folder there.
+This function will attempt to find the upper most directory level that is used for artist names. It will then create a directory for the artist and move the folder there. (So don't like... end up trying to move your entire home directory or something)
 
 The resulting path structure will then be `/folder_with_music(hopefully)/artist/original_folder_name`
 
