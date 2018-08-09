@@ -1,5 +1,7 @@
 > **WARNING:** This function writes and erases things. There may be bugs and cases not accounted for. Use with caution and not around data you cannot afford to lose.
 
+> **Note:** This page is updated for v3.1.3
+
 This function allows you to move folders between library locations.
 
 Performing this is a two step process:
