@@ -45,7 +45,6 @@ For best experience you should have an organized and structured music library, i
 
  - To enter gallery view, click **MENU** then click the second icon from top **or** press mouse button 4 *(if you have a 5 button mouse).*
  - Clicking an album picture plays the album.
- - Right clicking an album shows its position in the playlist on the left.
  - To select an album using the keyboard only: Press tab to toggle keyboard control mode.
 
 ### Moving Playlist Tabs
