@@ -1,22 +1,24 @@
 #### Keyboard Shortcuts
 
-These are currently hard-coded so unfortunatly there is no setting to change them.
+These are currently hard-coded so unfortunately there is no setting to change them.
+
+
 
 | Function                    | Key         |
 | -------------               |:-------------:|
-| ***Find in playlist***                | Backslash or Ctrl + F  |
 | ***Search***                | *Any letter* |
-|***Toggle playlist breaks*** | F1   
-|***Cycle theme***            | F2   
-|***Quick find playing artist*** | F4
-|***Show encoding output folder*** | F9  
-|***Cycle Playlists***        | Left and Right
-|***Volume UP/DOWN***         | Shift + Up/Down
-|***Seek***                   | + and -  
-|***Delete current playlist***| Ctrl + W  
-|***Undo playlist delete***   | Ctrl + Z
-|***Back and Advance***       | Shift + Left/Right
-|***Back and Advance***       | Home and End
+|***Seek***                   | <kbd>+</kbd> and <kbd>-</kbd>  
+|***Go to playing***                   | <kbd>"</kbd>
+|***Cycle theme***            | <kbd>F2</kbd>   
+|***Quick find playing artist*** | <kbd>F4</kbd>
+|***Show encoding output folder*** | <kbd>F9</kbd>  
+|***Cycle Playlists***        | <kbd>Left</kbd> and <kbd>Right</kbd>
+|***Volume UP/DOWN***         | <kbd>Shift</kbd> + <kbd>Up</kbd> / <kbd>Down</kbd>
+|***Delete current playlist***| <kbd>Ctrl</kbd> + <kbd>W</kbd>
+|***Undo playlist delete***   | <kbd>Ctrl</kbd> + <kbd>Z</kbd>
+|***Back and Advance***       | <kbd>Shift</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd>
+|***Back and Advance***       | <kbd>Home</kbd> and <kbd>End</kbd>
 |***Play/Stop/Back/Advance*** | Media keys (global)
-|***Toggle gallery keyboard mode***| Tab  
+|***Toggle gallery keyboard mode***| <kbd>Tab</kbd> 
 |***Toggle gallery view***    | Mouse button 4
+| ***Find in playlist***                | <kbd>\\</kbd>  or  <kbd>Ctrl</kbd> + <kbd>F</kbd>  |
