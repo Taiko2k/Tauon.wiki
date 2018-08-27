@@ -1,4 +1,4 @@
-Imagine you have a large music library, segregated into different large folders. Perhaps you keep all your K-Pop in one folder and your classical in another.
+Imagine you have a large music library, segregated into different large folders. Perhaps you keep all your K-Pop in one folder, your Jazz in another, and your classical in another. But all imported to a single playlist.
 
 This function allows you to quickly scroll to those folders in the album gallery. For this feature to activate the following conditions need to be met:
 
