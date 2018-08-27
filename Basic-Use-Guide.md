@@ -1,3 +1,14 @@
+#### Welcome to Tauon Music Box.
+
+While the interface may seem a little unintuitive at first. I hope that once you become familiar with it, you'll find that its very fast and comfortable to use.
+
+Here's two quick points to take note of when first getting started:
+
+ - Importing is performed by drag and drop from your file manager.
+ - The playlist scroll bar is on the left side, shown when moused over.
+
+### Paradigm
+
 Tauon Music Box is a music player based around disposable playlists and the assumption that **folders are albums**.
 
 While playlists can be used as traditional *playlists*. They are also intended to function as a kind of workspace or to keep different music collections separate.
@@ -8,7 +19,7 @@ For best experience you should have an organized and structured music library, i
 
 ### Importing Music
 
- - Drag and drop files and folders from your file manager to anywhere in the window. Tracks will be added to the end of the current playlist.
+ - Drag and drop files and folders from your file manager to anywhere in the window. Tracks will be added to the end of the currently open playlist.
 
   > **Tip:** Try importing all your music to a single playlist to get started
 
@@ -26,7 +37,6 @@ For best experience you should have an organized and structured music library, i
  - **Forward** and **Back** buttons play the next and previous tracks as they appear in the playlist.
 
  - With shuffle mode on, **Back** plays songs from playback history.
-
 
 ### Extra UI Functions
 
@@ -54,10 +64,10 @@ For best experience you should have an organized and structured music library, i
 
 ### Moving Tracks
 
- - A single track can be quickly copied to the end of another playlist by dragging it onto a playlist's tab.
+ - A single track can be quickly copied to the end of another playlist by dragging it onto a playlist tab.
  - Single tracks can be repositioned within a playlist by holding shift while dragging.
- - To move a block selection, click and drag.
- - To make a selection, click the first track, then hold shift and click the last track. Alternatively just click a block title to select that block.
+ - To move a album block, click the title and drag.
+ - To make a selection of tracks, click the first track, then hold shift and click the last track.
 
 ### Extra functions:
 
@@ -67,4 +77,4 @@ For best experience you should have an organized and structured music library, i
 
  - **Revert**: Resumes from the previous position of the previous track played.
 
- > Useful if you accidentally change track and want to return immediately back where you left off on the pervious track
+ > Useful if you accidentally change track and want to return immediately back where you left off
