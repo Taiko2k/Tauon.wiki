@@ -1,0 +1,20 @@
+
+Medium Priority:
+
+ - Download indicator still stalls when scanning archives that do not contain music ?
+
+Low Priority:
+
+- ~Missing embedded artwork support for OGG and OPUS~ Fixed in v3.2.1
+- Can't load older versions of APE, WV tags
+- Text fields overrun and don't truncate to their box
+- CUE sheets representing files greater than 99 minutes import with incorrect times
+- Some changes since last start may be lost if player crashes or is closed unexpectedly
+- Spectrogram scroll animation is slightly jerky
+- Tracks not in a bottom level folder may not be sorted together when using 'standard sort'
+- Clicking to focus window sometimes does not register a click (sdl bug?)
+
+Design Limitations:
+
+ - Keyboard shortcuts are not user mappable
+ - No keyboard support for menu navigation
