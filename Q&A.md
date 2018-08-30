@@ -21,7 +21,7 @@ A design decision has been to not include any telemetry or automatic update chec
 
 **Q: Is gapless playback supported?**
 
-Not exactly. Currently cross-fades are always used, so generally transitions should be smooth without and audible 'tic' between tracks, but tracks will overlap. 
+Not exactly. Cross-fades are used by default, so generally transitions should be smooth, but tracks will overlap. Turning crossfade off will produce an audible gap between tracks in some cases.
 
 If you rip and import an album as a single file plus .CUE sheet; true gapless playback will work perfectly in this case. 
 
