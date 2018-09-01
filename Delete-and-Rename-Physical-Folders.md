@@ -4,7 +4,7 @@ Access by right clicking a track and selecting `META... -> MODIFY FOLDER...`  or
 
 ***Rename*** - Renames the folder of the track to given template format. The template that this defaults to can be changed in the config.txt file.
 
-***Delete*** - Deletes the physical folder along with all containing files and folders. **Use with caution!**
+***Trash*** - Moves the physical folder to system trash. Holding shift will delete the physical folder without moving to trash.
 
 ***Raise*** - If the upper containing folder contains no other folders or files, this function will eliminate that folder by moving the lower folder up 2 levels and deleting the old containing folder.
 
