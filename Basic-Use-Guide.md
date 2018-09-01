@@ -1,6 +1,6 @@
 #### Welcome to Tauon Music Box.
 
-While the interface may seem a little unintuitive at first. I hope that once you become familiar with it, you'll find that its very fast and comfortable to use.
+While the interface may seem a little unintuitive at first. I hope that once you become familiar with it, you'll find that it is fast and comfortable to use.
 
 Here's two quick points to take note of when first getting started:
 
