@@ -1,6 +1,6 @@
 In case of mojibake (where displayed characters from Japanese language metadata is garbled), the ideal solution is to re-apply tags in a tag editor, preferably using UTF-8 if the tag format supports it.
 
-As a temporary solution a fix mojibake function is available under `TRACK MENU -> META... -> FIX MOJIBAKE`
+As a temporary solution a 'fix mojibake' function is available under `TRACK MENU -> META... -> FIX MOJIBAKE`
 
 This function will attempt to detect the original encoding and apply changes to all tracks in the folder/album   
 
