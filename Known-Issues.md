@@ -5,6 +5,7 @@ Medium Priority:
 
 Low Priority:
 
+- Auto theme from album art doesn't colour some elements
 - Some pops and crackles in audio for a short duration after first starting player
 - ~Missing embedded artwork support for OGG and OPUS~ Fixed in v3.2.1
 - Can't load older versions of APE, WV tags
