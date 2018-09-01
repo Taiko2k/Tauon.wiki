@@ -5,6 +5,7 @@ Medium Priority:
 
 Low Priority:
 
+- Some pops and crackles in audio for a short duration after first starting player
 - ~Missing embedded artwork support for OGG and OPUS~ Fixed in v3.2.1
 - Can't load older versions of APE, WV tags
 - Text fields overrun and don't truncate to their box
