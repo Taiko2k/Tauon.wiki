@@ -10,4 +10,4 @@ Access by right clicking a track and selecting `META... -> MODIFY FOLDER...`  or
 
 ***Clean*** - Deletes the following OS related items in the folder: 'desktop.ini', 'Thumbs.db', Windows Media Player generated thumbnail images, Mac OS related '.DS_Store' and 'MACOSX' files/folders.
 
-> **Warning:** Although there are some checks in place it may still be possible to cause bad things to happen. Best not to use this function around files or folders you cannot afford to lose.
+> **Warning:** Although there are some checks in place it may still be possible to cause bad things to happen. Best not to use these functions around files or folders you cannot afford to lose.
