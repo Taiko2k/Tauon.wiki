@@ -2,6 +2,7 @@
 Medium Priority:
 
  - Download indicator still stalls when scanning archives that do not contain music ?
+ - [Arch Linux] IME input is non-functional https://bugs.archlinux.org/task/59260?project=1&string=sdl2 
 
 Low Priority:
 
