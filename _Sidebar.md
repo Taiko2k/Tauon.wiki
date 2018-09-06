@@ -7,6 +7,7 @@
 #### Functions
 
  - [Delete and Rename Folders](https://github.com/Taiko2k/tauonmb/wiki/Delete-and-Rename-Physical-Folders)
+ - [Download Monitor](https://github.com/Taiko2k/tauonmb/wiki/Download-Monitor)
  - [Export and Import Playlists](https://github.com/Taiko2k/tauonmb/wiki/Export-and-Import-Playlists)
  - [Find and Search](https://github.com/Taiko2k/tauonmb/wiki/Find-and-Search)
  - [Folder Jumper](https://github.com/Taiko2k/tauonmb/wiki/Folder-Jumper)
