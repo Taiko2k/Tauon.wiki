@@ -78,3 +78,18 @@ For best experience you should have an organized and structured music library, i
  - **Revert**: Resumes from the previous position of the previous track played.
 
  > Useful if you accidentally change track and want to return immediately back where you left off
+
+#### New in v3.2.3
+
+ - **Album Repeat Mode**: Repeat current single whole album/folder from beginning once end has reached
+    
+    To activate:
+    1. Enable 'Repeat mode'
+    2. Right click repeat toggle button to toggle album repeat on/off
+
+
+ - **Album Shuffle Mode**: Repeat current single whole album/folder from beginning once end has reached
+    
+    To activate:
+    1. Enable 'Album repeat mode' as above
+    2. Enable 'Shuffle mode'
