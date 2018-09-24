@@ -23,7 +23,7 @@ A design decision has been to not include any telemetry or automatic update chec
 
 Not exactly. Cross-fades are used by default, so generally transitions should be smooth, but tracks will overlap. Turning crossfade off will produce an audible gap between tracks in some cases.
 
-However, if you rip and import a CD as a single file plus .CUE sheet; true gapless playback will work perfectly in this case. 
+However, if you rip and import a CD as a single file plus `.CUE` sheet; true gapless playback should work perfectly in this case. 
 
 **Q: What is the license?**
 
@@ -31,7 +31,7 @@ The source code and files written by me in this git repository are released unde
 
 **Q: What toolkit is this program using?**
 
-It's using a custom hardware accelerated UI written in Python built upon SDL with dependency on GObject.
+It's using a custom hardware accelerated UI written in Python built upon SDL with dependency on pyGObject.
 
 **Q: Is there a light/white coloured theme?**
 
@@ -43,4 +43,4 @@ There is a folder in the program files called `theme/` which contains files cont
 
 Unfortunately this format is in need of cleaning up, some values have no effect or are mislabelled, and some UI elements are not customisable here yet. So theme files may not be forward compatible once this is fixed. 
 
-If you think you have a good one, feel free to suggest it for consideration for official bundling.
+If you think you have a good one, feel free to suggest it for consideration in official bundling.
