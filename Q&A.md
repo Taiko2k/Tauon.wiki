@@ -43,4 +43,4 @@ There is a folder in the program files called `theme/` which contains files cont
 
 Unfortunately this format is in need of cleaning up, some values have no effect or are mislabelled, and some UI elements are not customisable here yet. So theme files may not be forward compatible once this is fixed. 
 
-If you think you have a good one, feel free to suggest it for consideration in official bundling.
+If you think you have a good one, feel free to suggest it for official bundling.
