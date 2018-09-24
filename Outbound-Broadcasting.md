@@ -16,4 +16,4 @@ Title and Album art is avaliable at http://localhost:7590/radio/  provided you h
 
 > **Troubleshooting:** Make sure port 8000 isn't already in use by another application.
 
-> **Hint:** In order for stream to be accessible from outside internet; Ports 8000 (for audio) and 7590 (For album art page) need to be open.
+> **Hint:** In order for stream to be accessible from outside internet; Ports 8000 (for audio) and optionally 7590 (For album art page) need to be open.
