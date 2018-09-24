@@ -55,12 +55,12 @@ For best experience you should have an organized and structured music library, i
 
  - To enter gallery view, click **MENU** then click the second icon from top **or** press mouse button 4 *(if you have a 5 button mouse).*
  - Clicking an album picture plays the album.
- - To select an album using the keyboard only: Press tab to toggle keyboard control mode.
+ - To select an album using the keyboard only: Press <kbd>Tab</kbd> to toggle keyboard control mode.
 
 ### Moving Playlist Tabs
 
  - Playlist tabs can be rearranged by dragging them onto one another.
- - If shift is held when dragging, the playlist will be merged and appended.
+ - If shift is held when released, the playlist will be merged and appended onto.
 
 ### Moving Tracks
 
@@ -81,14 +81,14 @@ For best experience you should have an organized and structured music library, i
 
 #### New in v3.2.3
 
- - **Album Repeat Mode**: Repeat current single whole album/folder from beginning once end has reached
+ - **Album Repeat Mode**: Repeat from beginning of album once end is reached.
     
     To activate:
     1. Enable 'Repeat mode'
     2. Right click repeat toggle button to toggle album repeat on/off
 
 
- - **Album Shuffle Mode**: Repeat current single whole album/folder from beginning once end has reached
+ - **Album Shuffle Mode**: Shuffle tracks within a single album.
     
     To activate:
     1. Enable 'Album repeat mode' as above
