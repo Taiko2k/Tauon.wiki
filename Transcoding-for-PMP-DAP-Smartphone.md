@@ -4,19 +4,19 @@ This function transcodes albums to a dedicated output folder.
 
  - The original files and folders are not modified
  - Each album is put in its own folder in the output directory
- - Metadata is kept. A thumbnail file is generated from the first track in the batch
+ - Metadata is kept. A thumbnail image is generated from the first track in the batch
  - Requires FFMPEG
 
-The intended purpose is that you can easily copy all the generated output folders to a portable music player or Andorid smartphone.
+The intended purpose for this is that you can easily copy all the generated output folders to a portable music player or Andorid smartphone etc.
 
 ## How to:
 
 1. Ensure FFMPEG is avaliable.
      - Install ffmpeg using your distro's package manager.
-     - If you need MP3 output, repeat for LAME.
+     - If you need MP3 output, install LAME.
 
 2. Set **codec** and **bitrate** settings in `MENU -> SETTINGS...-> TRANSCODE`
-     - 64Kbps OPUS provides decent sound quality with small file size, but not many players are compatible with it.
+     - 64Kbps OPUS provides decent sound quality with small file size, but not many players are as compatible with it.
           > **Tip:** Enabling the **'write as .ogg extension'** setting will improve compatibility on Android
      - 96kbps OGG, or 128kbs MP3 provide comparable quality and are more widely compatible.
 
