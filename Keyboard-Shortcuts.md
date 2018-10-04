@@ -6,7 +6,7 @@ These are currently hard-coded so unfortunately there is no setting to change th
 
 | Function                    | Key         |
 | -------------               |:-------------:|
-| ***Global Search***                | *Begin typing* |
+| ***Global Search***                | *Type to trigger* |
 |***Seek***                   | <kbd>+</kbd> and <kbd>-</kbd>  
 |***Go to playing***                   | <kbd>"</kbd>
 |***Cycle theme***            | <kbd>F2</kbd>   
