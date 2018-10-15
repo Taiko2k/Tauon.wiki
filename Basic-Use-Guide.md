@@ -60,7 +60,7 @@ For best experience you should have an organized and structured music library, i
 ### Moving Playlist Tabs
 
  - Playlist tabs can be rearranged by dragging them onto one another.
- - If shift is held when released, the playlist will be merged and appended onto.
+ - If shift is held, the playlist will be merged and appended onto.
 
 ### Moving Tracks
 
