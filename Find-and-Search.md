@@ -6,9 +6,7 @@ This search overlay shows results for albums, artists, tracks and genres from **
 
 Use <kbd>Up</kbd> and <kbd>Down</kbd> keys to navigate shown results and press <kbd>Enter</kbd> to select.
 
-- Albums will be shown.
-
-- Tracks will be played.
+- Albums and tracks will be played.
 
 - For artists and genres, a new playlist will be created.
 
