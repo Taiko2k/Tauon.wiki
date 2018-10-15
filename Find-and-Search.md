@@ -14,7 +14,6 @@ Use <kbd>Up</kbd> and <kbd>Down</kbd> keys to navigate shown results and press <
 
 **This find box:**
 
-   - Selects the nearest matching track
    - Only searches the current playlist
 
 **To use:**
