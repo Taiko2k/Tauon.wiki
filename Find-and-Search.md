@@ -2,7 +2,7 @@
 
 The global search is always ready to go. Just start typing!
 
-This search overly shows results for albums, artists, tracks and genres from **all playlists**.
+This search overlay shows results for albums, artists, tracks and genres from **all playlists**.
 
 Use <kbd>Up</kbd> and <kbd>Down</kbd> keys to navigate shown results and press <kbd>Enter</kbd> to select.
 
