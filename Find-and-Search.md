@@ -10,16 +10,16 @@ Use <kbd>Up</kbd> and <kbd>Down</kbd> keys to navigate shown results and press <
 
 - For artists and genres, a new playlist will be created.
 
+> **Tip**: Right clicking a result will simply locate the track instead of playing
+
 ## Find in Current Playlist
 
-**This find box:**
-
-   - Only searches the current playlist
+This find box only searches the current playlist.
 
 **To use:**
 
 1. Press <kbd>\\</kbd> or <kbd>Ctrl</kbd> + <kbd>F</kbd> to open the find box.
-2. Type word fragments separated by spaces. For example, to locate a track named 'Coldplay - Clocks' you could try enter the search text 'col clo'.
+2. Type search terms
+3. Use <kbd>Up</kbd> and <kbd>Down</kbd> keys to navigate any matching results in the playlist.
 
- - Use <kbd>Up</kbd> and <kbd>Down</kbd> keys to navigate any matching results in the playlist. Press <kbd>Enter</kbd> to play the selected track.
- - Press <kbd>Shift</kbd> + <kbd>Enter</kbd> to create a new playlist of all matching results
+> **Tip**: Press <kbd>Shift</kbd> + <kbd>Enter</kbd> to create a new playlist of all matching results
