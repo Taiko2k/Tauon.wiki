@@ -1,3 +1,5 @@
+> **Todo**: This function may be poorly explained. Has poor accessibility? Values need tweaking? Remove entirely?
+
 Imagine you have a large music library, segregated into different large folders. Perhaps you keep all your K-Pop in one folder, your Jazz in another, and your classical in another. But all imported to a single playlist.
 
 This function allows you to quickly scroll to those folders in the album gallery. 
