@@ -9,6 +9,8 @@ Its mainly intended to work with Bandcamp downloads, but can work with other typ
 - [x] .rar archives (requires `unrar` to be installed)
 - [x] Folders
 
+> **Warning**: This function automatically moves the archive to system trash once extracted.
+
 ### To Enable
 
  - Go to `MENU` > `Settings` > `Function`.
@@ -16,7 +18,7 @@ Its mainly intended to work with Bandcamp downloads, but can work with other typ
 
 ### To Use
 
- - Download an album to your downloads folder `~/Downloads`.
+ - Download an album to your home downloads folder `~/Downloads`.
  - In the top panel, next to the MENU button, the download indicator should appear. Click the indicator once a number appears next to it (It may take a few moments for it to detect the downloaded has completed).
  - The archive will be extracted, trashed, and the extracted files imported to the current playlist.
-    > **Extra:** If you have a playlist named `Downloads`, it will always be used instead.
+    > **Extra:** If you have a playlist named `Downloads`, it will always be switched to and used instead.
