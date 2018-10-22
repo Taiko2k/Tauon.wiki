@@ -5,13 +5,15 @@ No. Support for Windows has been dropped entirely.
 
 **Q: Is this application lightweight?**
 
-Depends on what you mean by that. The design goal has been to provide a smooth user experience. In terms of optimisation of resource usage, this is not as much of a priority as you may find with other projects. You can expect system RAM usage to be around 250MB with a medium sized music library, and VRAM usage up to around 150MB.
+Depends on what you mean by that. The design goal has been to provide a smooth user experience. In terms of optimisation of resource usage, this has not been as much of a priority as you may find with other projects. You can expect system RAM usage to be around 250MB with a medium sized music library, and VRAM usage up to around 150MB.
 
 **Q: Does Tauon Music Box respect my privacy?**
 
 User privacy has been a major design priority.
 
-A design decision has been to not include any telemetry or automatic update checking. Standard use of the application should not produce any network activity unless implicitly required by user action. User data may be sent out as required such as in the following actions:
+A design decision has been to not include any telemetry or automatic update checking. Standard use of the application should not produce any network activity unless implicitly required by user action. 
+
+User data stored locally may be sent out as required such as in the following:
 
 - Enabling the 'Artist Info' UI panel sends the currently playing artist name to Last.fm
 - Enabling Last.fm scrobbling and/or ListenBrainz sends metadata (track title, artist, album) of the currently playing track to respective websites.
@@ -41,6 +43,6 @@ Not at this time.
 
 There is a folder in the program files called `theme/` which contains files containing colour values. Try duplicating one of these and play around with the values. 
 
-Unfortunately this format is in need of cleaning up, some values have no effect or are mislabelled, and some UI elements are not customisable here yet. So theme files may not be forward compatible once this is fixed. 
+Unfortunately this format is in need of cleaning up, some values have no effect or are mislabeled, and some UI elements are not customisable here yet. So theme files may not be forward compatible once this is fixed. 
 
 If you think you have a good one, feel free to suggest it for official bundling.
