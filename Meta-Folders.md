@@ -11,5 +11,3 @@ Tauon Music Box provides two ways to quickly navigate to music in such folders.
 ### Gallery tag bar
 
 To find this feature, open the album gallery and move the mouse pointer to the far right side of the window. If nothing shows, then there may not have been enough results found to meet the threshold.
-
-> **Note**: This feature may not be useful with shuffled playlists.
