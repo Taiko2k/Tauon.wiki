@@ -9,7 +9,7 @@ Its mainly intended to work with Bandcamp downloads, but can work with other typ
 - [x] .rar archives (requires `unrar` to be installed)
 - [x] Folders
 
-> **Warning**: This function automatically moves the archive to system trash once extracted.
+> **Warning**: This function automatically moves archives to system trash once extracted.
 
 ### To Enable
 
