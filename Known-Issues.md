@@ -7,7 +7,7 @@ Medium Priority:
 Low Priority:
 
 - Auto theme from album art doesn't colour some elements
-- Some pops and crackles in audio for a short duration after first starting player (fixed?)
+- Some pops and crackles in audio for a short duration after first starting player
 - Can't load older versions of APE, WV tags
 - Text fields overrun and don't truncate to their box
 - CUE sheets representing files greater than 99 minutes import with incorrect times
