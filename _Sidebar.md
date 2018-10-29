@@ -20,6 +20,7 @@
 #### Development
 
  - [Known Issues](https://github.com/Taiko2k/tauonmb/wiki/Known-Issues)
+ - [Dev Setup](https://github.com/Taiko2k/tauonmb/wiki/Dev-Setup)
 
 #### Other
 
