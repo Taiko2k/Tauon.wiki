@@ -1,7 +1,7 @@
 
 **Q: Are there downloads for Windows?**
 
-No. Support for Windows has been dropped entirely.
+Support for Windows has been dropped entirely. The last version to support Windows was [v2.8.3](https://github.com/Taiko2k/tauonmb/releases/tag/v2.8.3). You can download the setup exe from that page if you wish to try Tauon on Windows, but be reminded that it is an old version.
 
 **Q: Is this application lightweight?**
 
