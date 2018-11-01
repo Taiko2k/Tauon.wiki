@@ -6,7 +6,7 @@ Performing this is a two step process:
 
   1. Right click any track of a folder you want to move and select `Copy`
 
-  2. Find an already imported track that exists in a location you wish to copy the folder to, Right click it and click `Drop Folder Here`.
+  2. Find an already imported track that exists in a location you wish to copy the folder to, Right click it and click `Transfer Folder Here`.
 
 This function will attempt to find the upper most directory level that is used for artist names. It will then create a directory for the artist and move the folder there.
 
