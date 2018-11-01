@@ -2,10 +2,11 @@
 
 While the interface may seem a little unintuitive at first. I hope that once you become familiar with it, you'll find that it is fast and comfortable to use.
 
-Here's two quick points to take note of when first getting started:
+Here's some quick tips to take note of in getting started:
 
  - Importing is performed by drag and drop from your file manager.
  - The playlist scroll bar is on the left side, shown when moused over.
+ - Right clicking the play button functions as 'show currently playing'.
 
 ### Paradigm
 
