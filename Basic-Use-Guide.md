@@ -80,7 +80,6 @@ For best experience you should have an organized and structured music library, i
 
  > Useful if you accidentally change track and want to return immediately back where you left off
 
-#### New in v3.2.3
 
  - **Album Repeat Mode**: Repeat from beginning of album once end is reached.
     
