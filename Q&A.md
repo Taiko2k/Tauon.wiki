@@ -21,12 +21,6 @@ User data stored locally may be sent out as required such as in the following:
 - Activating 'Start Broadcast' listens and accepts network connections to stream audio
 - Activating web server listens and accepts network connections to serve metadata and image files from imported folders. Allows limited playback control and serves playlist information.
 
-**Q: Is gapless playback supported?**
-
-Not exactly. Cross-fades are used by default, so generally transitions should be smooth, but tracks will overlap. Turning crossfade off will produce an audible gap between tracks in some cases.
-
-However, if you rip and import a CD as a single file plus `.CUE` sheet; true gapless playback should work perfectly in this case. 
-
 **Q: What is the license?**
 
 The source code and files written by me in this git repository are released under the GPLv3. However included BASS libraries in packages are closed source / proprietary and cannot be freely used for commercial purposes. See http://www.un4seen.com/ for further details on BASS.
