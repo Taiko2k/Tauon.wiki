@@ -1,22 +1,25 @@
 
 Medium Priority:
 
- - Download indicator still stalls when scanning archives that do not contain music ?
- - **[Arch Linux]** IME input is non-functional https://bugs.archlinux.org/task/59260?project=1&string=sdl2 
+ - Download indicator still stalls when scanning archives that do not contain music (?)
+ - Playback stalls on transition on rare occasion (?)
 
 Low Priority:
 
-- Auto theme from album art doesn't colour some elements
-- Some pops and crackles in audio for a short duration after first starting player
 - Can't load older versions of APE, WV tags
 - Text fields overrun and don't truncate to their box
 - CUE sheets representing files greater than 99 minutes import with incorrect times
 - Some changes since last start may be lost if player crashes or is closed unexpectedly
-- Spectrogram scroll animation is slightly jerky
 - Tracks not in a bottom level folder may not be sorted together when using 'standard sort'
-- Clicking to focus window sometimes does not register a click (sdl bug?)
 
-Design Limitations:
+Blocked:
+
+ - **[Arch Linux]** IME input is non-functional https://bugs.archlinux.org/task/59260?project=1&string=sdl2 
+ - Clicking to focus window sometimes does not register a click (sdl bug?)
+ - Some pops and crackles in audio for a short duration after first starting player (Bass bug? Pulseaudio bug?)
+
+Design Limitations / Out of scope:
 
  - Keyboard shortcuts are not user mappable
  - No keyboard support for menu navigation
+ - Spectrogram scroll animation is slightly jerky
