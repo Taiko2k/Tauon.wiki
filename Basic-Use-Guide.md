@@ -1,4 +1,4 @@
-#### Welcome to Tauon Music Box.
+### Welcome to Tauon Music Box.
 
 While the interface may seem a little unintuitive at first. I hope that once you become familiar with it, you'll find that it is fast and comfortable to use.
 
@@ -70,7 +70,7 @@ For best experience you should have an organized and structured music library, i
  - To move a album block, click the title and drag.
  - To make a selection of tracks, click the first track, then hold shift and click the last track.
 
-### Extra functions:
+## Extra functions:
 
  - **Radio Random**: Plays a random track with a random starting time.
 
@@ -93,3 +93,9 @@ For best experience you should have an organized and structured music library, i
     To activate:
     1. Enable 'Album repeat mode' as above
     2. Enable 'Shuffle mode'
+
+ - **Force Queue**
+
+    You can override what tracks will be played next by middle mouse clicking (wheel clicking) a track. This will add it to the queue. A number will be shown next to queued tracks indicating their position in the queue. The track to be played next will be marked with **`N`**.
+
+    You can clear the queue by accessing the menu in the bottom panel and selecting `Clear Queue`.
