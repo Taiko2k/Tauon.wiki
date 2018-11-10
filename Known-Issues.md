@@ -3,6 +3,7 @@ Medium Priority:
 
  - Download indicator still stalls when scanning archives that do not contain music (?)
  - Playback stalls on transition on rare occasion (?)
+ - Unrar is not detected with Flatpak
 
 Low Priority:
 
