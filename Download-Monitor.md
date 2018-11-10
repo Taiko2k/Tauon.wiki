@@ -2,7 +2,6 @@
 
 #### The download monitor allows you to quickly import your downloaded music.
 
-
 Its mainly intended to work with Bandcamp downloads, but can work with other types of downloads too. It currently works with:
 
 - [x] .zip archives
@@ -19,6 +18,8 @@ Its mainly intended to work with Bandcamp downloads, but can work with other typ
 ### To Use
 
  - Download an album to your home downloads folder `~/Downloads`.
- - In the top panel, next to the MENU button, the download indicator should appear. Click the indicator once a number appears next to it (It may take a few moments for it to detect the downloaded has completed).
+ - In the top panel, next to the MENU button, the download indicator should appear. Click the indicator when a number appears next to it. (This number indicates the number of detected completed downloads ready to extract/import. It may take a few moments for it to detect the downloaded has completed)
  - The archive will be extracted, trashed, and the extracted files imported to the current playlist.
     > **Extra:** If you have a playlist named `Downloads`, it will always be switched to and used instead.
+
+> **Tip**: If you want to dismiss the indicator, you can right click it and click `dismiss`
