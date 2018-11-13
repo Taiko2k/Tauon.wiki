@@ -13,7 +13,7 @@
  - [Meta Folders](https://github.com/Taiko2k/tauonmb/wiki/Meta-Folders)
  - [Inbound Streaming](https://github.com/Taiko2k/tauonmb/wiki/Inbound-Streaming)
  - [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting)
- - [Folder Mover](https://github.com/Taiko2k/tauonmb/wiki/Intelligent-Folder-Mover)
+ - [Folder Transfer](https://github.com/Taiko2k/tauonmb/wiki/Intelligent-Folder-Mover)
  - [Fix Japanese Mojibake](https://github.com/Taiko2k/tauonmb/wiki/Japanese-Mojibake)
  - [Transcoding](https://github.com/Taiko2k/tauonmb/wiki/Transcoding-for-PMP-DAP-Smartphone)
 
