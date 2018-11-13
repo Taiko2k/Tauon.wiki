@@ -16,7 +16,7 @@ Example:
 
 `/mnt/drive1/music/ALBUM` (Path of the source folder selected by **Copy**)
 
-`/mnt/drive2/music/`**`someartist`**`/somefolder/sometrack.flac` (Track clicked **Transfer folder here**)
+`/mnt/drive2/music/`**`someartist`**`/album/01.flac` (Track clicked **Transfer folder here**)
 
 `/mnt/drive2/music/ARTIST/ALBUM` (Final destination of source folder)
 
