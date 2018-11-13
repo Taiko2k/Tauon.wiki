@@ -1,7 +1,7 @@
 
 **Q: Are there downloads for Windows?**
 
-No. Windows is not currently actively supported.
+No. Windows is not currently actively supported and there are no recent installers available.
 
 **Q: Is this application lightweight?**
 
