@@ -7,7 +7,7 @@ This function transcodes albums to a dedicated output folder.
  - Metadata is kept. A thumbnail image is generated from the first track in the batch
  - Requires FFMPEG
 
-The intended purpose for this is that you can easily copy all the generated output folders to a portable music player or Andorid smartphone etc.
+The intended purpose for this is to allow easy copying of encoded files to a PMP/DAP or Android smartphone.
 
 ## How to:
 
