@@ -5,7 +5,7 @@
 Its mainly intended to work with Bandcamp downloads, but can work with other types of downloads too. It currently works with:
 
 - [x] .zip archives
-- [x] .rar archives (requires `unrar` to be installed)(todo: fix this on flatpak)
+- [x] .rar archives (requires `unrar` to be installed) (todo: needs fixing on flatpak)
 - [x] Folders
 
 > **Warning**: This function automatically moves archives to system trash once extracted.
