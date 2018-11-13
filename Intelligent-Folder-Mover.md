@@ -12,4 +12,12 @@ This function will attempt to find the upper most directory level that is used f
 
 The resulting path structure will then be `/folder_with_music(hopefully)/artist/original_folder_name`
 
+Example:
+
+`/mnt/drive1/music/ALBUM` (Path of the source folder selected by **Copy**)
+
+`/mnt/drive2/music/`**`someartist`**`/somefolder/sometrack.flac` (Path of the track clicked **Transfer folder**)
+
+`/mnt/drive2/music/ARTIST/ALBUM` (Final destination of source folder)
+
 > **WARNING:** The entire source directory will be moved, so make sure it only contains folders and files you want to transfer. (So try not to like... end up trying to move your entire home directory or something. There's checks for this so it shouldn't happen, but you get the idea. Just in case.)
