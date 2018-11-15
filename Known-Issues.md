@@ -22,7 +22,7 @@ Blocked:
  - Clicking to focus window sometimes does not register a click (sdl bug?)
  - Some pops and crackles in audio for a short duration after first starting player (Bass bug? Pulseaudio bug?)
 
-Design Limitations / Out of scope:
+Design Limitations / Out of scope / Hard:
 
  - Keyboard shortcuts are not user mappable
  - No keyboard support for menu navigation
