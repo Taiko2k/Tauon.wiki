@@ -1,8 +1,8 @@
 ### Welcome to Tauon Music Box.
 
-While the interface may seem a little unintuitive at first. I hope that once you become familiar with it, you'll find that it is fast and comfortable to use.
+While the interface may seem a little unintuitive at first. I hope that once familiar with it, you'll find that it is fast and comfortable to use.
 
-Here's some quick tips to take note of in getting started:
+If you don't want to read this whole page, here's some quick tips to take note of in getting started:
 
  - Importing is performed by drag and drop from your file manager.
  - The playlist scroll bar is on the left side, shown when moused over.
@@ -12,6 +12,8 @@ Here's some quick tips to take note of in getting started:
 
 Tauon Music Box is a music player based around disposable playlists and the assumption that **folders are albums**.
 
+It is primarily 'playlist' based with tracks presented in the order they are imported, rather than library based. (There is currently no folder monitoring feature)
+
 While playlists can be used as traditional *playlists*. They are also intended to function as a kind of workspace or to keep different music collections separate.
 
 For best experience you should have an organized and structured music library, ideally with each album in its own folder.
@@ -20,7 +22,7 @@ For best experience you should have an organized and structured music library, i
 
 ### Importing Music
 
- - Drag and drop files and folders from your file manager to anywhere in the window. Tracks will be added to the end of the currently open playlist.
+ - Drag and drop files and folders from your file manager to anywhere in the window. Tracks will be added to the end of the currently viewed playlist.
 
   > **Tip:** Try importing all your music to a single playlist to get started
 
@@ -29,7 +31,7 @@ For best experience you should have an organized and structured music library, i
 ### Playback
 
  - Double click a track to start playing
- - Right click the play button to **show / jump** to the currently playing track.
+ - Right click the play button to **show / jump** to jump the view back to the currently playing track after scrolling or switching away.
 
  > **Feature:** If there is a matching track in the currently viewed playlist, it will be jumped to and will be set to be the playing track.
 
