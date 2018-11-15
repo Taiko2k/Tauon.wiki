@@ -1,3 +1,6 @@
+High Priority:
+
+ - Setting "Cycle all playlists" is broken
 
 Medium Priority:
 
