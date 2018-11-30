@@ -6,7 +6,6 @@ Medium Priority:
 
  - Download indicator still stalls when scanning archives that do not contain music (?)
  - Playback stalls on transition on rare occasion (?) (partially fixed in v3.3.4)
- - **[Flatpak]** Unrar is not detected
 
 Low Priority:
 
@@ -15,12 +14,14 @@ Low Priority:
 - CUE sheets representing files greater than 99 minutes import with incorrect times
 - Some changes since last start may be lost if player crashes or is closed unexpectedly
 - Tracks not in a bottom level folder may not be sorted together when using 'standard sort'
+- **[Flatpak]** Unrar is not detected
 
 Blocked:
 
  - **[Arch Linux]** IME input is non-functional https://bugs.archlinux.org/task/59260?project=1&string=sdl2 
- - Clicking to focus window sometimes does not register a click (sdl bug?)
+ - Clicking to focus window sometimes does not register a click (SDL bug?)
  - Some pops and crackles in audio for a short duration after first starting player (Bass bug? Pulseaudio bug)
+ - **[Wayland native]** Cursor size does not match system size (SDL bug)
 
 Design Limitations / Out of scope / Hard:
 
