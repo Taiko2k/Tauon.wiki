@@ -1,3 +1,7 @@
+If something is **high** priority, I probably already have a fix on the way. For **medium** and **low**, I'm probably ignoring it, but feel free to create an issue if its impacting you and I'll refocus attention. For **hard** and **blocked**, there's probably not much I can immediately do about it. :grimacing:
+
+___
+
 High Priority:
 
  - ~Setting "Cycle all playlists" is broken~ (fixed in v3.3.4)
