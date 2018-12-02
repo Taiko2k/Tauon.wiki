@@ -16,7 +16,7 @@ Low Priority:
 - Tracks not in a bottom level folder may not be sorted together when using 'standard sort'
 - **[Flatpak]** Unrar is not detected
 - "Folder" and "Album" terminology is used interchangeably and may be confusing
-- Scale factor does not effect album art
+- Scale factor does not affect album art
 - Some icons are missing on higher scaling settings
 
 Blocked:
