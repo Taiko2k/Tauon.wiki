@@ -18,6 +18,7 @@ Low Priority:
 - "Folder" and "Album" terminology is used interchangeably and may be confusing
 - Scale factor does not affect album art
 - Some icons are missing on higher scaling settings
+- Search text highlight doesn't cover height of text
 
 Blocked:
 
