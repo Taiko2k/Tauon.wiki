@@ -15,6 +15,9 @@ Low Priority:
 - Some changes since last start may be lost if player crashes or is closed unexpectedly
 - Tracks not in a bottom level folder may not be sorted together when using 'standard sort'
 - **[Flatpak]** Unrar is not detected
+- "Folder" and "Album" terminology is used interchangeably and may be confusing
+- Scale factor does not effect album art
+- Some icons are missing on higher scaling settings
 
 Blocked:
 
@@ -23,8 +26,9 @@ Blocked:
  - Some pops and crackles in audio for a short duration after first starting player (Bass bug? Pulseaudio bug)
  - **[Wayland native]** Cursor size does not match system size (SDL bug)
 
-Design Limitations / Out of scope / Hard:
+Hard:
 
  - Keyboard shortcuts are not user mappable
  - No keyboard support for menu navigation
  - Spectrogram scroll animation is slightly jerky
+ - Laggy drawing when resizing window
