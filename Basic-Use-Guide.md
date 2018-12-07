@@ -100,4 +100,12 @@ For best experience you should have an organized and structured music library, i
 
     You can override what tracks will be played next by middle mouse clicking (wheel clicking) a track. This will add it to the queue. A number will be shown next to queued tracks indicating their position in the queue. The track to be played next will be marked with **`N`**.
 
-    You can clear the queue by accessing the menu in the bottom panel and selecting `Clear Queue`.
+    You can **clear** the queue by accessing the menu in the bottom panel and selecting `Clear Queue`.
+
+    (New in v3.5.0) You can stop playback at end of the queue by activating "**Stop at end**" (Right click stop button to toggle)
+
+    (New in v3.5.0) You can view the queue by opening the left side playlist panel (button in top left corner). From this view you can:
+
+     - Re-arange the order of queued tracks
+     - Remove individual queued tracks
+     - **Pause** the queue (In right click context menu)
