@@ -4,7 +4,7 @@ High Priority:
 
 Medium Priority:
 
- - Download indicator still stalls when scanning archives that do not contain music (?)
+ - Download indicator stalls when scanning archives that do not contain music (?)
 
 Low Priority:
 
