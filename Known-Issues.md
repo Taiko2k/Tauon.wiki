@@ -5,7 +5,6 @@ High Priority:
 Medium Priority:
 
  - Download indicator still stalls when scanning archives that do not contain music (?)
- - **[Flatpak]** Picard spontaneously closes (Gnome bug?)
 
 Low Priority:
 
@@ -22,6 +21,7 @@ Low Priority:
 
 Blocked:
 
+ - **[Flatpak]** Picard spontaneously closes (Gnome bug?)
  - **[Arch Linux]** IME input is non-functional https://bugs.archlinux.org/task/59260?project=1&string=sdl2 
  - Clicking to focus window sometimes does not register a click (SDL bug?)
  - Possible pop's and crackles in audio for a short duration after first starting player (Bass bug? Pulseaudio bug?)
