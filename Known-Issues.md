@@ -5,6 +5,7 @@ High Priority:
 Medium Priority:
 
  - Download indicator still stalls when scanning archives that do not contain music (?)
+ - **[Flatpak]** Picard spontaneously closes (Gnome bug?)
 
 Low Priority:
 
