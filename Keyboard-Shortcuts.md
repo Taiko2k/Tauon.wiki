@@ -9,6 +9,8 @@ These are currently hard-coded so unfortunately there is no setting to change th
 | ***Global Search***                | *Type to trigger* |
 |***Seek***                   | <kbd>+</kbd> and <kbd>-</kbd>  
 |***Go to playing***                   | <kbd>"</kbd>
+|***Random Track***                   | <kbd>;</kbd>
+|***Radio Random Track***                   | <kbd>/</kbd>
 |***Cycle theme***            | <kbd>F2</kbd>   
 |***Show encoding output folder*** | <kbd>F9</kbd>  
 |***Cycle Playlists***        | <kbd>Left</kbd> and <kbd>Right</kbd>
