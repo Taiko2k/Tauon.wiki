@@ -12,21 +12,28 @@ If you don't want to read this whole page, here's some quick tips to take note o
 
 Tauon Music Box is a music player based around disposable playlists and the assumption that **folders are albums**.
 
-It is primarily 'playlist' based with tracks presented in the order they are imported, rather than library based. (There is currently no folder monitoring feature)
-
 While playlists can be used as traditional *playlists*. They are also intended to function as a kind of workspace or to keep different music collections separate.
 
 For best experience you should have an organized and structured music library, ideally with each album in its own folder.
 
 > **Suggestion:** If you have a large and varied music library, try keeping albums in respective folders based on genre in order to keep similar albums together.
 
-### Importing Music
+### Importing Tracks
 
  - Drag and drop files and folders from your file manager to anywhere in the window. Tracks will be added to the end of the currently viewed playlist.
 
+- If you want to import music from your home music folder. You can do so from the main MENU. (new in v3.5.1)
+
   > **Tip:** Try importing all your music to a single playlist to get started
 
-  > **Tip:** If you need to update, just clear playlist and re-import. It should be faster the second time.
+### Updating Tracks
+Updates to your music collection need to be done manually. There is no background monitoring.
+
+There are two ways of doing this:
+
+ - Simply clear playlist and re-import. It should be faster the second time.
+ - Select `Rescan Folder` from the playlist tab menu. (new in v3.5.1)
+    > **Explanation:** The folder re-scanned by this function is the first folder ever imported into the playlist. To take advantage of this feature, you should import just the single top level folder of your music collection after making the playlist e.g. `/mnt/drive/mymusic` rather than importing multiple lower level folders simultaneously.
 
 ### Playback
 
