@@ -18,6 +18,7 @@ Low Priority:
 - Scale factor does not affect album art
 - Some icons are missing on higher scaling settings
 - Search text highlight doesn't cover height of text
+- Show current sometimes does not jump view if item just out of view
 
 Blocked:
 
