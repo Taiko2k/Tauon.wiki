@@ -23,3 +23,5 @@ Its mainly intended to work with Bandcamp downloads, but can work with other typ
     > **Extra:** If you have a playlist named `Downloads`, it will always be switched to and used instead.
 
 > **Tip**: If you want to dismiss the indicator, you can right click it and click `dismiss`
+
+> **Note**: Only items in the download directory are monitored. Sub-folders are not monitored.
