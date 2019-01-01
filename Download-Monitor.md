@@ -24,4 +24,4 @@ Its mainly intended to work with Bandcamp downloads, but can work with other typ
 
 > **Tip**: If you want to dismiss the indicator, you can right click it and click `dismiss`
 
-> **Note**: Only items in the download directory are monitored. Sub-folders are not monitored.
+> **Note**: Only items in the base download directory are monitored. Sub-folders are not monitored.
