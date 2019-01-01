@@ -10,7 +10,7 @@ Use <kbd>Up</kbd> and <kbd>Down</kbd> keys to navigate shown results and press <
 
 - For artists and genres, a new playlist will be created.
 
-> **Tip**: Right clicking a result will simply locate the track instead of playing
+> **Tip**: Right clicking a result will simply locate the track without playing
 
 ## Find in Current Playlist
 
