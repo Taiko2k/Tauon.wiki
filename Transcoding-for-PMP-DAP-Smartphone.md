@@ -12,7 +12,7 @@ The intended purpose for this is to allow easy copying of encoded files to a PMP
 ## How to:
 
 1. Ensure FFMPEG is avaliable.
-     - Install ffmpeg using your distro's package manager.
+     - Install ffmpeg using your distro's package manager. (Probably already installed. Already bundled with flatpak)
      - If you need MP3 output, install LAME.
 
 2. Set **codec** and **bitrate** settings in `MENU -> SETTINGS...-> TRANSCODE`
