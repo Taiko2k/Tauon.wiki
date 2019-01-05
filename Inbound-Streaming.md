@@ -2,7 +2,8 @@
 
 Compatible with HTTP streams only such as Shoutcast, Icecast etc. To open a stream:
 
-1. Go to `MENU -> OPEN STREAM...`
+1. Go to `MENU` > `Open Stream...`
+
 2. Type in or paste an address.
   > **Tip:** The address must begin with `http://`
 
