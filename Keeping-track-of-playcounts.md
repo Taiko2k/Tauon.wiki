@@ -1,0 +1,5 @@
+Play times are kept in a file called `star.p` along with whether a track marked as loved or not. Tracks are uniquely identified by a matching filename, artist and track title.
+
+Therefore in order to keep these, you must not change the filename or metadata outside of functions provided by Tauon Music Box.
+
+> **Feature**: If you *do* lose the playtimes of an album, you can try getting them back by using the `Vacuum Playtimes` feature available from the folder title context menu while holding <kbd>Shift</kbd>. This function will take playtimes of any matching track in the database while ignoring the filename.
