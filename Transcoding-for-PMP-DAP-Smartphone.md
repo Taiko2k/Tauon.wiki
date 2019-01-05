@@ -5,7 +5,7 @@ This function transcodes albums to a dedicated output folder.
  - The original files and folders are not modified
  - Each album is put in its own folder in the output directory
  - Metadata is kept. A thumbnail image is generated from the first track in the batch
- - Requires FFMPEG (Included with Flatpak)
+ - Uses FFMPEG
 
 The intended purpose for easy compression and copying of music to a PMP/DAP or Android smartphone.
 
