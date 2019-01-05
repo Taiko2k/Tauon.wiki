@@ -1,13 +1,3 @@
-### Welcome to Tauon Music Box.
-
-While the interface may seem a little unintuitive at first. I hope that once familiar with it, you'll find that it is fast and comfortable to use.
-
-If you don't want to read this whole page, here's some quick tips to take note of in getting started:
-
- - Importing is performed by drag and drop from your file manager.
- - The playlist scroll bar is on the left side, shown when moused over.
- - Right clicking the play button functions as 'show currently playing'.
-
 ### Paradigm
 
 Tauon Music Box is a music player based around disposable playlists and the assumption that **folders are albums**.
@@ -22,23 +12,31 @@ For best experience you should have an organized and structured music library, i
 
  - Drag and drop files and folders from your file manager to anywhere in the window. Tracks will be added to the end of the currently viewed playlist.
 
-- If you want to import music from your home music folder. You can do so from the main MENU. (new in v3.5.1)
+- If you want to import music from your home music folder. You can do so from the main menu.
 
   > **Tip:** Try importing all your music to a single playlist to get started
 
 ### Updating Tracks
+
 Updates to your music collection need to be done manually. There is no background monitoring.
 
 There are two ways of doing this:
 
- - Simply clear playlist and re-import. It should be faster the second time.
- - Select `Rescan Folder` from the playlist tab menu. (new in v3.5.1)
-    > **Explanation:** The folder re-scanned by this function is the first folder ever imported into the playlist. To take advantage of this feature, you should import just the single top level folder of your music collection after making the playlist e.g. `/mnt/drive/mymusic` rather than importing multiple lower level folders simultaneously.
+ - Simply clear a playlist and re-import.
+ - Select `Rescan Folder` from the playlist tab menu.
+    > **Explanation:** The folder re-scanned by this function is the first folder ever imported into the playlist. To take advantage of this feature, you should import just the single top level folder of your music collection after making the playlist rather than importing multiple lower level folders simultaneously.
 
-### Playback
+### Playlist Scrolling
 
- - Double click a track to start playing
- - Right click the play button to **show / jump** to jump the view back to the currently playing track after scrolling or switching away.
+ - The playlist scroll bar is to the **left** of the playlist, hidden until moused over.
+ - Click above or below the scroll bar to scroll quickly in that direction.
+ - Right click anywhere in the scroll field to jump immediately to that location.
+
+> **Feature:** Each playlist remembers its position individually
+
+### Show playing
+
+ - Right click the **play button** to **jump** the view back to the currently playing track after scrolling or switching away.
 
  > **Feature:** If there is a matching track in the currently viewed playlist, it will be jumped to and will be set to be the playing track.
 
@@ -53,24 +51,16 @@ There are two ways of doing this:
    ![Screenshot - Panel](https://user-images.githubusercontent.com/17271572/39978934-700b390e-5797-11e8-82bc-0576072c5f4f.png)
 
 
-### Playlist Scrolling
-
- - The playlist scroll bar is to the **left** of the playlist, hidden until moused over.
- - Click above or below the scroll bar to scroll quickly in that direction.
- - Right click anywhere in the scroll field to jump immediately to that location.
-
-> **Feature:** Each playlist remembers its position individually
-
 ### Gallery View
 
- - To enter gallery view, click **MENU** then click the second icon from top **or** press mouse button 4 *(if you have a 5 button mouse).*
+ - To enter gallery view, click **MENU** then click the second icon from top **or** press mouse button 4 *(the one on the side closest to you, if you have a 5 button mouse).*
  - Clicking an album picture plays the album.
- - To select an album using the keyboard only: Press <kbd>Tab</kbd> to toggle keyboard control mode.
+ - To select an album using the keyboard only: Press <kbd>Tab</kbd> to toggle gallery keyboard control mode.
 
 ### Moving Playlist Tabs
 
  - Playlist tabs can be rearranged by dragging them onto one another.
- - If shift is held, the playlist will be merged and appended onto.
+ - If shift is held when mouse released, the playlist will be merged and appended onto. *(Notice the indicator moves to the bottom of the tab)*
 
 ### Moving Tracks
 
@@ -82,37 +72,33 @@ There are two ways of doing this:
 ## Extra functions:
 
  - **Radio Random**: Plays a random track with a random starting time.
-
- > Useful for helping discover songs you may have previously disregarded
+    > Useful for helping discover songs you may have previously disregarded.
 
  - **Revert**: Resumes from the previous position of the previous track played.
+    > Useful if you accidentally change track and want to return immediately back where you left off
 
- > Useful if you accidentally change track and want to return immediately back where you left off
-
-
- - **Album Repeat Mode**: Repeat from beginning of album once end is reached.
+ - **Album Repeat Mode**: Repeats from beginning of album once end is reached.
     
     To activate:
-    1. Enable 'Repeat mode'
-    2. Right click repeat toggle button to toggle album repeat on/off
+
+    - Right click the repeat mode button and select `Repeat Album` from the menu.
 
 
- - **Album Shuffle Mode**: Shuffle tracks within a single album.
+ - **Album Shuffle Mode**: Plays random tracks within a single album.
     
     To activate:
-    1. Enable 'Album repeat mode' as above
-    2. Enable 'Shuffle mode'
+    - Enable both 'Album repeat mode' as above and the standard 'Shuffle Tracks'
 
- - **Force Queue**
+ - **Force Override Queue**
 
-    You can override what tracks will be played next by middle mouse clicking (wheel clicking) a track. This will add it to the queue. A number will be shown next to queued tracks indicating their position in the queue. The track to be played next will be marked with **`N`**.
+    You can override what tracks will be played next by middle/wheel clicking a track. This will add it to the queue. A number will be shown next to queued tracks indicating their position in the queue. The track to be played next will be marked with **`N`**.
 
     You can **clear** the queue by accessing the menu in the bottom panel and selecting `Clear Queue`.
 
-    (New in v3.5.0) You can stop playback at end of the queue by activating "**Stop at end**" (Right click stop button to toggle)
+    > **Feature**: Queue takes priority over auto-stop. Auto-stop will activate once queue has finished.
 
-    (New in v3.5.0) You can view the queue by opening the left side playlist panel (button in top left corner). From this view you can:
+    You can view the queue by opening the left side playlist panel (button in top left corner). From this view you can:
 
-     - Re-arange the order of queued tracks
-     - Remove individual queued tracks
-     - **Pause** the queue (In right click context menu)
+     - Re-arange the order of queued items
+     - Remove individual queued items
+     - **Pause** the queue (Right click empty area below to reveal context menu)
