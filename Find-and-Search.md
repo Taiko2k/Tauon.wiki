@@ -23,3 +23,5 @@ This find box only searches the current playlist. It can also create new playlis
 3. Use <kbd>Up</kbd> and <kbd>Down</kbd> keys to navigate any matching results in the playlist.
 
 > **Tip**: Press <kbd>Shift</kbd> + <kbd>Enter</kbd> to create a new playlist of all matching results
+
+> **Tip**: If you want to create a playlist of tracks of a single file type, open the find box and type the file extension, e.g. `.ogg`, then press <kbd>Shift</kbd> + <kbd>Enter</kbd>
