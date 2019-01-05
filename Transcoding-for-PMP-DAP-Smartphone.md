@@ -28,5 +28,5 @@ The intended purpose for easy compression and copying of music to a PMP/DAP or A
 
    > **Troubleshooting:** If the yellow text in the top panel does not change for an extended amount of time, the transcode may have stalled. In this case you will need to restart the application as there is currently no handling on errors.
 
-To see the resulting folders in your file manager. Press F9.
+To see the resulting folders in your file manager. Press F9. You can then copy these folders to your device using your file manager.
 
