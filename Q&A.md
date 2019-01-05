@@ -35,8 +35,4 @@ No, not at this time.
 
 **Q: Can I make my own colour theme?**
 
-There is a folder in the program files called `theme/` which contains files containing colour values. Try duplicating one of these and play around with the values. 
-
-Unfortunately this format is in need of cleaning up, some values may have no effect or are mislabeled, and some UI elements are not customisable yet. So theme files may not be forward compatible once this is fixed. 
-
-If you think you have a good one, feel free to suggest it for official bundling.
+There is a folder in the program files called `theme/` which contains files containing colour values. Try duplicating one of these and play around with the values. If you think you have a good one, feel free to suggest it for official bundling.
