@@ -14,7 +14,7 @@ Use <kbd>Up</kbd> and <kbd>Down</kbd> keys to navigate shown results and press <
 
 ## Find in Current Playlist
 
-This find box only searches the current playlist.
+This find box only searches the current playlist. It can also create new playlists of matching results.
 
 **To use:**
 
