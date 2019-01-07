@@ -1,7 +1,7 @@
 ### User data files
 
-You can open the data folder by going `MENU > Settings... > Function > Open data folder`
+You can open the data folder by going `MENU` > `Settings...` > `Function` > `Open data folder`
 
 `state.p` Contains playlists, track database information and settings. Delete to reset player.
 
-`star.p` Contains track play time and love information independent of the main database. Tracks are uniquely identified by a matching filename, artist and track title.
+`star.p` Contains track play time and love information independent of the main database. See [Keeping track of playcounts](https://github.com/Taiko2k/tauonmb/wiki/Keeping-track-of-playcounts)
