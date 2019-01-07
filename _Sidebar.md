@@ -21,7 +21,7 @@
 
  - [Known Issues](https://github.com/Taiko2k/tauonmb/wiki/Known-Issues)
  - [Manual Setup](https://github.com/Taiko2k/tauonmb/wiki/Manual-Setup)
- - [GStreamer Notes](https://github.com/Taiko2k/tauonmb/wiki/https://github.com/Taiko2k/tauonmb/wiki/Gstreamer-Notes)
+ - [GStreamer Notes](https://github.com/Taiko2k/tauonmb/wiki/Gstreamer-Notes)
 
 
 #### Other
