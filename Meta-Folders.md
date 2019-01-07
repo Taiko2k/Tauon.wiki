@@ -1,6 +1,6 @@
 The use of *meta folders* allows you to quickly navigate to different sub categories of your music collection that are separated by folders.
 
-For example, imagine you have two sub folders in your music folder `/mnt/music/classical` and `/mnt/music/jpop`. These *meta folder* features allow you to quickly navigate to music in such folders.
+For example, imagine you have two sub folders in your music folder `/music/classical` and `/music/jpop`. These *meta folder* features allow you to quickly navigate to music in such folders.
 
 ### Global Search 
 
