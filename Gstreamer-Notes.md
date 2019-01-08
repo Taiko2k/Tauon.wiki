@@ -8,7 +8,7 @@ Unfortunately the following features are not currently implemented for this and 
 - Inbound and Outbound streaming
 - Audio Visualizers
 - Audio fading/crossfading
-- Some codes may be unavailable with Flatpak package version
+- [Flatpak] Some codecs may be unavailable
 
 The following feature will be gained by switching to GStreamer
 
