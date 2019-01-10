@@ -18,4 +18,6 @@ If the upper containing folder contains no other folders or files, this function
 
 Deletes the following foreign system files in the folder: `desktop.ini`, `Thumbs.db`, Windows Media Player generated thumbnail images, MacOS related `.DS_Store` and `MACOSX` files/folders.
 
+___
+
 > **Warning:** Although there are some checks in place it may still be possible to cause bad things to happen. Best not to use these functions around files or folders you cannot afford to lose.
