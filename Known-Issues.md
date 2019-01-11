@@ -2,6 +2,8 @@
 
 High Priority:
 
+- Genre field shows last field instead of genre
+
 Medium Priority:
 
 
