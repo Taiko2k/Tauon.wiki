@@ -13,6 +13,8 @@ Compatible with HTTP streams only such as Shoutcast, Icecast etc. To open a stre
 
 To record a steam, once a stream has been opened, open stream box again and click **REC**. Recordings are encoded using OGG codec at about 100kbs and are automatically split on metadata change. Press F9 to show this output folder.
 
+___
+
 > **Note**: HTTPS is not supported
 
 > **Note**: Plugin for HLS support exists, but is not currently packaged. In my testing, support is still patchy even with this however.
