@@ -7,7 +7,7 @@ No. Windows support is not currently actively maintained and there are no recent
 
 Depends on what you mean by that. The design goal has been to provide a smooth user experience. In terms of optimization of resource usage, this has not been as much of a priority as you may find with other projects. You can expect system RAM usage to be around 250MB with a medium sized music library, and VRAM usage up to around 150MB.
 
-Being on the heavier side for CPU usage, it may not be so suitable for laptops where power saving is a concern. 
+Being on the heavier side for CPU usage, it may not be suitable for laptops where power saving is a concern. 
 
 **Q: Does Tauon Music Box respect my privacy?**
 
