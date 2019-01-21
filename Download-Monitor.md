@@ -4,10 +4,10 @@
 
 Its mainly intended to work with Bandcamp downloads, but can work with other types of downloads too. It currently works with:
 
-- [x] Zip, RAR and 7z archives
+- [x] Zip archives 
+- [x] RAR archives <sub>requires unrar</sub>
+- [x] 7z archives <sub>requres p7zip (p7zip-full on Ubuntu)</sub>
 - [x] Folders
-
-> **Warning**: This function automatically moves archives to system trash once extracted.
 
 ### To Enable
 
@@ -16,8 +16,8 @@ Its mainly intended to work with Bandcamp downloads, but can work with other typ
 
 ### To Use
 
- - Download an archive containing music to your home downloads folder `~/Downloads`.
- - In the top panel, next to the MENU button, the download indicator should appear. Click the indicator when a number appears next to it. (It may take a few moments for it to detect the downloaded has completed.)
+ - **Download an archive** containing music to your home downloads folder `~/Downloads`.
+ - In the top panel, next to the MENU button, the download indicator should appear. **Click the indicator** when a number appears next to it. (This number shows how many archives are ready to import. It may take a moment for it to detect that the downloaded has completed.)
  - The archive will be extracted and files imported to the current playlist.
     > **Feature:** If you have a playlist named `Downloads`, it will always be switched to and used instead.
 
