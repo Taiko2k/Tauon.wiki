@@ -65,14 +65,14 @@ There are two ways of doing this:
 
 ### Enqueuing Tracks
 
-You can override what tracks will be played next by adding them to the queue. How to add items to the queue:
+You can override what tracks will be played next by adding them to the queue.
 
  - Add single tracks by middle/wheel clicking a track
  - Add an album/folder by right clicking the folder title and selecting `Add album to queue`
 
 You can view the queue by opening the left side playlist panel (button in top left corner). From this view you can:
 
- - Re-arange the order of queued items by dragging
+ - Re-arrange the order of queued items by dragging
  - Remove individual queued items
  - **Pause** the queue (Use to temporarily stop the queue from having effect)
 
@@ -87,13 +87,7 @@ You can view the queue by opening the left side playlist panel (button in top le
  - To move a album block, click the title and drag.
  - To make a selection of tracks, click the first track, then hold shift and click the last track.
 
-## Extra functions:
-
- - **Radio Random**: Plays a random track with a random starting time.
-    > Useful for helping discover songs you may have previously disregarded.
-
- - **Revert**: Resumes from the previous position of the previous track played.
-    > Useful if you accidentally change track and want to return immediately back where you left off
+### Advanced playback modes
 
  - **Album Repeat Mode**: Repeats from beginning of album once end is reached.
     
@@ -106,3 +100,12 @@ You can view the queue by opening the left side playlist panel (button in top le
     
     To activate:
     - Enable both 'Album repeat mode' as above and the standard 'Shuffle Tracks'
+
+
+### Special functions
+
+ - **Radio Random**: Plays a random track with a random starting time.
+    > Useful for helping discover songs you may have previously disregarded.
+
+ - **Revert**: Resumes from the previous position of the previous track played.
+    > Useful if you accidentally change track and want to return immediately back where you left off
