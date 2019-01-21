@@ -12,13 +12,13 @@ For best experience you should have an organized and structured music library, i
 
  - Drag and drop files and folders from your file manager to anywhere in the window. Tracks will be added to the end of the currently viewed playlist.
 
-- If you want to import music from your home music folder. You can do so from the main menu.
+- If you want to quickly import all music from your home music folder. Select `Import ~/Music` from the main menu.
 
-  > **Tip:** Try importing all your music to a single playlist to get started
+> **Tip:** Try importing all your music to a single playlist to get started
 
 ### Updating Tracks
 
-Updates to your music collection need to be done manually. There is no background monitoring.
+Updates to your music collection need to be done manually as there is no background monitoring.
 
 There are two ways of doing this:
 
@@ -38,7 +38,7 @@ There are two ways of doing this:
 
  - Right click the **play button** to **jump** the view back to the currently playing track after scrolling or switching away.
 
- > **Feature:** If there is a matching track in the currently viewed playlist, it will be jumped to and will be set to be the playing track.
+ > **Important Feature:** If there is a matching track in the currently viewed playlist, it will be jumped to and will be set to be the playing track.
 
 ### Track Navigation
 
@@ -53,14 +53,32 @@ There are two ways of doing this:
 
 ### Gallery View
 
- - To enter gallery view, click **MENU** then click the second icon from top **or** press mouse button 4 *(the one on the side closest to you, if you have a 5 button mouse).*
+ - To enter gallery view, click **MENU** then click the second icon from top ***or*** press mouse button 4 *(The one on the side closest to you if you have a 5 button mouse (Mouse button 5 opens and closes the side panel)).*
  - Clicking an album picture plays the album.
  - To select an album using the keyboard only: Press <kbd>Tab</kbd> to toggle gallery keyboard control mode.
 
-### Moving Playlist Tabs
+### Playlist Management
 
  - Playlist tabs can be rearranged by dragging them onto one another.
- - If shift is held when mouse released, the playlist will be merged and appended onto. *(Notice the indicator moves to the bottom of the tab)*
+ - If shift is held when mouse is released, the playlist will be appended onto and merged. *(Notice the blue/green indicator moves to the bottom of the tab when shift is held)*
+ - If there isn't room on the top bar to show all the playlists, you can view them by opening the playlist side panel (Button in the far top left corner). From here you can also hide playlists from the top panel by clicking the green toggle switches.
+
+### Enqueuing Tracks
+
+You can override what tracks will be played next by adding them to the queue. How to add items to the queue:
+
+ - Add single tracks by middle/wheel clicking a track
+ - Add an album/folder by right clicking the folder title and selecting `Add album to queue`
+
+You can view the queue by opening the left side playlist panel (button in top left corner). From this view you can:
+
+ - Re-arange the order of queued items by dragging
+ - Remove individual queued items
+ - **Pause** the queue (Use to temporarily stop the queue from having effect)
+
+  > **Note** Right click empty area below to reveal context menu
+
+> **Feature**: Queue takes priority over auto-stop. Auto-stop will activate once queue has finished.
 
 ### Moving Tracks
 
@@ -88,17 +106,3 @@ There are two ways of doing this:
     
     To activate:
     - Enable both 'Album repeat mode' as above and the standard 'Shuffle Tracks'
-
- - **Force Override Queue**
-
-    You can override what tracks will be played next by middle/wheel clicking a track. This will add it to the queue. A number will be shown next to queued tracks indicating their position in the queue. The track to be played next will be marked with **`N`**.
-
-    You can **clear** the queue by accessing the menu in the bottom panel and selecting `Clear Queue`.
-
-    > **Feature**: Queue takes priority over auto-stop. Auto-stop will activate once queue has finished.
-
-    You can view the queue by opening the left side playlist panel (button in top left corner). From this view you can:
-
-     - Re-arange the order of queued items
-     - Remove individual queued items
-     - **Pause** the queue (Right click empty area below to reveal context menu)
