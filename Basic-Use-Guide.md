@@ -93,13 +93,13 @@ You can view the queue by opening the left side playlist panel (button in top le
     
     To activate:
 
-    - Right click the repeat mode button and select `Repeat Album` from the menu.
+    - Right click the **repeat** mode button and select `Repeat Album` from the menu.
 
 
  - **Album Shuffle Mode**: Plays random tracks within a single album.
     
     To activate:
-    - Enable both 'Album repeat mode' as above and the standard 'Shuffle Tracks'
+    - Enable both **Album repeat mode** as above ***and*** the standard single track shuffle/random mode
 
 
 ### Special functions
