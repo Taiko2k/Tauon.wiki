@@ -11,9 +11,9 @@ Being on the heavier side for CPU usage, it may not be suitable for laptops wher
 
 **Q: Does Tauon Music Box respect my privacy?**
 
-User privacy has been a major design priority.
+User privacy has been a design priority.
 
-A design decision has been to not include any telemetry or automatic update checking. Standard use of the application should not produce any network activity unless implicitly required by user action. 
+There are currently no plans to include any telemetry or automatic update checking. Standard use of the application should not produce any network activity unless implicitly required by user action. 
 
 User data stored locally may be sent out as required such as in the following cases:
 
@@ -25,16 +25,8 @@ User data stored locally may be sent out as required such as in the following ca
 
 **Q: What is the license?**
 
-The source code and files written by me in this git repository are released under the GPLv3. However included BASS libraries in packages are closed source / proprietary and cannot be freely used for commercial purposes. See http://www.un4seen.com/ for further details on BASS.
+The source code and files written by me in this git repository are released under the GPLv3. However included BASS libraries in packages are closed source / proprietary and cannot be freely distributed commercially. See http://www.un4seen.com/ for further details on BASS.
 
 **Q: What toolkit is this program using?**
 
 It's using a custom hardware accelerated UI written in Python built upon SDL with dependency on pyGObject.
-
-**Q: Is there a light/white coloured theme?**
-
-No, not at this time.
-
-**Q: Can I make my own colour theme?**
-
-There is a folder in the program files called `theme/` which contains files containing colour values. Try duplicating one of these and play around with the values. If you think you have a good one, feel free to suggest it for official bundling.
