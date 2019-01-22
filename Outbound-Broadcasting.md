@@ -8,15 +8,15 @@ You can then right click a track and select `Broadcast This` to stream a track i
 
 #### Details:
 
-The raw stream can be reached on http://localhost:8000 (On some systems you may need to enter http://0.0.0.0:8000 for loopback)
+The raw stream can be reached on http://localhost:8000 (On some systems you may need to enter http://0.0.0.0:8000 for loop-back)
 
-> **Hint:** You can connect by opening the link in a media player or web browser (tends to be a little bit unreliable with some browsers, try refreshing the page if playback stalls).
+> **Hint:** You can connect by opening the link in a media player or web browser.
 
-Title and Album art is avaliable at http://localhost:7590/radio/  provided you have enabled the web server option
+Title and Album art is available at http://localhost:7590/radio/  provided you have enabled the web server option
 
 > __Note__: The codec used is OGG.
 
-> __Note__: Modifying the number of tracks in playlist that appear ***before*** the broadcast marker will impact the broadcast position. (So avoid doing this while a broadcast is active)
+> __Note__: Modifying the number of tracks in playlist that appear ***before*** the broadcast marker will impact the broadcast position. (So avoid doing this while a broadcast is active. You can still safely add tracks ***after*** the broadcasting track.)
 
 > **Troubleshooting:** Make sure port 8000 isn't already in use by another application.
 
