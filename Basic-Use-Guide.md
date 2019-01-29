@@ -38,7 +38,7 @@ There are two ways of doing this:
 
  - Right click the **play button** to **jump** the view back to the currently playing track after scrolling or switching away.
 
- > **Important Feature:** If there is a matching track in the currently viewed playlist, it will be jumped to and will be set to be the playing track.
+ > **Super Feature:** If there is a matching track in the currently viewed playlist, it will be jumped to and will be set to be the playing track.
 
 ### Track Navigation
 
@@ -60,8 +60,8 @@ There are two ways of doing this:
 ### Playlist Management
 
  - Playlist tabs can be rearranged by dragging them onto one another.
- - If shift is held when mouse is released, the playlist will be appended onto and merged. *(Notice the blue/green indicator moves to the bottom of the tab when shift is held)*
- - If there isn't room on the top bar to show all the playlists, you can view them by opening the playlist side panel (Button in the far top left corner). From here you can also hide playlists from the top panel by clicking the green toggle switches.
+ - If shift is held when mouse is released, the playlist will be appended onto and merged. *(Notice the blue/green indicator)*
+ - If there isn't room on the top bar to show all the playlists, you can view them all by opening the playlist side panel (The button in the far top left corner). From here you can also hide playlists from the top panel by clicking the green toggle switches.
 
 ### Enqueuing Tracks
 
@@ -102,7 +102,7 @@ You can view the queue by opening the left side playlist panel (button in top le
     - Enable both **Album repeat mode** as above ***and*** the standard single track shuffle/random mode
 
 
-### Special functions
+### Extra functions
 
  - **Radio Random**: Plays a random track with a random starting time.
     > Useful for helping discover songs you may have previously disregarded.
