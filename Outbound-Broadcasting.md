@@ -10,7 +10,7 @@ You can then right click a track and select `Broadcast This` to stream a track i
 
 The raw stream can be reached on http://localhost:8000 (On some systems you may need to enter http://0.0.0.0:8000 for loop-back)
 
-> **Hint:** You can connect by opening the link in a media player or web browser.
+> **Hint:** You can connect by opening the link in a media player or web browser (Some web browsers don't handle restarting the stream well, try refresh the page a few times if it gets stuck).
 
 Title and Album art is available at http://localhost:7590/radio/  provided you have enabled the web server option
 
