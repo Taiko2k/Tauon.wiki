@@ -11,8 +11,6 @@
 
     > The raw stream can be reached on http://localhost:8000 (On some systems you may need to enter http://0.0.0.0:8000 for loop-back)
 
-   > **Hint:** Some web browsers don't handle restarting the stream well, try refresh the page a few times if it gets stuck.
-
 4. Right click a track and select `Broadcast This` to stream the a immediately and continue from that location in the playlist.  
 
 ___
@@ -24,3 +22,5 @@ ___
 > **Troubleshooting:** Make sure port 8000 isn't already in use by another application.
 
 > **Hint:** In order for stream to be accessible from outside internet; Ports **8000** (for audio) and optionally **7590** (For landing page) need to be open.
+
+> **Hint:** Some web browsers don't handle restarting the stream well, try refresh the page a few times if it gets stuck.
