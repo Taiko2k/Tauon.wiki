@@ -1,8 +1,6 @@
 ### Gstreamer backend (experimental / testing)
 
-v3.5.2 adds a setting to allow switching the audio backend to GStreamer. This will allow Tauon Music Box to run as fully free software.
-
-Unfortunately the following features are not currently implemented for this and will be unavailable if using GStreamer: 
+Unfortunately the following features are not currently implemented and will be unavailable if using GStreamer: 
 
 - ReplayGain
 - Inbound and Outbound streaming
