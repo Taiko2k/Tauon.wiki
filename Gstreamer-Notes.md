@@ -1,5 +1,3 @@
-### Gstreamer backend (experimental / testing)
-
 Unfortunately the following features are not currently implemented and will be unavailable if using GStreamer: 
 
 - ReplayGain
@@ -10,4 +8,4 @@ Unfortunately the following features are not currently implemented and will be u
 
 The following feature will be gained by switching to GStreamer
 
-- WMA playback support (Excludes Flatpak version)
++ WMA playback support (Excludes Flatpak version)
