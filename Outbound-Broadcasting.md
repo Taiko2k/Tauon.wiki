@@ -1,18 +1,21 @@
-#### To begin: 
+#### Guide: 
 
- - From player top bar click MENU and select `Start Broadcast` 
+1. (OPTIONAL) Enable `Serve webpage for broadcast metadata` setting under `Settings` > `Functions`.
+   > This provides a landing page for listeners at http://localhost:7590/radio/ which servers a web player and information about the current track including album art, progress of current track and lyrics.
 
-You should then see a blue highlight that shows the currently streaming track. 
+2. (OPTIONAL) Create a new playlist of tracks you wish to stream
 
-You can then right click a track and select `Broadcast This` to stream a track immediately.
+3. From player top bar click MENU and select `Start Broadcast` to begin the broadcast
+    > You should then see a blue highlight that shows the currently streaming track.
 
-#### Details:
 
-The raw stream can be reached on http://localhost:8000 (On some systems you may need to enter http://0.0.0.0:8000 for loop-back)
+    > The raw stream can be reached on http://localhost:8000 (On some systems you may need to enter http://0.0.0.0:8000 for loop-back)
 
-> **Hint:** You can connect by opening the link in a media player or web browser (Some web browsers don't handle restarting the stream well, try refresh the page a few times if it gets stuck).
+   > **Hint:** Some web browsers don't handle restarting the stream well, try refresh the page a few times if it gets stuck.
 
-Title and Album art is available at http://localhost:7590/radio/  provided you have enabled the web server option
+4. Right click a track and select `Broadcast This` to stream the a immediately and continue from that location in the playlist.  
+
+___
 
 > __Note__: The codec used is OGG.
 
@@ -20,4 +23,4 @@ Title and Album art is available at http://localhost:7590/radio/  provided you h
 
 > **Troubleshooting:** Make sure port 8000 isn't already in use by another application.
 
-> **Hint:** In order for stream to be accessible from outside internet; Ports **8000** (for audio) and optionally **7590** (For album art page) need to be open.
+> **Hint:** In order for stream to be accessible from outside internet; Ports **8000** (for audio) and optionally **7590** (For landing page) need to be open.
