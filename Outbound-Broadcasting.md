@@ -11,7 +11,7 @@
 
     > The raw stream can be reached on http://localhost:8000 (On some systems you may need to enter http://0.0.0.0:8000 for loop-back)
 
-4. Right click a track and select `Broadcast This` to stream the a immediately and continue from that location in the playlist.  
+4. Right click a track and select `Broadcast This` to stream a track immediately and continue from that location in the playlist.  
 
 ___
 
