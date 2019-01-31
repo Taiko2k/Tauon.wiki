@@ -1,3 +1,8 @@
+This feature creates an HTTP audio stream that broadcasts music in the background. 
+  > Starting a broadcast creates a separate 'playback head' that works asynchronously so music played locally will be unaffected.
+  
+> **Tip**: This allows you to opperate like a DJ might, by allowing you to sample music before streaming it.
+
 #### Guide: 
 
 1. (OPTIONAL) Enable `Serve webpage for broadcast metadata` setting under `Settings` > `Functions`.
@@ -5,9 +10,8 @@
 
 2. (OPTIONAL) Create a new playlist of tracks you wish to stream
 
-3. From player top bar click MENU and select `Start Broadcast` to begin the broadcast
+3. From player top panel click MENU and select `Start Broadcast` to begin the broadcast
     > You should then see a blue highlight that shows the currently streaming track.
-
 
     > The raw stream can be reached on http://localhost:8000 (On some systems you may need to enter http://0.0.0.0:8000 for loop-back)
 
