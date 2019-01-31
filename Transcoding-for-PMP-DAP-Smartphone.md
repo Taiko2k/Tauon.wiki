@@ -16,7 +16,7 @@ The intended purpose for easy compression and copying of music to a PMP/DAP or A
      - If you need MP3 output, install LAME. (Not available with Flatpak version)
 
 2. Set **codec** and **bitrate** settings in `MENU` > `Settings...` > `Transcode`
-     - 64Kbps OPUS provides decent sound quality with small file size, but not many players are as compatible with it.
+     - 64Kbps OPUS provides decent sound quality with small file size, but not many players are compatible with it.
           > **Tip:** Enabling the **'write as .ogg extension'** setting will improve compatibility on Android
      - 96kbps OGG, or 128kbs MP3 provide comparable quality and are more widely compatible.
 
