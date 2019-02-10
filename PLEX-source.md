@@ -2,13 +2,13 @@
 
 
 1. Make sure you have a PLEX server running and accessible
-2. Open config.txt (`MENU` > `Function` > `Open Config File`) and fill the following three fields:
+2. Open config.txt (`MENU` > `Function` > `Open Config File`) and fill the following three fields (No space after =):
 
-   >plex-username=  (this is probably the email you used to sign up)
+   >plex-username=someone@somewhere.net
 
-   >plex-password=
+   >plex-password=ilovepokemon
 
-   >plex-servname=  (The server name, you can find this in the PLEX dashboard. By default its the server computers hostname)
+   >plex-servname=myplexserver  (The server name, you can find this in the PLEX dashboard. By default its the server computers hostname)
 
     Then restart the application
 
