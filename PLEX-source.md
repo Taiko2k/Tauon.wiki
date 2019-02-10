@@ -4,7 +4,7 @@
 1. Make sure you have a PLEX server running and accessible
 2. Open config.txt (`MENU` > `Function` > `Open Config File`) and fill the following three fields (No space after =):
 
-   >plex-username=someone@somewhere.net
+   >plex-username=someone@example.com
 
    >plex-password=ilovepokemon
 
