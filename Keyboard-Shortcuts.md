@@ -20,7 +20,6 @@ These are currently hard-coded so unfortunately there is no setting to change th
 |***Undo delete***   | <kbd>Ctrl</kbd> + <kbd>Z</kbd>
 |***Back and Advance***       | <kbd>Shift</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd>
 |***Back and Advance***       | <kbd>Home</kbd> and <kbd>End</kbd>
-|***Play/Stop/Back/Advance*** | Media keys (global)
 |***Toggle gallery keyboard mode***| <kbd>Tab</kbd> 
 |***Toggle gallery view***    | Mouse button 4
 | ***Find in playlist***                | <kbd>\\</kbd>  or  <kbd>Ctrl</kbd> + <kbd>F</kbd>  |
