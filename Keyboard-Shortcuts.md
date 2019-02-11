@@ -10,7 +10,8 @@ These are currently hard-coded so unfortunately there is no setting to change th
 |***Seek***                   | <kbd>+</kbd> and <kbd>-</kbd>  
 |***Go to playing***                   | <kbd>"</kbd>
 |***Random Track***                   | <kbd>;</kbd>
-|***Radio Random Track***                   | <kbd>/</kbd>
+|***Random Track Random Start***                   | <kbd>/</kbd>
+|***Revert to previous track***                   | <kbd>Shift</kbd> + <kbd>/</kbd>
 |***Cycle theme***            | <kbd>F2</kbd>   
 |***Show encoding output folder*** | <kbd>F9</kbd>  
 |***Cycle Playlists***        | <kbd>Left</kbd> and <kbd>Right</kbd>
@@ -22,6 +23,7 @@ These are currently hard-coded so unfortunately there is no setting to change th
 |***Back and Advance***       | <kbd>Home</kbd> and <kbd>End</kbd>
 |***Toggle gallery keyboard mode***| <kbd>Tab</kbd> 
 |***Toggle gallery view***    | Mouse button 4
+|***Toggle side panel***    | Mouse button 5
 | ***Find in playlist***                | <kbd>\\</kbd>  or  <kbd>Ctrl</kbd> + <kbd>F</kbd>  |
-| ***Show selected track info*** | <kbd>Ctrl</kbd> + <kbd>i</kbd> |
-| ***Show playing track info*** | <kbd>Ctrl</kbd> + <kbd>p</kbd> |
+| ***Show selected track info*** | <kbd>Ctrl</kbd> + <kbd>I</kbd> |
+| ***Show playing track info*** | <kbd>Ctrl</kbd> + <kbd>P</kbd> |
