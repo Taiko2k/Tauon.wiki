@@ -17,7 +17,7 @@ These are currently hard-coded so unfortunately there is no setting to change th
 |***Volume UP/DOWN***         | <kbd>Shift</kbd> + <kbd>Up</kbd> / <kbd>Down</kbd>
 |***Delete current playlist***| <kbd>Ctrl</kbd> + <kbd>W</kbd>
 |***Rename current playlist***| <kbd>Ctrl</kbd> + <kbd>R</kbd>
-|***Undo playlist delete***   | <kbd>Ctrl</kbd> + <kbd>Z</kbd>
+|***Undo delete***   | <kbd>Ctrl</kbd> + <kbd>Z</kbd>
 |***Back and Advance***       | <kbd>Shift</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd>
 |***Back and Advance***       | <kbd>Home</kbd> and <kbd>End</kbd>
 |***Play/Stop/Back/Advance*** | Media keys (global)
