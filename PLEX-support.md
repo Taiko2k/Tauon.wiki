@@ -1,0 +1,17 @@
+> **Note:** Experimental feature. Added in v3.7.0
+
+
+1. Make sure you have a PLEX server running and accessible
+2. Open config.txt (`MENU` > `Function` > `Open Config File`) and add/fill the following three fields (No space after =):
+
+   >plex-username=
+
+   >plex-password=
+
+   >plex-servname=
+
+    For the server name, you can find this in the PLEX dashboard. By default its the server computers hostname.
+
+3. Restart the application
+
+4. Click `MENU` > `Function` > `Import PLEX music` to import your collection to a new playlist.
