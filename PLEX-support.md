@@ -1,8 +1,8 @@
-> **Note:** Experimental feature. Added in v3.7.0
+> **Note:** This is an experimental feature that may be changed or removed in a future version. Added in v3.7.0
 
 
 1. Make sure you have a PLEX server running and accessible
-2. Open config.txt (`MENU` > `Function` > `Open Config File`) and add/fill the following three fields (No space after =):
+2. Open config.txt `MENU` > `Function` > `Open Config File` and fill the following three fields (No space after =):
 
    >plex-username=
 
@@ -11,6 +11,8 @@
    >plex-servname=
 
     For the server name, you can find this in the PLEX dashboard. By default its the server computers hostname.
+
+    If these fields are not present, you can add them, or hold shift while clicking `Open Config File` to reset to default config
 
 3. Restart the application
 
