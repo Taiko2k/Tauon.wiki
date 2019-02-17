@@ -1,5 +1,6 @@
 > **Note:** This is an experimental feature that may be changed or removed in a future version. Added in v3.7.0
 
+> **AUR** users: Install python-plexapi to enable
 
 1. Make sure you have a PLEX server running and accessible
 2. Open config.txt `MENU` > `Function` > `Open Config File` and fill the following three fields (No space after =):
