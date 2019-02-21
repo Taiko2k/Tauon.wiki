@@ -8,6 +8,7 @@ These functions include:
 
  - Full filesystem access
  - Tag editor / external app launching
+    > **Note**: Only host installed (non-flatpak) editors are supported at this time 
  - Output device selection / access
 
 #### To give permissions
@@ -26,8 +27,8 @@ ___
 
 ### Details:
 
-`--filesystem=host` is **required for drag and drop** access of files outside of your home music folder.
+`--filesystem=host` is required for **drag and drop** access of files outside of your home music folder.
 
-`--talk-name=org.freedesktop.Flatpak` is **required to launch external apps** such as Picard
+`--talk-name=org.freedesktop.Flatpak` is required to **launch external apps** such as Picard
 
 `--device=all` is required for **direct audio output** to a selected device
