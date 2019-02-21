@@ -17,7 +17,7 @@ To apply these extra permissions, run this command:
 
 `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=host --talk-name=org.freedesktop.Flatpak --device=all`
 
-You can remove a subset of items from the command if you desire.
+You may need to restart the application for changes to take effect. You can remove a subset of items from the command if you desire.
 
 #### To revert permissions
 
