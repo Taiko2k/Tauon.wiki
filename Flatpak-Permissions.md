@@ -1,5 +1,3 @@
-> Work in progress, contents of this page may not be applicable
-
 By default, the Flatpak version will run in a restricted sandbox.
 
 However for some functionality to be available, some additional permissions will need to be granted.
@@ -17,7 +15,9 @@ To apply these extra permissions, run this command:
 
 `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=host --talk-name=org.freedesktop.Flatpak --device=all`
 
-You may need to restart the application for changes to take effect. You can remove a subset of items from the command if you desire.
+You may need to restart the application for changes to take effect. 
+
+You may remove a subset of items from the command if you desire.
 
 #### To revert permissions
 
@@ -27,7 +27,7 @@ ___
 
 ### Details:
 
-`--filesystem=host` is required for **drag and drop** access of files outside of your home music folder.
+`--filesystem=host` is required for **drag and drop** access of files anywhere outside of your home music folder.
 
 `--talk-name=org.freedesktop.Flatpak` is required to **launch external apps** such as Picard
 
