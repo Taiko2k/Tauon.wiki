@@ -21,7 +21,7 @@ User data stored locally may be sent out as required such as in the following ca
 - Enabling Last.fm scrobbling and/or ListenBrainz sends metadata (track title, artist, album) of the currently playing track to respective websites.
 - Selecting 'Fetch Lyrics' sends track metadata (Track title, artist) to LyricWiki
 - Activating 'Start Broadcast' listens and accepts network connections to stream audio
-- Activating web server listens and accepts network connections to serve metadata and image files from imported folders. Allows limited playback control and serves playlist information.
+- Activating metadata page starts a web server and listens and accepts network connections to serve metadata and image files in folder of the broadcasting track.
 
 **Q: What is the license?**
 
