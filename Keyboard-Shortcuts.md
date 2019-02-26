@@ -2,6 +2,7 @@
 
 These are currently hard-coded so unfortunately there is no setting to change them.
 
+### Important Shortcuts:
 
 
 | Function                    | Key         |
@@ -12,18 +13,36 @@ These are currently hard-coded so unfortunately there is no setting to change th
 |***Random Track***                   | <kbd>;</kbd>
 |***Random Track Random Start***                   | <kbd>/</kbd>
 |***Revert to previous track***                   | <kbd>Shift</kbd> + <kbd>/</kbd>
-|***Cycle theme***            | <kbd>F2</kbd>   
-|***Show encoding output folder*** | <kbd>F9</kbd>  
 |***Cycle Playlists***        | <kbd>Left</kbd> and <kbd>Right</kbd>
 |***Volume UP/DOWN***         | <kbd>Shift</kbd> + <kbd>Up</kbd> / <kbd>Down</kbd>
-|***Delete current playlist***| <kbd>Ctrl</kbd> + <kbd>W</kbd>
-|***Rename current playlist***| <kbd>Ctrl</kbd> + <kbd>R</kbd>
 |***Undo delete***   | <kbd>Ctrl</kbd> + <kbd>Z</kbd>
 |***Back and Advance***       | <kbd>Shift</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd>
-|***Back and Advance***       | <kbd>Home</kbd> and <kbd>End</kbd>
 |***Toggle gallery keyboard mode***| <kbd>Tab</kbd> 
 |***Toggle gallery view***    | Mouse button 4
 |***Toggle side panel***    | Mouse button 5
 | ***Find in playlist***                | <kbd>\\</kbd>  or  <kbd>Ctrl</kbd> + <kbd>F</kbd>  |
+| ***Delete selected track*** | <kbd>Delete</kbd>
+
+
+### Other shortcuts
+
+| Function                    | Key         |
+| -------------               |:-------------:|
 | ***Show selected track info*** | <kbd>Ctrl</kbd> + <kbd>I</kbd> |
 | ***Show playing track info*** | <kbd>Ctrl</kbd> + <kbd>P</kbd> |
+|***Delete current playlist***| <kbd>Ctrl</kbd> + <kbd>W</kbd>
+|***Rename current playlist***| <kbd>Ctrl</kbd> + <kbd>R</kbd>
+|***Add selected track to queue***| <kbd>Ctrl</kbd> + <kbd>Q</kbd>
+|***Play/Pause***| <kbd>Space</kbd>
+|***Toggle playlist breaks*** | <kbd>F1</kbd>  
+|***Cycle theme***            | <kbd>F2</kbd>   
+|***Toggle auto theme***            | <kbd>F3</kbd>  
+|***Quick find playing artist*** | <kbd>F4</kbd>  
+|*Toggle lyrics showcase* | <kbd>F5</kbd>  
+|*Reserved* | <kbd>F6</kbd> 
+|*Dev use only* | <kbd>F7</kbd>   
+|*Reserved* | <kbd>F8</kbd> 
+|***Show encoding output folder*** | <kbd>F9</kbd>  
+|*Reserved* | <kbd>F10</kbd> 
+|**Fullscreen toggle** | <kbd>F11</kbd>  
+|*Reserved* | <kbd>F12</kbd>  
