@@ -24,7 +24,7 @@ These are currently hard-coded so unfortunately there is no setting to change th
 | ***Delete selected track*** | <kbd>Delete</kbd>
 
 
-### Other shortcuts
+### Other shortcuts:
 
 | Function                    | Key         |
 | -------------               |:-------------:|
