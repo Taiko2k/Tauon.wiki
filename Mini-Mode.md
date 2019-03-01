@@ -2,7 +2,7 @@
 
 ***Mini mode*** provides a reduced UI and window size that shows album art, title and basic playback control.
 
- - To enter mini mode, **double click the area underneath the seek bar** (Where the title text may appear).
+ - To enter mini mode, **double click the area underneath the seek bar** in the bottom panel (Where the title text may appear).
  - To exit mini mode, double click the title text area.
 
 Tips:
