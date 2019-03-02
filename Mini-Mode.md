@@ -8,5 +8,5 @@ Tips:
  - You can **drag the window** by dragging in the album art area
  - Back and repeat buttons are hidden to the left
  - Advance and shuffle buttons are hidden to the right
- - **Right click bottom panel to Play/Pause**
+ - **Right click anywhere to Play/Pause**
  - Scroll anywhere in the window to adjust volume
