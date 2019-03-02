@@ -4,10 +4,10 @@ For each function you want, run the associated command to unlock permission.
 
  - **Full filesystem access**
      - `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=host`
- - **Edit with Picard** / Various misc functions that rely on external apps
+ - **Edit with Picard** / Other tag editors / Remove flac embed img
      - `sudo flatpak override com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
     > **Note**: Only host installed (non-flatpak) editors are supported at this time 
- - Output device selection / access
+ - **Output device selection** 
      - `sudo flatpak override com.github.taiko2k.tauonmb --device=all`
 
 Restart the app if open for change to take effect.
