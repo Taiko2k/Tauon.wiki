@@ -9,4 +9,4 @@ Tips:
  - Back and repeat buttons are hidden to the left
  - Advance and shuffle buttons are hidden to the right
  - **Right click anywhere to Play/Pause**
- - Scroll anywhere in the window to adjust volume
+ - Scroll anywhere to adjust volume
