@@ -5,15 +5,13 @@ Medium Priority:
 Low Priority:
 
 - Can't load older versions of APE, WV tags
-- Text fields overrun and don't truncate to their box
+- Open stream text field overruns and don't truncate to its box
 - CUE sheets representing files greater than 99 minutes import with incorrect times
 - Tracks not in a bottom level folder may not be sorted together when using 'standard sort'
 - Scale factor does not affect album art
-- Some icons are missing on higher scaling settings
 
 Blocked:
 
- - **[Flatpak]** Picard spontaneously closes (Gnome bug?) (fixed?)
  - **[Arch Linux]** IME input is non-functional https://bugs.archlinux.org/task/59260?project=1&string=sdl2 
  - Clicking to focus window sometimes does not register a click (SDL bug?)
  - Possible pop's and crackles in audio for a short duration after first starting player (Bass bug? Pulseaudio bug?)
