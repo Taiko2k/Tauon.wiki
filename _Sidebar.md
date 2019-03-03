@@ -17,6 +17,10 @@
  - [Fix Japanese Mojibake](https://github.com/Taiko2k/tauonmb/wiki/Japanese-Mojibake)
  - [Transcoding](https://github.com/Taiko2k/tauonmb/wiki/Transcoding-for-PMP-DAP-Smartphone)
 
+#### Network Sources
+
+ - [PLEX](https://github.com/Taiko2k/TauonMusicBox/wiki/PLEX-Client-Streaming)
+
 #### Development
 
  - [Known Issues](https://github.com/Taiko2k/tauonmb/wiki/Known-Issues)
