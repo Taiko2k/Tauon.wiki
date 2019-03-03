@@ -17,6 +17,7 @@ Blocked:
  - Clicking to focus window sometimes does not register a click (SDL bug?)
  - Pop's and crackles in audio for a short duration after first starting player (Bass bug? Pulseaudio bug?)
  - **[Wayland native]** Cursor size does not match system size (SDL bug)
+ - **[Wayland native]** Scroll bars do not function (partial SDL bug)
 
 Hard:
 
