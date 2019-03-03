@@ -5,7 +5,7 @@ This feature allows you to import music from a PLEX server to a playlist in Tauo
 > **AUR** users: Install python-plexapi to enable
 
 1. Make sure you have a PLEX server running and accessible
-2. Open config.txt `MENU` > `Function` > `Open Config File` and fill the following three fields (No space after =):
+2. Open `config.txt`. You can find this by going `MENU` > `Function` > `Open Config File`. Fill the following three fields:
 
    >plex-username=
 
@@ -15,7 +15,7 @@ This feature allows you to import music from a PLEX server to a playlist in Tauo
 
     For the server name, you can find this in the PLEX dashboard. By default it usually is the servers hostname.
 
-3. Restart the application
+3. Restart Tauon Music Box if open
 
 4. Click `MENU` > `Function` > `Import PLEX music` to import your collection to a new playlist.
 
