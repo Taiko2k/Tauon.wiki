@@ -14,7 +14,7 @@ Blocked:
 
  - **[Arch Linux]** IME input is non-functional https://bugs.archlinux.org/task/59260?project=1&string=sdl2 
  - Clicking to focus window sometimes does not register a click (SDL bug?)
- - Possible pop's and crackles in audio for a short duration after first starting player (Bass bug? Pulseaudio bug?)
+ - Pop's and crackles in audio for a short duration after first starting player (Bass bug? Pulseaudio bug?)
  - **[Wayland native]** Cursor size does not match system size (SDL bug)
 
 Hard:
