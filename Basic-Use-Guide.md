@@ -93,11 +93,11 @@ You can view the queue by opening the left side playlist panel (button in top le
     
     - Right click the **repeat** mode button and select `Repeat Album` from the menu.
 
- - **Shuffle Album Mode**: Starts a random album after the current one finishes.
+ - **Album Shuffle Mode**: Starts a random album after the current one finishes.
 
     - Right click the **Shuffle** mode button and select `Random Albums` from the menu.
 
- - **Shuffle within Single Album Mode**: Plays random tracks within a single album.
+ - **Shuffle within a single album**: Plays random tracks within a single album.
     
     - Enable both **Album repeat mode** as above ***and*** the standard single track shuffle/random mode
 
