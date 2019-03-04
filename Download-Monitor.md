@@ -5,9 +5,11 @@
 Its mainly intended to work with Bandcamp downloads, but can work with other types of downloads too. It currently works with:
 
 - [x] Zip archives 
-- [x] RAR archives <sub>requires unrar</sub>
-- [x] 7z archives <sub>requres p7zip (p7zip-full on Ubuntu)</sub>
+- [x] RAR archives <sub>requires `unrar`</sub>
+- [x] 7z archives <sub>requres `p7zip` (`p7zip-full` on Ubuntu)</sub>
 - [x] Folders
+
+> **Flatpak Note**: In addition for RAR and 7z functionality, you will need to give permissions to access external programs: `sudo flatpak override com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
 
 ### To Enable
 
