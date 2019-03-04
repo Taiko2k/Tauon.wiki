@@ -54,7 +54,7 @@ There are two ways of doing this:
 ### Gallery View
 
  - To enter gallery view, click **MENU** then click the second icon from top ***or*** press mouse button 4 *(The one on the side closest to you if you have a 5 button mouse (Mouse button 5 opens and closes the side panel)).*
- - Clicking an album picture plays the album.
+ - Double click an album picture to play the album. (You can change this to a single click in settings in the 'view' tab) 
  - To select an album using the keyboard only: Press <kbd>Tab</kbd> to toggle gallery keyboard control mode.
 
 ### Playlist Management
@@ -78,27 +78,27 @@ You can view the queue by opening the left side playlist panel (button in top le
 
   > **Note** Right click empty area below to reveal context menu
 
-> **Feature**: Queue takes priority over auto-stop. Auto-stop will activate once queue has finished.
+> **Feature**: Queue takes priority over auto-stop. Therefore auto-stop will activate once queue has finished.
 
 ### Moving Tracks
 
  - A single track can be quickly copied to the end of another playlist by dragging it onto a playlist tab.
- - Single tracks can be repositioned within a playlist by holding shift while dragging.
- - To move a album block, click the title and drag.
+ - Single tracks can be repositioned within a playlist by holding <kbd>shift</kbd> while dragging.
+ - To move a album block section, click the title and drag.
  - To make a selection of tracks, click the first track, then hold shift and click the last track.
 
 ### Advanced playback modes
 
  - **Album Repeat Mode**: Repeats from beginning of album once end is reached.
     
-    To activate:
-
     - Right click the **repeat** mode button and select `Repeat Album` from the menu.
 
+ - **Shuffle Album Mode**: Starts a random album after the current one finishes.
 
- - **Album Shuffle Mode**: Plays random tracks within a single album.
+    - Right click the **Shuffle** mode button and select `Random Albums` from the menu.
+
+ - **Shuffle within Single Album Mode**: Plays random tracks within a single album.
     
-    To activate:
     - Enable both **Album repeat mode** as above ***and*** the standard single track shuffle/random mode
 
 
