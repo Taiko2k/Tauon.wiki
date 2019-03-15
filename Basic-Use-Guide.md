@@ -110,4 +110,4 @@ You can view the queue by opening the left side playlist panel (button in top le
  - **Revert**: Resumes from the previous position of the previous track played.
     > Useful if you accidentally change track and want to return immediately back where you left off
 
- - **Lock Playlist**: This feature allows you to avoid accidentally deleting or modifying a playlist. Note that is intended to *avoid* accidents but does not prevent all forms of modification.
+ - **Lock Playlist**: This feature allows you to avoid accidentally deleting a playlist. Note that is intended to *avoid* accidents but does not prevent all forms of modification. You can still add tracks to a locked playlist.
