@@ -9,10 +9,10 @@ Low Priority:
 - CUE sheets representing files greater than 99 minutes import with incorrect times
 - Tracks not in a bottom level folder may not be sorted together when using 'standard sort'
 - Scale factor does not affect album art
+- Networked tracks do not function with outbound broadcast function
 
 Blocked:
 
- - **[???]** - Window flashes and audio stalls after first reboot.
  - **[Arch Linux]** IME input is non-functional https://bugs.archlinux.org/task/59260?project=1&string=sdl2 
  - Clicking to focus window sometimes does not register a click (SDL bug?)
  - Pop's and crackles in audio for a short duration after first starting player (Bass bug? Pulseaudio bug?)
@@ -24,4 +24,3 @@ Hard:
  - Keyboard shortcuts are not user mappable
  - No keyboard support for menu navigation
  - Spectrogram scroll animation is slightly jerky
- - Laggy drawing when resizing window
