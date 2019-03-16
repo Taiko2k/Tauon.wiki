@@ -13,7 +13,7 @@ Being on the heavier side for CPU usage, this may not be suitable for laptops wh
 
 User privacy has been a design priority.
 
-There are no plans to include any telemetry or automatic update checking. Standard use of the application should not produce any network activity unless required by user action. 
+Standard use of the application should not produce any network activity unless required by user action. 
 
 User data stored locally may be sent out as required such as in the following cases:
 
