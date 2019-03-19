@@ -2,7 +2,7 @@
 
  - [Basic Use Guide](https://github.com/Taiko2k/tauonmb/wiki/Basic-Use-Guide)
  - [Keyboard Shortcuts](https://github.com/Taiko2k/tauonmb/wiki/Keyboard-Shortcuts)
- - [Context Menu Function](https://github.com/Taiko2k/TauonMusicBox/wiki/Context-Menu-Details)
+ - [Context Menu Functions](https://github.com/Taiko2k/TauonMusicBox/wiki/Context-Menu-Details)
  - [Q&A](https://github.com/Taiko2k/tauonmb/wiki/Q&A)
 
 #### Features
