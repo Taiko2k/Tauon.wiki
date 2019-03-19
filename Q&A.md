@@ -23,6 +23,17 @@ User data stored locally may be sent out as required such as in the following ca
 - Activating 'Start Broadcast' listens and accepts network connections to stream audio
 - Activating metadata page starts a web server and listens and accepts network connections to serve metadata and image files in folder of the broadcasting track.
 
+**Q: Amazing. Is there any reason I wouldn't want to use this player?**
+
+I'm not here to BS you, so here are some reasons I can think of.
+
+ - You want minimal CPU usage. Tauon is a little on the high side.
+ - You want a player that uses library based organization. (Tauon is playlist based)
+ - You want an app that matches the visual style of your desktop environment. (Tauon uses a custom UI)
+ - You demand 100% open source. Tauon uses BASS which is proprietary. There is a GStreamer backend mode, however it currently needs some work and lacks feature implementation.
+ - You need sync functionality (I have zero interest in implementing ipod/iphone support)
+
+
 **Q: What is the license?**
 
 The source code and files written by me in this git repository are released under the GPLv3. However included BASS libraries in packages are closed source / proprietary and cannot be freely distributed commercially. See http://www.un4seen.com/ for further details on BASS.
