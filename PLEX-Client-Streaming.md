@@ -1,4 +1,4 @@
-> **Note**: This function is experimental. Your feedback in its performance is welcome.
+> **Note**: This function is experimental. Your feedback on its performance is welcome.
 
 This feature allows you to import music from a PLEX server to a playlist in Tauon Music Box.
 
