@@ -4,19 +4,19 @@ Requires [Visual C++ Redistributable 2015](https://www.microsoft.com/en-us/downl
 
 Testing Windows support as of v4.0.0
 
-For Transcoding: 
+#### For Transcoding: 
 
  - Create a folder named `encoder` in data directory (TauonMusicBox in home music folder) and place `ffmpeg.exe` in this folder
 
-For Edit with Picard:
+#### For Edit with Picard:
 
  - Update location in `config.txt` in data dir (TauonMusicBox in home music folder)
 
-Not working:
+#### Not working:
 
  - RAR, 7Z support
  - FLAC extract image support
 
-Not tested:
+#### Not tested:
 
  - PLEX Streaming
