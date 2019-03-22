@@ -1,3 +1,7 @@
+Requires [Visual C++ Redistributable 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+
+
+
 Testing Windows support as of v4.0.0
 
 For Transcoding: 
