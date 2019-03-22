@@ -1,8 +1,10 @@
-(As of v3.9.2)
+(As of v4.0.0)
 
 To improve font rendering, Tauon will symlink the flatpak sandbox to your local fontconfig at `~/.config/fontconfig`. (Only settings here will be read, global settings wont be).
 
-It may be necessary to update the cache?
+For example, if you want subpixel rendering, you will need to have that enabled at `~/.config/fontconfig`.
+
+If its not working, try update the cache?
 
 1.  Run Tauon Music Box at least once (then close)
 2. `flatpak run --command=sh com.github.taiko2k.tauonmb`
