@@ -10,7 +10,7 @@ Testing Windows support as of v4.0.0
 
 #### For Edit with Picard:
 
- - Update location in `config.txt` in data dir (TauonMusicBox in home music folder)
+ - Should work with 32bit MusicBrainz Picard out of box, otherwise, update location in `config.txt` in data dir (TauonMusicBox in home music folder)
 
 #### Not working:
 
