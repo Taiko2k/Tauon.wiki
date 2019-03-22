@@ -1,4 +1,4 @@
-Requires [Visual C++ Redistributable 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+Requires [Visual C++ Redistributable 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48145). If you get an error message on starting Tauon Music Box, this is likely the cause.
 
 
 
