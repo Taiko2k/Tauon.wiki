@@ -1,10 +1,10 @@
 Flatpak (currently) does not appear to utilize the host font configuration.
 
-To improve font rendering, Tauon will symlink the flatpak sandbox to your local fontconfig at `~/.config/fontconfig`. (As of v4.0.0) (Only settings here will be read, global settings wont be).
+To improve font rendering, Tauon will symlink the flatpak sandbox to your local fontconfig at `~/.config/fontconfig`. (Only settings here will be read, global settings wont be).
 
-For example, if you want subpixel rendering, you will need to have that enabled at `~/.config/fontconfig`.
+For example, if you want subpixel rendering, you will need to have that enabled at `~/.config/fontconfig`. Also things like fallback fonts for non-Latin glyphs etc. (Note the default font used in Tauon is Noto Sans)
 
-If its not working, try update the cache?
+You may need to update the cache for the fontconfig to apply:
 
 1.  Run Tauon Music Box at least once (then close)
 2. `flatpak run --command=sh com.github.taiko2k.tauonmb`
