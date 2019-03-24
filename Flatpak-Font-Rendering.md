@@ -1,8 +1,8 @@
 Flatpak (currently) does not appear to utilize the host font configuration.
 
-To improve font rendering, Tauon will symlink the flatpak sandbox to your local fontconfig at `~/.config/fontconfig`. (Only settings here will be read, global settings wont be).
+To improve font rendering to match your host configuration, Tauon will symlink the flatpak sandbox to your local fontconfig at `~/.config/fontconfig`. (However only settings here will be read, global settings wont be).
 
-For example, if you want subpixel rendering, you will need to have that enabled at `~/.config/fontconfig`. Also things like fallback fonts for non-Latin glyphs etc. (Note the default font used in Tauon is Noto Sans)
+For example, if you want subpixel rendering, you will need to have that enabled at `~/.config/fontconfig`.
 
 You may need to update the cache for the fontconfig to apply:
 
