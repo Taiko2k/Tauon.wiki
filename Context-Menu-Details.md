@@ -3,11 +3,11 @@
 
 | Entry | Details |
 |--------------|---------|
-| New&nbsp;Playlist       | Makes a new playlist. Will be given the title `New Playlist (n)` but you can change it. The name doesn't have to be unique. There are two names you can give that have special functions: <ul><li>`Downloads` will be the target of items imported by clicking the download indicator.</li><li>`Default` will be the target of items imported by using "Open With" from an external applicaiton.</li></ul> |
+| New&nbsp;Playlist       | Makes a new playlist. Will be given the title `New Playlist (n)` but you can change it. The name doesn't have to be unique. There are two names you can give that have special functions: <ul><li>`Downloads` will be the target of items imported by clicking the download indicator.</li><li>`Default` will be the target of items imported by using "Open With" from an external application.</li></ul> |
 | Open&nbsp;Stream  | See [Inbound Streaming](https://github.com/Taiko2k/tauonmb/wiki/Inbound-Streaming). | 
 | Export as CSV | Exports details from database to a CSV file in the data directory. Please note that this function may not be reliable and may not produce a valid CSV file.|
 | Play&nbsp;History&nbsp;to&nbsp;New&nbsp;Playlist       | Creates a playlist of the playback history at the time of activation. Note that playback history is limited to approx 100 tracks.          |
-| Reset Image Cache       | Useful if you add new artwork to a folder and want it to be displayed immediatly without restarting the application.         |
+| Reset Image Cache       | Useful if you add new artwork to a folder and want it to be displayed immediately without restarting the application.         |
 | Remove Missing Tracks       | Every item in the database will be checked and removed if associated file cannot be found. |
 | Mark Missing as Found | All greyed out tracks due to missing file will be un-greyed out. |
 | Start Broadcast | See [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting) |
@@ -24,8 +24,8 @@
 | Clear | Remove all tracks in playlist |
 | Delete | Deletes the playlist. You can middle-mouse/wheel click a tab as a shortcut to delete. You can press <kbd>Ctrl</kbd> + <kbd>z</kbd> to undo this as long as the application remains open. |
 | Sorted... | Creates a **new playlist** from the current with applied function. |
-| Sort&nbsp;by&nbsp;Filepath | Sorts tracks **inplace** according to filepath alphabetically. Note that this *may* be different to the order they were imported. |
-| Sort&nbsp;Year&nbsp;per&nbsp;Artist | Sorts each folder by release year by artist **inplace**. (So artists stay together and show their discography chronologically) |
+| Sort&nbsp;by&nbsp;Filepath | Sorts tracks **in-place** according to filepath alphabetically. Note that this *may* be different to the order they were imported. |
+| Sort&nbsp;Year&nbsp;per&nbsp;Artist | Sorts each folder by release year by artist **in-place**. (So artists stay together and show their discography chronologically) |
 | Rescan Folder | See [Basic Use Guide # Updating Tracks](https://github.com/Taiko2k/TauonMusicBox/wiki/Basic-Use-Guide#updating-tracks). |
 | Paste | Copy tracks to end of this playlist. (From internal clipboard only) |
 | Append Playing | Add the currently playing track to end of this playlist. |
