@@ -5,7 +5,7 @@
 |--------------|---------|
 | New&nbsp;Playlist       | Makes a new playlist. Will be given the title `New Playlist (n)` but you can change it. The name doesn't have to be unique. There are two names you can give that have special functions: <ul><li>`Downloads` will be the target of items imported by clicking the download indicator.</li><li>`Default` will be the target of items imported by using "Open With" from an external applicaiton.</li></ul> |
 | Open&nbsp;Stream  | See [Inbound Streaming](https://github.com/Taiko2k/tauonmb/wiki/Inbound-Streaming). | 
-| Export as CSV | Exports details from database to a CSV file. Please note that this function may not be reliable and may not produce a valid CSV file.|
+| Export as CSV | Exports details from database to a CSV file in the data directory. Please note that this function may not be reliable and may not produce a valid CSV file.|
 | Play&nbsp;History&nbsp;to&nbsp;New&nbsp;Playlist       | Creates a playlist of the playback history at the time of activation. Note that playback history is limited to approx 100 tracks.          |
 | Reset Image Cache       | Useful if you add new artwork to a folder and want it to be displayed immediatly without restarting the application.         |
 | Remove Missing Tracks       | Every item in the database will be checked and removed if associated file cannot be found. |
