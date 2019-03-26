@@ -12,7 +12,7 @@
 | Mark Missing as Found | All greyed out tracks due to missing file will be un-greyed out. |
 | Start Broadcast | See [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting) |
 | Scrobbling is Paused/Active | Use to temporarily stop scrobbling (This only shows if a scrobbler is enabled in settings) |
-| Show Playing in Discord | (AUR release only) Use Discord Rich Presence to show your Discord friends what you're listening to. Will only be shown if Discord is running first when application is opened. |
+| Show Playing in Discord | (AUR release only) Use Discord Rich Presence to show your Discord friends what you're listening to. This option is shown when enabled in settings. |
 | Exit | Closes the application. Same as pressing the X button. |
 
 ### Playlist Tab Menu
