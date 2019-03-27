@@ -1,4 +1,4 @@
-Unfortunately the following features are not currently implemented and will be unavailable if using GStreamer: 
+The following features are not currently implemented and will be unavailable if using GStreamer: 
 
 - ReplayGain
 - Inbound and Outbound streaming
