@@ -38,7 +38,7 @@ There are two ways of doing this:
 
  - Right click the **play button** to **jump** the view back to the currently playing track after scrolling or switching away.
 
- > **Super Feature:** If there is a matching track in the currently viewed playlist, it will be jumped to and will be set to be the playing track.
+ > **Super Feature:** If there is an identical track in the currently viewed playlist, it will be jumped to instead and set to be the current active track and playlist.
 
 ### Track Navigation
 
@@ -59,9 +59,9 @@ There are two ways of doing this:
 
 ### Playlist Management
 
- - Playlist tabs can be rearranged by dragging them onto one another.
- - If shift is held when mouse is released, the playlist will be appended onto and merged. *(Notice the blue/green indicator)*
- - If there isn't room on the top bar to show all the playlists, you can view them all by opening the playlist side panel (The button in the far top left corner). From here you can also hide playlists from the top panel by clicking the green toggle switches.
+ - Playlist tabs can be rearranged by dragging them.
+ - If <kbd>shift</kbd> is held when mouse is released, the playlist will be appended onto and merged. *(Notice the blue/green indicator)*
+ - If there isn't room on the top bar to show all the playlists, you can view them all by opening the playlist side panel (The button in the far top left corner). From here you can also hide playlists from the top panel by clicking the toggle switches.
 
 ### Enqueuing Tracks
 
@@ -78,12 +78,12 @@ You can view the queue by opening the left side playlist panel (button in top le
 
   > **Note** Right click empty area below to reveal context menu
 
-> **Feature**: Queue takes priority over auto-stop. Therefore auto-stop will activate once queue has finished.
+> **Feature**: Queue takes priority over auto-stop, therefore auto-stop will activate once queue has finished.
 
 ### Moving Tracks
 
  - A single track can be quickly copied to the end of another playlist by dragging it onto a playlist tab.
- - Single tracks can be repositioned within a playlist by holding <kbd>shift</kbd> while dragging.
+ - Single tracks can be re-positioned within a playlist by holding <kbd>shift</kbd> while dragging.
  - To move a album block section, click the title and drag.
  - To make a selection of tracks, click the first track, then hold shift and click the last track.
 
