@@ -34,11 +34,12 @@ These are currently hard-coded so unfortunately there is no setting to change th
 |***Rename current playlist***| <kbd>Ctrl</kbd> + <kbd>R</kbd>
 |***Add selected track to queue***| <kbd>Ctrl</kbd> + <kbd>Q</kbd>
 |***Play/Pause***| <kbd>Space</kbd>
+|***Toggle playlist side panel*** | <kbd>~</kbd> (tilde)  
 |***Toggle playlist breaks*** | <kbd>F1</kbd>  
 |***Cycle theme***            | <kbd>F2</kbd>   
 |***Toggle auto theme***            | <kbd>F3</kbd>  
 |***Quick find playing artist*** | <kbd>F4</kbd>  
-|*Toggle lyrics showcase* | <kbd>F5</kbd>  
+|**Toggle lyrics showcase** | <kbd>F5</kbd>  
 |*Reserved* | <kbd>F6</kbd> 
 |*Dev use only* | <kbd>F7</kbd>   
 |*Reserved* | <kbd>F8</kbd> 
