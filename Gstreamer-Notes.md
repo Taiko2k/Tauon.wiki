@@ -1,6 +1,7 @@
 The following features are not currently implemented and will be unavailable if using GStreamer: 
 
 - ReplayGain
+- Graphic EQ
 - Inbound and Outbound streaming
 - Audio Visualizers
 - Audio fading/crossfading
