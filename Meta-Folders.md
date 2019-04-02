@@ -14,7 +14,7 @@ If you have a large music collection that is divided into multiple sub folders, 
 
 To find this feature, open the album gallery and move the mouse pointer to the far right side of the window. 
 
-As above, for best performance this will require your collection separated into folders. A minimum if three is required, such as:
+As above, for best performance this will require your collection separated into folders. A minimum of three is required, such as:
 
 ```
 /music/rock/artists/...
