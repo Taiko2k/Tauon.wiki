@@ -12,7 +12,7 @@ The intended purpose is for easy compression and copying of music to a PMP/DAP o
 
 1. Ensure FFMPEG is avaliable.
      - [Linux] Install ffmpeg using your distro's package manager. (Probably already installed. Already bundled with Flatpak)
-     - [Windows] Place `ffmpeg.exe` in a folder named `encoder` in the user data directory, e.g. `C:\Users\Example\Music\TauonMusicBox\encoder\ffmpeg.exe`
+     - [Windows] Find, download and place `ffmpeg.exe` in a folder named `encoder` in the user data directory, e.g. `C:\Users\Example\Music\TauonMusicBox\encoder\ffmpeg.exe`
      - If you need MP3 output, repeat for LAME. (Not available with Flatpak version)
 
 2. Set **codec** and **bitrate** settings in `MENU` > `Settings...` > `Transcode`
