@@ -20,13 +20,13 @@ The intended purpose is for easy compression and copying of music to a PMP/DAP o
           > **Tip:** Enabling the **'write as .ogg extension'** setting will improve compatibility on Android
      - 96kbps OGG, or 128kbs MP3 provide comparable quality and are more widely compatible.
 
-     - The FLAC option should only be used to convert other lossless audio files. Note that the generated picture will still be a lossy thumbnail. (So you should delete it manually copy any original image.)
+     - The FLAC option should only be used to convert from other lossless audio files. Note that the generated picture will still be a lossy thumbnail, so you should delete it manually copy any original image to maintain quality.
 
 3. Right click a track and select, `Transcode Folder` to transcode all the tracks in the folder/block to which the track resides. Wait for it to finish.
 
    > **Hint:** It doesn't matter which track of an album you click, it will still transcode the whole album/block.
 
-   > **Troubleshooting:** If the yellow text in the top panel does not change for an extended amount of time, the transcode may have stalled. In this case you will need to restart the application as there is currently no handling on errors.
+   > **Troubleshooting:** If the yellow status text in the top panel does not change for an extended amount of time, the transcode may have stalled. In this case you will need to restart the application as there is currently no handling on errors.
 
 To see the resulting folders in your file manager. Press F9. You can then copy these folders to your device using your file manager.
 
