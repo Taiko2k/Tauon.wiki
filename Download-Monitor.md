@@ -11,6 +11,8 @@ Its mainly intended to work with Bandcamp downloads, but can work with other typ
 
 > **Flatpak Note**: In addition for RAR and 7z functionality, you will need to give permissions to access external programs: `sudo flatpak override com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
 
+> **Windows Note**: Only folders and `.zip` archives are supported. 
+
 ### To Enable
 
  - Go to `MENU` > `Settings` > `Function`.
@@ -23,7 +25,7 @@ Its mainly intended to work with Bandcamp downloads, but can work with other typ
  - The archive will be extracted and files imported to the current playlist.
     > **Feature:** If you have a playlist named `Downloads`, it will always be switched to and used instead.
 
-> **Tip**: If you want to dismiss the indicator, you can right click it and click `Dismiss`
+> **Tip**: If you want to dismiss the indicator, you can right click it and click `Dismiss`.
 
 > **Note**: Only items in the base download directory are monitored. Sub-folders are not monitored.
 
