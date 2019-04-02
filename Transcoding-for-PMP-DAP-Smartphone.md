@@ -1,19 +1,19 @@
 ### Details
 
-This function transcodes albums to a dedicated output folder.
+This function transcodes albums to a single dedicated output folder.
 
  - The original files and folders are not modified
  - Each album is put in its own folder in the output directory
  - Metadata is kept. A thumbnail image is generated from the first track in the batch
- - Uses FFMPEG
 
-The intended purpose for easy compression and copying of music to a PMP/DAP or Android smartphone.
+The intended purpose is for easy compression and copying of music to a PMP/DAP or Android smartphone.
 
 ## How to:
 
 1. Ensure FFMPEG is avaliable.
-     - Install ffmpeg using your distro's package manager. (Probably already installed. Already bundled with Flatpak)
-     - If you need MP3 output, install LAME. (Not available with Flatpak version)
+     - [Linux] Install ffmpeg using your distro's package manager. (Probably already installed. Already bundled with Flatpak)
+     - [Windows] Place `ffmpeg.exe` in a folder name `encoder` in the user data directory, e.g. `C:\Users\Example\Music\TauonMusicBox\encoder\ffmpeg.exe`
+     - If you need MP3 output, repeat for LAME. (Not available with Flatpak version)
 
 2. Set **codec** and **bitrate** settings in `MENU` > `Settings...` > `Transcode`
      - 64Kbps OPUS provides decent sound quality with small file size, but not many players are compatible with it.
