@@ -6,7 +6,7 @@ To enable, go `MENU` > `Settings...` > `Function` > `Enable guitar chord lyrics`
 
 With this enabled, the 'Showcase Lyrics' view will prefer showing chord lyrics over normal lyrics.
 
-To import, you will need to find lyrics then paste them using "Paste Chord Lyrics" in the right click context menu of the 'Showcase Lyrics' view.
+To import, you will need to find lyrics then paste them using `Paste Chord Lyrics` in the right click context menu of the 'Showcase Lyrics' view.
 
 The format accepted by this is with chords on their own line such as like this:
 
