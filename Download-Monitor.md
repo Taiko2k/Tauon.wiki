@@ -20,8 +20,8 @@ Its mainly intended to work with Bandcamp downloads, but can work with other typ
 
 ### To Use
 
- - **Download an archive** containing music to your home downloads folder `~/Downloads`.
- - In the top panel, next to the MENU button, the download indicator should appear. **Click the indicator** when a number appears next to it. (This number shows how many archives are ready to import. It may take a moment for it to detect that a download has completed.)
+ 1. **Download an archive** containing music to your home downloads folder `~/Downloads`.
+ 2. In the top panel, next to the MENU button, the download indicator should appear after a moment. **Click the indicator** when a number appears next to it. (This number shows how many archives are ready to import. It may take another moment for it to detect that a download has completed.)
  - The archive will be extracted and files imported to the current playlist.
     > **Feature:** If you have a playlist named `Downloads`, it will always be switched to and used instead.
 
