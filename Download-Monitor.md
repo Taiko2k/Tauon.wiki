@@ -9,7 +9,7 @@ Its mainly intended to work with Bandcamp downloads, but can work with other typ
 - [x] 7z archives <sub>requres `p7zip` (`p7zip-full` on Ubuntu)</sub>
 - [x] Folders
 
-> **Flatpak Note**: In addition for RAR and 7z functionality, you will need to give permissions to access external programs: `sudo flatpak override com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
+> **Flatpak Note**: For RAR and 7z functionality, in addition to installing required programs on host, you will need to give permission to access external programs: `sudo flatpak override com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
 
 > **Windows Note**: Only folders and `.zip` archives are supported. 
 
