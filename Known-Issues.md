@@ -4,7 +4,7 @@ High Priority:
 
 Low Priority:
 
-- Can't calculate length of older versions of APE/WV files
+- Can't calculate length of older versions of APE files
 - Open stream text field overruns and doesn't truncate to its box
 - CUE sheets representing files greater than 99 minutes import with incorrect times
 - Tracks not in a bottom level folder may not be sorted together when using 'standard sort'
