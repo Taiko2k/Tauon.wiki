@@ -9,7 +9,7 @@ Low Priority:
 - CUE sheets representing files greater than 99 minutes import with incorrect times
 - Tracks not in a bottom level folder may not be sorted together when using 'standard sort'
 - Scale factor does not affect album art
-- Networked tracks do not function with outbound broadcast function
+- Networked tracks (Using PLEX) do not function with outbound broadcast function
 - Gapless playback with CUE files does not function when using the queue album function
 
 Blocked:
