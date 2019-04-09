@@ -9,7 +9,7 @@ This may cause font rendering to not match your host config.
 
 As a workaround, Tauon will symlink the flatpak sandbox to your local home fontconfig. 
 
-Not all distros have this user configuration by default. If the font rendering is not to your liking, see if `~/.config/fontconfig` is populated or not, if it isn't, for a workaround solution you *could*, copy in the files from the system configuration from `/etc/fonts/` / make sure the user fontconfig is configured to your liking.
+Not all distros have this user configuration by default. If the font rendering is not to your liking, see if `~/.config/fontconfig` is populated or not, if it isn't, for a workaround solution you *could* copy in the files from the system configuration from `/etc/fonts/` and/or make sure the user fontconfig is configured to your liking.
 
 
 ### Update the cache
