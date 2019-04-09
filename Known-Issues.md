@@ -10,6 +10,7 @@ Low Priority:
 - Tracks not in a bottom level folder may not be sorted together when using 'standard sort'
 - Scale factor does not affect album art
 - Networked tracks do not function with outbound broadcast function
+- Gapless playback with CUE files does not function when using the queue album function
 
 Blocked:
 
@@ -24,3 +25,4 @@ Hard:
  - Keyboard shortcuts are not user mappable
  - No keyboard support for menu navigation
  - Spectrogram scroll animation is slightly jerky
+
