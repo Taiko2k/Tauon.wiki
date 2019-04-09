@@ -1,5 +1,7 @@
 High Priority:
 
+ - Playback of FLAC files stalls with IO activity (waiting for upstream fix)
+
 Medium Priority:
 
 Low Priority:
