@@ -2,7 +2,7 @@
 
 To enable, go `MENU` > `Settings...` > `Function` > `Enable guitar chord lyrics`
 
-With this enabled, the 'Showcase Lyrics' view will prefer showing chord lyrics over normal lyrics.
+With this enabled, the 'Lyrics View' layout will prefer showing chord lyrics over normal lyrics.
 
 ### Import by pasting
 
