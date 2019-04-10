@@ -6,7 +6,7 @@ There are three kinds of lyrics that can be shown: ***Standard***, ***Timed*** a
 
 ## Standard type lyrics
 
-Standard lyrics are shown by default when available. They are stored in the internal database and can be sourced from 3 types of locations:
+Standard lyrics are shown by default when available. They are stored in the internal database and can be sourced from three types of locations:
 
  - From the audio files metadata tag. (Will automatically scan this when importing, or use the `Reload Metadata` function to manually re-scan)
  - By using the `Search LyricWiki` function.
