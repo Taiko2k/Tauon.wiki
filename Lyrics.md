@@ -1,22 +1,22 @@
 Lyrics are primarily shown in the "Lyrics View" layout. This layout showcases the currently playing track with album art, title and a visualization, replacing the later two with lyrics when available. 
 
-**Right click** anywhere in the Lyrics View layout **to reveal a context menu** that gives various operations regarding lyrics
+**Right click** anywhere in the Lyrics View layout **to reveal a context menu** that gives various operations regarding lyrics.
 
 There are three kinds of lyrics that can be shown: ***Standard***, ***Timed*** and ***Chord***.
 
-## Standard type lyrics
+## Standard Type Lyrics
 
 Standard lyrics are shown by default when available. They are stored in the internal database and can be sourced from three types of locations:
 
  - From the audio files metadata tag. (Will automatically scan this when importing, or use the `Reload Metadata` function to manually re-scan)
  - By using the `Search LyricWiki` function.
- - By pasting from clipboard using the `Paste Lyrics` function
+ - By pasting from clipboard using the `Paste Lyrics` function.
 
 Clicking `Clear Lyrics` will remove the lyrics from the internal database.
 
 > You can also view standard type lyrics from the left side panel. To enable showing lyrics here, right click in the side panel (under the album art box) and select `Show Lyrics`. 
 
-## Timed lyrics
+## Timed Lyrics
 
 Timed lyrics highlight the currently active line in the lyrics and scroll automatically.
 
@@ -31,7 +31,7 @@ The file format is made up of lines of the lyrics with each line taking the form
 
 When both standard and timed types are available, a button will be shown to switch between preferring to show either type.
 
-## Guitar Chord lyrics
+## Guitar Chord Lyrics
 
 This format highlights chords above each line of the lyrics.
 
