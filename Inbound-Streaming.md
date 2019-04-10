@@ -5,9 +5,9 @@ Compatible with HTTP streams only such as Shoutcast, Icecast etc. To open a stre
 1. Go to `MENU` > `Open Stream...`
 
 2. Type in or paste an address.
-  > **Tip:** The address must begin with `http://`
+   > **Tip:** The address must begin with `http://`
 
-  > **Tip:** You can manually copy these URLs out of m3u files if available.
+   > **Tip:** You can manually copy these URLs out of m3u files if available.
 
 3. Click **GO** to start playing.
 
