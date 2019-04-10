@@ -6,7 +6,7 @@ With this enabled, the 'Lyrics View' layout will prefer showing chord lyrics ove
 
 ### Import by pasting
 
-To import, you will need to find lyrics then paste them using `Paste Chord Lyrics` in the right click context menu of the 'Showcase Lyrics' view.
+To import, you will need to find lyrics then paste them using `Paste Chord Lyrics` in the right click context menu of the 'Lyrics View'.
 
 The format accepted by this is with chords on their own line such as like this:
 
