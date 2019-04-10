@@ -54,7 +54,7 @@ There are two ways of doing this:
 ### Gallery View
 
  - To enter gallery view, click **MENU** then click the second icon from top ***or*** press mouse button 4 *(The one on the side closest to you if you have a 5 button mouse (Mouse button 5 opens and closes the side panel)).*
- - Double click an album picture to play the album. (You can change this to a single click in settings in the 'view' tab) 
+ - Click an album picture to play the album. (You can change this to a double click in settings in the 'view' tab) 
  - To select an album using the keyboard only: Press <kbd>Tab</kbd> to toggle gallery keyboard control mode.
 
 ### Playlist Management
