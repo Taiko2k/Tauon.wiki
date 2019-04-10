@@ -20,7 +20,7 @@ Clicking `Clear Lyrics` will remove the lyrics from the internal database.
 
 Timed lyrics highlight the currently active line in the lyrics and scroll automatically.
 
-Timed lyrics are loaded from `.lrc` files. These need to be in the same location as the source audio file and need to have the same filename. For example; `clocks.mp3` and `clocks.lrc` in the same folder.
+Timed lyrics are loaded from `.lrc` files. These need to be in the same location as the source audio file and need to have the same filename in order to be detected. For example, having `clocks.mp3` and `clocks.lrc` in the same folder.
 
 The file format is made up of lines of the lyrics with each line taking the format of `[mm:ss.ms]words` such as follows:
 
