@@ -1,0 +1,30 @@
+### Tauon Music Box
+
+ - Created by Taiko2k
+
+#### Additional code contribution by Github users:
+
+ - gSilas
+
+### 3rd party software used.
+
+- BASS http://www.un4seen.com/
+- hsaudiotag https://github.com/hsoft/hsaudiotag (Used for reading MP3 partly and WMA tag reading) 
+- Send2Trash https://github.com/hsoft/send2trash
+- Stagger https://github.com/lorentey/stagger (Used for reading MP3/ID3 tags)
+- SDL https://www.libsdl.org/
+- Pillow https://github.com/python-pillow/Pillow
+- Pycairo https://github.com/pygobject/pycairo
+- Pylast https://github.com/pylast/pylast
+- Noto Fonts https://www.google.com/get/noto/
+- Flask http://flask.pocoo.org/
+- Python-PlexAPI https://github.com/pkkid/python-plexapi
+- pypresence https://github.com/qwertyquerty/pypresence
+- infi.systray https://github.com/DungFu/infi.systray
+- pywin32 https://github.com/mhammond/pywin32
+
+### Additional testing and thanks:
+
+ - Tyzmodo
+ - C0rn3j
+ - Solarunit
