@@ -18,6 +18,7 @@
  - [Folder Transfer](https://github.com/Taiko2k/tauonmb/wiki/Intelligent-Folder-Mover)
  - [Fix Japanese Mojibake](https://github.com/Taiko2k/tauonmb/wiki/Japanese-Mojibake)
  - [Transcoding](https://github.com/Taiko2k/tauonmb/wiki/Transcoding-for-PMP-DAP-Smartphone)
+ - [Lyrics](https://github.com/Taiko2k/TauonMusicBox/wiki/Lyrics)
  - [Guitar Chord Lyrics](https://github.com/Taiko2k/tauonmb/wiki/Guitar-Chord-Lyrics)
 
 #### Network Sources
