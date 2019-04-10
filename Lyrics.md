@@ -33,4 +33,6 @@ When both standard and timed types are available, a button will be shown to swit
 
 ## Guitar Chord lyrics
 
-These will be shown when available and the setting `Enable chord lyrics` is on. This will take precedence over the former two lyric types. For further details see the [Guitar Chord Lyrics](https://github.com/Taiko2k/tauonmb/wiki/Guitar-Chord-Lyrics) wiki page.
+This format highlights chords above each line of the lyrics.
+
+These will be shown when available if the setting `Enable chord lyrics` is on. This will take precedence over the former two lyric types. For further details see the [Guitar Chord Lyrics](https://github.com/Taiko2k/tauonmb/wiki/Guitar-Chord-Lyrics) wiki page.
