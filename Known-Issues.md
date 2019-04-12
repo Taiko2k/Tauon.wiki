@@ -1,7 +1,5 @@
 High Priority:
 
- - Playback of FLAC files stalls with IO activity (waiting for upstream fix)
-
 Low Priority:
 
 - Can't calculate length of older versions of APE files
