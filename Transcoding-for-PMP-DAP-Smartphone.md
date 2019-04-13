@@ -25,7 +25,7 @@ The intended purpose is for easy compression and copying of music to a PMP/DAP o
 
    > **Hint:** It doesn't matter which track of an album you click, it will still transcode the whole album/block.
 
-   > **Troubleshooting:** If the yellow status text in the top panel does not change for an extended amount of time, the transcode may have stalled. In this case you will need to restart the application as there is currently no handling on errors.
+   > **Troubleshooting:** If the progress bar in the top panel does not change for an extended amount of time, the transcode may have stalled. In this case you will need to restart the application as there is currently no handling on errors.
 
 To see the resulting folders in your file manager. Press F9. You can then copy these folders to your device using your file manager.
 
