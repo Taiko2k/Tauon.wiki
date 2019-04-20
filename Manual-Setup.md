@@ -1,4 +1,4 @@
-This guide may be out of date, see the PKGBUILD or Flatpak manifest for working examples.
+This guide may be out of date and not list exact steps. You can reference the PKGBUILD or Flatpak manifest as a working example.
 
 ## Guide for manual setup on Linux (Generic)
 
