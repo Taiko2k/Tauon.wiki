@@ -28,3 +28,4 @@
  - Tyzmodo
  - C0rn3j
  - Solarunit
+ - legacychimera247
