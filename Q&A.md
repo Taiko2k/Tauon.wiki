@@ -1,7 +1,7 @@
 
 **Q: Are there downloads for Windows?**
 
-Latest release with Windows support is v4.1.0. Note that quality assurance and support is primarily focused on the Linux version.
+See releases tab for latest installer. Note that quality assurance and support is primarily focused on the Linux version.
 
 **Q: Is this application lightweight?**
 
