@@ -7,7 +7,7 @@
 | Open&nbsp;Stream  | See [Inbound Streaming](https://github.com/Taiko2k/tauonmb/wiki/Inbound-Streaming). | 
 | Export as CSV | Exports details from database to a CSV file in the data directory. Please note that this function may not be reliable and may not produce a valid CSV file.|
 | Play&nbsp;History&nbsp;to&nbsp;New&nbsp;Playlist       | Creates a playlist of the playback history at the time of activation. Note that playback history is limited to approx 100 tracks.          |
-| Reset Image Cache       | Useful if you add new artwork to a folder and want it to be displayed immediately without restarting the application.         |
+| Reset Image Cache       | For use in troubleshooting. Will reset all cached thumbnails.         |
 | Remove Missing Tracks       | Every item in the database will be checked and removed if associated file cannot be found. |
 | Mark Missing as Found | All greyed out tracks due to missing file will be un-greyed out. |
 | Start Broadcast | See [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting) |
