@@ -18,6 +18,7 @@ Standard use of the application should not produce any network activity unless r
 User data stored locally may be sent out as required such as in the following cases:
 
 - Enabling the 'Artist Info' UI panel sends the currently playing artist name to Last.fm
+- Enabling the 'Artist list panel' sends any/all artist names in current playlist to Last.fm
 - Enabling Last.fm scrobbling and/or ListenBrainz sends metadata (track title, artist, album) of the currently playing track to respective websites.
 - Selecting 'Fetch Lyrics' sends track metadata (Track title, artist) to LyricWiki
 - Activating 'Start Broadcast' listens and accepts network connections to stream audio
