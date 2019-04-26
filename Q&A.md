@@ -32,7 +32,7 @@ Here are some reasons I can think of.
  - You want a player that uses library based / automatic organization. Tauon Music Box is playlist based.
  - You want an app that matches the visual style of your desktop environment. Tauon Music Box uses a custom user interface.
  - You demand 100% open source. Tauon Music Box uses BASS which is proprietary. There is a GStreamer backend mode, however it currently needs some work and lacks feature implementation.
- - You need sync functionality. I have no interest in Apple iPod/iPhone support and I don't plan on implementing MTP support.
+ - You need sync functionality. Tauon Music Box currently has no built-in functionality for this.
 
 
 **Q: What is the license?**
