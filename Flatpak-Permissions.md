@@ -5,7 +5,7 @@ For each function you want, run the associated command to unlock permission.
  - **Full filesystem access**
      - `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=host`
      - Alternatively you could selectively symlink folders to your home music folder
- - **Edit with Picard** (This permission will allow the application to run commands in the host environment.)
+ - **Edit with Picard** (This permission will allow running commands in the host environment.)
      - `sudo flatpak override com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
     > **Note**: Only host installed (non-flatpak) Picard is supported
  - **Output device selection** 
