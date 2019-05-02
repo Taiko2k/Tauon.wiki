@@ -2,7 +2,6 @@ High Priority:
 
 Low Priority:
 
-- Scanning OGG files is very slow
 - Can't calculate length of older versions of APE files
 - Open stream text field overruns and doesn't truncate to its box
 - CUE sheets representing files greater than 99 minutes import with incorrect times
