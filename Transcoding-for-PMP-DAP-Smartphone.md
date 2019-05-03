@@ -1,6 +1,6 @@
 ### Details
 
-This function transcodes albums to a single dedicated output folder.
+By default, this function transcodes albums to a single dedicated output folder.
 
  - The original files and folders are not modified
  - Each album is put in its own folder in the output directory
@@ -29,3 +29,7 @@ The intended purpose is for easy compression and copying of music to a PMP/DAP o
 
 To see the resulting folders in your file manager. Press F9. You can then copy these folders to your device using your file manager.
 
+### Additional modes
+
+ - You can have the source tracks deleted and **replaced** by new output tracks by enabling the setting `Transcode files inplace`
+ - You can transcode ***single*** tracks by holding shift while pressing `Transcode Folder`  
