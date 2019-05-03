@@ -32,4 +32,4 @@ To see the resulting folders in your file manager. Press F9. You can then copy t
 ### Additional modes
 
  - You can have the source tracks deleted and **replaced** by new output tracks by enabling the setting `Transcode files inplace`
- - You can transcode ***single*** tracks by holding shift while pressing `Transcode Folder`  
+ - You can transcode ***single*** tracks by right clicking a track and holding shift and selecting `Transcode Single`  
