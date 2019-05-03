@@ -12,7 +12,7 @@ The left side panel can be toggled to show a list of artists from the current pl
 
 ### Artist thumbnails 
 
-Thumbnails are sourced from last.fm and are downloaded automatically. This can take a while, but should fill with thumbnails after general use.
+Thumbnails are sourced from last.fm and are downloaded automatically. This can take a while, but the list should fill eventually with general use.
 
 If an image was not loaded, a matching artist was likely not found. If an image was not successfully found, that artist will be blacklisted from further download attempts. You can reset this by selecting `Reset Image Cache` from the `Database...` sub-menu of the main menu.
 
