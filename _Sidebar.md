@@ -7,6 +7,7 @@
 
 #### Features
 
+ - [Artist List](https://github.com/Taiko2k/TauonMusicBox/wiki/Artist-List)
  - [Mini Mode](https://github.com/Taiko2k/TauonMusicBox/wiki/Mini-Mode)
  - [Delete and Rename Folders](https://github.com/Taiko2k/tauonmb/wiki/Delete-and-Rename-Physical-Folders)
  - [Download Monitor](https://github.com/Taiko2k/tauonmb/wiki/Download-Monitor)
