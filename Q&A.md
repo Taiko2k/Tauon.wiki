@@ -1,13 +1,13 @@
 
 **Q: Are there downloads for Windows?**
 
-See releases tab for latest installer. Note that quality assurance and support is primarily focused on the Linux version.
+See releases tab for latest installer. Note that quality assurance and support is primarily focused on the Linux version. Appearance differs slightly as the Windows version uses Arial as the font.
 
 **Q: Is this application lightweight?**
 
-Depends on what you mean by that. The design goal has been to provide a smooth user experience. In terms of optimization of resource usage, this has not been as much of a priority as you may find with other projects. You can expect system RAM usage to be around 300MB with a medium sized music library, and VRAM usage up to around 150MB.
+Depends on what you mean by that. The design goal has been to provide a smooth user experience. In terms of optimization of resource usage, this has not been as much of a priority as you may find with other projects. You can expect system RAM usage to be around 300MB with a medium sized music library, and VRAM usage to around 150MB.
 
-Being on the heavier side for CPU usage, this may not be suitable for laptops where power saving is a concern. 
+Being on the slightly heavier side for CPU usage, this app may not be suitable for laptops where power saving is a concern. 
 
 **Q: Does Tauon Music Box respect my privacy?**
 
@@ -20,24 +20,23 @@ User data stored locally may be sent out as required such as in the following ca
 - Enabling the 'Artist Info' UI panel sends the currently playing artist name to Last.fm
 - Enabling the 'Artist list panel' sends any/all artist names in current playlist to Last.fm
 - Enabling Last.fm scrobbling and/or ListenBrainz sends metadata (track title, artist, album) of the currently playing track to respective websites.
-- Selecting 'Fetch Lyrics' sends track metadata (Track title, artist) to LyricWiki
-- Activating 'Start Broadcast' listens and accepts network connections to stream audio
+- Selecting 'Search Lyrics' sends track metadata (Track title, artist) to any enabled source websites.
+- Activating 'Start Broadcast' listens and accepts network connections to stream audio.
 - Activating metadata page starts a web server and listens and accepts network connections to serve metadata and image files in folder of the broadcasting track.
 
-**Q: Amazing. Is there any reason I wouldn't want to use this player?**
+**Q: Amazing. Are there any reasons I wouldn't want to use this player?**
 
-Here are some reasons I can think of.
+Maybe? Here are some reasons I can think of.
 
- - You want minimal CPU usage. Tauon Music Box is a little on the high side.
- - You want a player that uses library based / automatic organization. Tauon Music Box is playlist based.
+ - You want minimal CPU and RAM usage. Tauon Music Box is a little on the high side and intended for desktop use.
+ - You want a player that uses library based / automatic organization and filtering. Tauon Music Box is playlist based.
  - You want an app that matches the visual style of your desktop environment. Tauon Music Box uses a custom user interface.
- - You demand 100% open source. Tauon Music Box uses BASS which is proprietary. There is a GStreamer backend mode, however it currently needs some work and lacks feature implementation.
- - You need sync functionality. Tauon Music Box currently has no built-in functionality for this.
-
+ - You demand 100% FOSS. Currently, Tauon Music Box includes BASS which is proprietary. There is a GStreamer back-end mode, however it lacks feature implementation in comparison.
+ - You want sync functionality or automatic updating. Tauon Music Box currently has no built-in functionality for these.
 
 **Q: What is the license?**
 
-The source code and files written by me in this git repository are released under the GPLv3. However included BASS libraries in packages are closed source / proprietary and cannot be freely distributed commercially. See http://www.un4seen.com/ for further details on BASS. The windows installer is released under CC BY-NC-ND 4.0.
+The source code and files written by me in this git repository are released under the GPLv3. However included BASS libraries in release packages are closed source / proprietary and cannot be freely distributed commercially. See http://www.un4seen.com/ for further details on BASS. The windows installer is released under CC BY-NC-ND 4.0.
 
 **Q: What toolkit is this program using?**
 
