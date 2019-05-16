@@ -19,7 +19,7 @@ Blocked:
 
 Hard:
 
- - Keyboard shortcuts are not user mappable
+ - ~~Keyboard shortcuts are not user mappable~~
  - No keyboard support for menu navigation
  - Spectrogram scroll animation is slightly jerky
 
