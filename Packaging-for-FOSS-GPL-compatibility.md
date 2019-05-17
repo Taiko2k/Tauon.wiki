@@ -1,3 +1,5 @@
+> Guide may be out of date. Updated May 2019.
+
 Currently, the default Flathub and AUR releases include BASS which is proprietary.
 
 However, it is possible to exclude BASS in packaging. With BASS excluded, Tauon Music Box will automatically fall back to using GStreamer. The resultant package should then be fully FOSS/GPL compatible (To my knowledge, IANAL).
