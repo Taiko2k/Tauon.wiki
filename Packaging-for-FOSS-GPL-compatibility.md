@@ -1,4 +1,4 @@
-> Guide may be out of date. Updated May 2019.
+> Updated May 2019.
 
 Currently, the default Flathub and AUR releases include BASS which is proprietary.
 
