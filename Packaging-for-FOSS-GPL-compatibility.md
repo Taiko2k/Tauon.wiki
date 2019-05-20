@@ -17,7 +17,7 @@ You can modify the PKGBUILD script to exclude BASS from the final package. Simpl
 You can build the Flatpak yourself. GStreamer only manifest here https://github.com/Taiko2k/tauonmb-flatpak-gstreamer
 
 1. Clone the above manifest repo
-2. Install runtimes: `flatpak install flathub org.gnome.Platform//3.30 org.gnome.Sdk//3.30`
+2. Install runtimes: `flatpak install flathub org.gnome.Platform//3.32 org.gnome.Sdk//3.32`
 3. Build into repo: `flatpak-builder --repo=repo --force-clean build-dir com.github.taiko2k.tauonmb.json`
 4. Add remote: `flatpak --user remote-add --no-gpg-verify tauon-repo repo`
 5. Install: `flatpak --user install tauon-repo com.github.taiko2k.tauonmb`
