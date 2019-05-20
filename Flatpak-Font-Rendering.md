@@ -12,9 +12,9 @@ As a workaround, Tauon will symlink the flatpak sandbox to your local home fontc
 Not all distros have this user configuration by default. If the font rendering is not to your liking, see if `~/.config/fontconfig` is populated or not, if it isn't, for a workaround solution you *could* copy in the files from the system configuration from `/etc/fonts/` and/or make sure the user fontconfig is configured to your liking.
 
 
-### Update the cache
+#### Update the cache
 
-You may need to update the cache for the fontconfig to apply:
+You may need to update the cache for the new modified fontconfig to apply:
 
 1.  Run Tauon Music Box at least once (then close)
 2. `flatpak run --command=sh com.github.taiko2k.tauonmb`
