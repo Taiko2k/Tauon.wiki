@@ -7,6 +7,7 @@ Suggested reading:
  - [Basic Use Guide](https://github.com/Taiko2k/tauonmb/wiki/Basic-Use-Guide)
  - [Keyboard Shortcuts](https://github.com/Taiko2k/tauonmb/wiki/Keyboard-Shortcuts)
 
+___
 
 ### Detailed install walkthrough
 
