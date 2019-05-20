@@ -8,7 +8,7 @@ For each function you want, run the associated command to unlock permission.
  - **Edit with Picard** (This permission allows running commands in the host environment.)
      - `sudo flatpak override com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
     > **Note**: Only host installed (non-flatpak) Picard is supported
- - **Output device selection**
+ - **Output device selection** (possiibly not working)
      - `sudo flatpak override com.github.taiko2k.tauonmb --device=all`
 
 Restart the app if open for change to take effect.
