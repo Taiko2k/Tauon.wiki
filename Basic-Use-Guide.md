@@ -4,13 +4,13 @@ Tauon Music Box is a music player based around disposable playlists and the assu
 
 While playlists can be used as traditional *playlists*. They are also intended to function as a kind of workspace or to keep different music collections separate.
 
-For best experience you should have an organized and structured music library, ideally with each album in its own folder.
+For best experience you should have an organized and structured music library, ideally made of albums with each album in its own folder.
 
-> **Suggestion:** If you have a large and varied music library, try keeping albums in respective folders based on genre in order to keep similar albums together.
+> **Suggestion:** If you have a large and varied music library, try keeping artists/albums in different folders based on genre in order to group similar music together.
 
 ### Importing Tracks
 
- - Drag and drop files and folders from your file manager to anywhere in the window. Tracks will be added to the end of the currently viewed playlist.
+ - Drag and drop files and folders from your file manager to the center of the window. Tracks will be added to the end of the viewed playlist.
 
 - If you want to quickly import all music from your home music folder. Select `Import ~/Music` from the main menu.
 
