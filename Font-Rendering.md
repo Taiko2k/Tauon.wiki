@@ -1,0 +1,36 @@
+The font rending used will follow your host fontconfig. (When running as Flatpak, Tauon will symlink your local fontconfig into the sandbox)
+
+If you want subpixel rendering, this will need to be enabled in your host or local fontconfig (Locally for Flatpak version)
+
+If it isn't enabled, and you want it to be, you can try enable it. This command should enable it for your local user:
+
+`ln -s /etc/fonts/conf.avail/10-sub-pixel-rgb.conf ~/.config/fontconfig/conf.d/`
+
+You might need to make those directories if they don't exist
+
+`mkdir --parents ~/.config/fontconfig/conf.d/`
+
+#### For Flatpak, you may need to update the cache manually
+
+1.  Run Tauon Music Box at least once (then close)
+2. `flatpak run --command=sh com.github.taiko2k.tauonmb`
+3. `fc-cache -f`
+4. `exit`
+
+
+#### Japanese font style note
+
+On my Arch Linux system, I noticed Japanese characters were using an incorrect font, to correct this, I added this to my fonts.conf file in `~/.config/fontconfig` (before the line `</fontconfig>`)
+
+```
+<!-- Default font for the ja_JP locale (no fc-match pattern) -->
+ <match>
+  <test compare="contains" name="lang">
+   <string>ja</string>
+  </test>
+  <edit mode="prepend" name="family">
+   <string>Noto Sans CJK JP</string>
+  </edit>
+ </match>
+```
+
