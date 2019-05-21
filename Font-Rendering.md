@@ -18,7 +18,7 @@ You might need to make those directories if they don't exist
 4. `exit`
 
 
-#### Japanese font style note
+## Japanese font style note
 
 On my Arch Linux system, I noticed Japanese characters were using an incorrect font, to correct this, I added this to my fonts.conf file in `~/.config/fontconfig` (before the line `</fontconfig>`)
 
