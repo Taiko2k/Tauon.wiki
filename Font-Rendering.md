@@ -7,7 +7,7 @@ The font rending used will **follow your fontconfig**.
 
 If it isn't enabled, and you want it to be, **you can try enable it**. This command should enable it for your local user (if your LCD uses RGB arrangement):
 
-1. Make home fontconfig folders if they don't exist  
+1. Make home fontconfig folders if they don't exist:  
   `mkdir --parents ~/.config/fontconfig/conf.d/`
 
 2. Enable subpixel rendering by creating link:  
