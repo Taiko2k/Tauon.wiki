@@ -1,3 +1,5 @@
+## Subpixel rendering
+
 The font rending used will **follow your fontconfig**. (When running as Flatpak, Tauon will symlink your local fontconfig into the sandbox)
 
 **If you want subpixel rendering**, this will need to be enabled in your host or local fontconfig (Locally for Flatpak version)
