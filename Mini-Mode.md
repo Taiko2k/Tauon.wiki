@@ -10,4 +10,4 @@ Tips:
  - Advance and shuffle buttons are hidden to the right
  - **Right click anywhere to Play/Pause**
  - Scroll anywhere to adjust volume
- - Exit button is hidden in the top corner
+ - Exit button is hidden in the top corner (this exits the application)
