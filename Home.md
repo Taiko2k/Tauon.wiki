@@ -20,7 +20,7 @@ ___
     > Note that the Flatpak version won't work with Tauon, it must be host installed.
     - For Arch Linux, to install: `sudo pacman -S picard`
 3. **[Flatpak only]** If you wan't to be able to import music outside your home music folder ***and/or*** want to be able to launch Picard as above, see [Flatpak Permissions](https://github.com/Taiko2k/TauonMusicBox/wiki/Flatpak-Permissions)
-4. Subpixel **font rendering** may not be active out the box, if you want to ensure optimal font rendering and are feeling adventurous, you can explore how to enable that here: [Font Rendering](https://github.com/Taiko2k/TauonMusicBox/wiki/Font-Rendering)
+4. Subpixel **font rendering** may not be active out the box, if you want subpixel rendering and are feeling adventurous, you can explore how to enable that here: [Font Rendering](https://github.com/Taiko2k/TauonMusicBox/wiki/Font-Rendering)
 5. **[AUR only]** If you have CJK characters in your music collection, you may want to install the matching font for those: `sudo pacman -S noto-fonts-cjk`
 6. If you want to enable **Last.fm** scrobbling, you can authorize and enable in `MENU` > `Settings...` > `Accounts` > `last.fm` and follow instructions from there.
     - If you want to see your last.fm friend love hearts, click `Get friend loves`. Note that this may take a long time and probably not recommended to do if you have many last.fm friends.
