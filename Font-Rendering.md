@@ -4,11 +4,11 @@ The font rending used will **follow your fontconfig**. (When running as Flatpak,
 
 If it isn't enabled, and you want it to be, **you can try enable it**. This command should enable it for your local user (if your LCD uses RGB arrangement):
 
-`ln -s /etc/fonts/conf.avail/10-sub-pixel-rgb.conf ~/.config/fontconfig/conf.d/`
+1. Make home fontconfig folders if they don't exist  
+  `mkdir --parents ~/.config/fontconfig/conf.d/`
 
-You might need to make those directories if they don't exist
-
-`mkdir --parents ~/.config/fontconfig/conf.d/`
+2. Enable subpixel rendering by creating link:  
+  `ln -s /etc/fonts/conf.avail/10-sub-pixel-rgb.conf ~/.config/fontconfig/conf.d/`
 
 #### For Flatpak, you may need to update the cache manually
 
