@@ -11,21 +11,7 @@ Being on the slightly heavier side for CPU usage, this app may not be suitable f
 
 **Q: Does Tauon Music Box respect my privacy?**
 
-User privacy has been a design priority.
-
-Standard use of the application should not produce any network activity unless required by user action. 
-
-User data stored locally may be sent out as required such as in the following cases:
-
-- Enabling the **'Artist Info'** UI panel sends the actively playing artist name to last.fm and fanart.tv
-- Enabling the **'Artist list panel'** sends any/all artist names in current playlist to last.fm and fanart.tv
-- Enabling Last.fm scrobbling and/or ListenBrainz sends metadata (track title, artist, album) of the currently playing track to respective websites.
-- Selecting 'Search Lyrics' sends track metadata (Track title, artist) to any enabled source websites.
-  > Note that in using Apiseeds, since the default key is from my (Taiko2k's) account, it may be possible for me to see your IP and what you searched, as the website displays information about last access.
-- Activating 'Start Broadcast' listens and accepts network connections to stream audio.
-- Activating metadata page starts a web server and listens and accepts network connections to serve metadata and image files in folder of the broadcasting track.
-
-> Remember that 3rd party websites may log usage. (When using features that use 3rd party services)
+User privacy has been a design priority. See [Privacy and Network Access](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
 
 **Q: Amazing. Are there any reasons I wouldn't want to use this player?**
 
