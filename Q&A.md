@@ -17,8 +17,8 @@ Standard use of the application should not produce any network activity unless r
 
 User data stored locally may be sent out as required such as in the following cases:
 
-- Enabling the 'Artist Info' UI panel sends the actively playing artist name to last.fm and fanart.tv
-- Enabling the 'Artist list panel' sends any/all artist names in current playlist to last.fm and fanart.tv
+- Enabling the **'Artist Info'** UI panel sends the actively playing artist name to last.fm and fanart.tv
+- Enabling the **'Artist list panel'** sends any/all artist names in current playlist to last.fm and fanart.tv
 - Enabling Last.fm scrobbling and/or ListenBrainz sends metadata (track title, artist, album) of the currently playing track to respective websites.
 - Selecting 'Search Lyrics' sends track metadata (Track title, artist) to any enabled source websites.
   > Note that in using Apiseeds, since the default key is from my (Taiko2k's) account, it may be possible for me to see your IP and what you searched, as the website displays information about last access.
