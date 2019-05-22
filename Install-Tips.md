@@ -8,7 +8,7 @@
 
 **To install the Flatpak version**, run `flatpak install flathub com.github.taiko2k.tauonmb` If you don't have Flatpak already installed, see instructions for your distro [here](https://flatpak.org/setup/)
 
-Current differences of the Flatpak version are:
+Current differences of the Flatpak release are:
  - May need to configure permissions manually (may be positive if you're security conscious)
  - Possibly slightly slower startup time
  - Missing Discord RP support
