@@ -1,12 +1,18 @@
 
 ## Installing Tauon Music Box.
 ### **AUR** 
- - If you are using an **Arch Linux** based distro, I recommended installing the AUR version over the flatpak version. (Unless you specifically want the permission control that Flatpak grants). 
+ - If you are using an **Arch Linux** based distro, I suggest installing the AUR version over the Flatpak version. (Unless you specifically want the permission control that Flatpak grants).
  - I suggest using an AUR helper as there are multiple AUR only dependencies which could get tedious installing manually.
 
 ### Flatpak
 
 **To install the Flatpak version**, run `flatpak install flathub com.github.taiko2k.tauonmb` If you don't have Flatpak already installed, see instructions for your distro [here](https://flatpak.org/setup/)
+
+Current differences of the Flatpak version are:
+    - May need to configure permissions manually (may be positive if you're security conscious)
+    - Possibly slightly slower startup time
+    - Missing Discord RP support
+    - Output device selector is bugged 
 
 ### FOSS Mode
  The current official AUR and Flatpak packages include the proprietary BASS libs, however it's possible to use Tauon Music Box **exclusively using the GStreamer backend** (Only some features like the visualiser will be disabled). I don't currently package these separately simply because it's time consuming to do (Maybe I should? Let me know what you think.) 
