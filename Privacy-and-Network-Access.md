@@ -1,4 +1,4 @@
-Standard use of the application should not produce any network activity unless required by user action, with the exception of UI elements **Artist info panel** and **Artist list panel** which have automatic network functions, see below.
+Standard use of the application should not produce any network activity unless required by user action or settings, with the exception of UI elements **Artist info panel** and **Artist list panel** which have automatic network functions, see below.
 
 User data stored locally may be sent out as required such as in the following cases:
 
