@@ -22,7 +22,7 @@ If you're interested in building such packages and are feeling adventurous, you 
  - Subpixel **font rendering** may not be active out the box, if you want subpixel rendering and are feeling adventurous, you can explore how to enable that here: [Font Rendering](https://github.com/Taiko2k/TauonMusicBox/wiki/Font-Rendering)
  - **[AUR only]** If you have CJK characters in your music collection, you may want to install the matching font for those: `sudo pacman -S noto-fonts-cjk`
 
-### App config
+## App config
 
  -  If you want to enable **Last.fm** scrobbling, you can authorize and enable in `MENU` > `Settings...` > `Accounts`      > `last.fm` and follow instructions from there.
  - If you want to see your last.fm friend love hearts, click `Get friend loves`. Note that this may take a long time and probably not recommended to do if you have many last.fm friends.
