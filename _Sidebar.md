@@ -5,6 +5,7 @@
  - [Context Menu Functions](https://github.com/Taiko2k/TauonMusicBox/wiki/Context-Menu-Details)
  - [Q&A](https://github.com/Taiko2k/tauonmb/wiki/Q&A)
  - [Install Tips](https://github.com/Taiko2k/TauonMusicBox/wiki/Install-Tips)
+ - [Privacy](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
 
 #### Features
 
