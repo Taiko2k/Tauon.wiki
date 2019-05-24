@@ -10,7 +10,7 @@
 If you don't have Flatpak already installed, see instructions for your distro [here](https://flatpak.org/setup/)
 
 Current differences of the Flatpak release are:
- - May need to configure permissions manually (may be positive if you're security conscious)
+ - May need to configure permissions manually
  - Possibly slightly slower startup time
  - Missing Discord RP support
  - Output device selector is bugged 
