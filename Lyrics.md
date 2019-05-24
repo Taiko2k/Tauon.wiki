@@ -1,4 +1,4 @@
-Lyrics are primarily shown in the "Showcase + Lyrics View" layout. This layout showcases the currently playing track with album art, title and a visualization, replacing the later two with lyrics when available. 
+Lyrics are primarily shown in the "Showcase + Lyrics View" layout. This layout showcases the currently playing track with album art, title and a visualization, replacing the latter two with lyrics when available. 
 
 **Right click** anywhere in the Lyrics View layout **to reveal a context menu** that gives various operations regarding lyrics.
 
