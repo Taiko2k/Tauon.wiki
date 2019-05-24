@@ -9,7 +9,7 @@ There are three kinds of lyrics that can be shown: ***Standard***, ***Timed*** a
 Standard lyrics are shown by default when available. They are stored in the internal database and can be sourced from three types of locations:
 
  - From the audio files metadata tag. (Will automatically scan this when importing, or use the `Reload Metadata` function to manually re-scan)
- - By using the `Search LyricWiki` function.
+ - By using the `Search lyrics` function.
  - By pasting from clipboard using the `Paste Lyrics` function.
 
 Clicking `Clear Lyrics` will remove the lyrics from the internal database.
