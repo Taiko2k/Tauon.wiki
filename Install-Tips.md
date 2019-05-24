@@ -1,12 +1,13 @@
 
-## Installing Tauon Music Box.
 ### **AUR** 
  - If you are using an **Arch Linux** based distro, I suggest installing the AUR version over the Flatpak version. (Unless you specifically want the permission control that Flatpak grants).
  - I suggest using an AUR helper as there are multiple AUR only dependencies which could get tedious installing manually.
 
 ### Flatpak
 
-**To install the Flatpak version**, run `flatpak install flathub com.github.taiko2k.tauonmb` If you don't have Flatpak already installed, see instructions for your distro [here](https://flatpak.org/setup/)
+**To install the Flatpak version**, run `flatpak install flathub com.github.taiko2k.tauonmb` 
+
+If you don't have Flatpak already installed, see instructions for your distro [here](https://flatpak.org/setup/)
 
 Current differences of the Flatpak release are:
  - May need to configure permissions manually (may be positive if you're security conscious)
