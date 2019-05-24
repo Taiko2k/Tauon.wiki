@@ -4,7 +4,7 @@ Lyrics are primarily shown in the "Showcase + Lyrics View" layout. This layout s
 
 There are three kinds of lyrics that can be shown: ***Standard***, ***Timed*** and ***Chord***.
 
-## Standard Type Lyrics
+## Standard Lyrics
 
 Standard lyrics are shown by default when available. They are stored in the internal database and can be sourced from three types of locations:
 
