@@ -3,7 +3,7 @@
  - To enter mini mode, **double click the area underneath the seek bar** in the bottom panel (Where the title text may appear).
  - To exit mini mode, double click the title text area ***or*** click the restore icon in the top right corner.
 
- - To change layout type, **right click the bottom bar area** and select an option from the menu.
+ - To change layout type, **right click the area underneath the seek bar** and select an option from the menu.
  
 
 Tips:
