@@ -1,6 +1,6 @@
 
 ### **AUR** 
- - If you are using an **Arch Linux** based distro, I suggest installing the AUR version over the Flatpak version. (Unless you specifically want the permission control that Flatpak grants).
+ - If you are using an **Arch Linux** based distro, I suggest installing the AUR version over the Flatpak version unless you specifically want the permission control that Flatpak grants, or need IME functionality (IME is currently broken under Arch Linux).
  - I suggest using an AUR helper as there are multiple AUR only dependencies which could get tedious installing manually.
 
 ### Flatpak
@@ -11,8 +11,7 @@ If you don't have Flatpak already installed, see instructions for your distro [h
 
 Current differences of the Flatpak release are:
  - May need to configure permissions manually
- - Possibly slightly slower startup time
- - Missing Discord RP support
+ - Discord RP support requires Flatpaked Discord
  - Output device selector is bugged 
 
 ### FOSS Mode
