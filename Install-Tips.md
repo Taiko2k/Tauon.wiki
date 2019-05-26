@@ -1,6 +1,6 @@
 
 ### **AUR** 
- - If you are using an **Arch Linux** based distro, I suggest installing the AUR version over the Flatpak version unless you specifically want the permission control that Flatpak grants, or need IME functionality (IME is currently broken under Arch Linux).
+ - If you are using an **Arch Linux** based distro, I suggest installing the AUR version over the Flatpak version unless you specifically want the permission control that Flatpak grants, or need IME functionality (IME support is currently broken under Arch Linux).
  - I suggest using an AUR helper as there are multiple AUR only dependencies which could get tedious installing manually.
 
 ### Flatpak
