@@ -1,5 +1,7 @@
 > **Note**: This function is experimental. Your feedback on its performance is welcome.
 
+> **Note**: This feature is currently only supported with the BASS backend
+
 This feature allows you to import music from a PLEX server to a playlist in Tauon Music Box.
 
 ### How to enable:
