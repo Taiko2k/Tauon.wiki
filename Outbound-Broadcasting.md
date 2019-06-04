@@ -1,3 +1,5 @@
+> **Note**: This feature is currently only supported with the BASS backend
+
 This feature creates an HTTP audio stream that broadcasts music in the background. 
   > Starting a broadcast creates a separate 'playback head' that works asynchronously so music played locally will be unaffected.
   
