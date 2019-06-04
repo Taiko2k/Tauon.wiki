@@ -1,3 +1,5 @@
+> **Note**: This feature is currently only supported with the BASS backend
+
 #### Inbound Streaming
 
 Compatible with HTTP streams only such as Shoutcast, Icecast etc. To open a stream:
