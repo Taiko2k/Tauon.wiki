@@ -15,6 +15,6 @@ To record a steam, once a stream has been opened, open stream box again and clic
 
 ___
 
-> **Note**: HTTPS is not supported
+> **Note**: HTTPS is not supported (?)
 
-> **Note**: Plugin for HLS support exists, but is not currently packaged. In my testing, support is still patchy even with this however.
+> **Note**: HLS is... maybe supported?
