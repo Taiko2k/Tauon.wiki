@@ -14,7 +14,7 @@ Blocked:
 
  - **[Arch Linux]** IME input is non-functional https://bugs.archlinux.org/task/59260?project=1&string=sdl2 
  - **[Wayland native]** Cursor set does not match environment (SDL bug)
- - **[Wayland native]** Scroll bars do not function from outside window (partial SDL bug)
+ - **[Wayland native]** Scroll bars do not function from outside window (SDL bug)
 
 Hard:
 
