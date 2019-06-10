@@ -6,6 +6,14 @@
 
  - gSilas
 
+### Additional testing and thanks:
+
+ - StrangeSeasOfThought
+ - Tyzmodo
+ - C0rn3j
+ - Solarunit
+ - legacychimera247
+
 ### 3rd party software used.
 
 - BASS http://www.un4seen.com/
@@ -22,10 +30,3 @@
 - pypresence https://github.com/qwertyquerty/pypresence
 - infi.systray https://github.com/DungFu/infi.systray
 - pywin32 https://github.com/mhammond/pywin32
-
-### Additional testing and thanks:
-
- - Tyzmodo
- - C0rn3j
- - Solarunit
- - legacychimera247
