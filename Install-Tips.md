@@ -14,10 +14,10 @@ Current differences of the Flatpak release are:
  - Discord RP support requires Flatpaked Discord
  - Output device selector is bugged 
 
-### FOSS Mode
+### GStreamer only Mode
  The current official AUR and Flatpak packages include the proprietary BASS libs, however it's possible to use Tauon Music Box **exclusively using the GStreamer backend** (Only some features like the visualiser will be disabled). I don't currently package these separately simply because it's time consuming to do (Maybe I should? Let me know what you think.) 
 
-If you're interested in building such packages and are feeling adventurous, you can take a look at instructions [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Packaging-for-FOSS-GPL-compatibility)
+If you're interested in building such packages and are feeling adventurous, you can take a look at instructions [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Packaging-GStreamer-Only)
 
 ## System config
 
