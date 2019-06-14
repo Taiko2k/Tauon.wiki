@@ -10,6 +10,9 @@ For each function you want, run the associated command to unlock permission.
     > **Note**: Only host installed (non-flatpak) Picard is supported
  - **Output device selection** (possiibly not working)
      - `sudo flatpak override com.github.taiko2k.tauonmb --device=all`
+ - **Flatpak Tauon to non-Flatpack Discord RP**
+     - `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
+     > **Note**: With this, you will need to have Discord running before starting Tauon for presence with Tauon to work.
 
 Restart the app if open for change to take effect.
 
