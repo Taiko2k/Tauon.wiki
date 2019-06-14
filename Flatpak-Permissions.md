@@ -2,9 +2,11 @@ By default, the Flatpak install will run in a restricted sandbox. However for so
 
 For each function you want, run the associated command to unlock permission.
 
- - **Full filesystem access**
-     - `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=host`
-     - Alternatively you could selectively symlink folders to your home music folder
+ - **Filesystem access**
+     - Provide access to all host files:  
+       `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=host`
+     - Alternatively you could specify a custom path, e.g.:  
+       `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=/mnt/mymusic/`
  - **Edit with Picard** (This permission allows the running commands in the host environment.)
      - `sudo flatpak override com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
     > **Note**: Only host installed (non-flatpak) Picard is supported
