@@ -31,7 +31,7 @@
 
  - [Known Issues](https://github.com/Taiko2k/tauonmb/wiki/Known-Issues)
  - [Manual Setup](https://github.com/Taiko2k/tauonmb/wiki/Manual-Setup)
- - [GStreamer Notes](https://github.com/Taiko2k/tauonmb/wiki/Gstreamer-Notes)
+ - [Backend Comparison](https://github.com/Taiko2k/TauonMusicBox/wiki/Backend-Comparison)
  - [Credits](https://github.com/Taiko2k/TauonMusicBox/wiki/Credits)
 
 
