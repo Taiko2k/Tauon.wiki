@@ -2,7 +2,7 @@ This is the current feature status of the available audio backends.
 
 ### BASS Audio Library
 
-BASS is a proprietary closed source library. It tends to have slightly better performance in general, however some people have reported audio issues on lower end hardware.
+BASS is a proprietary closed source library. It tends to have slightly better performance in general (Loading speed, seek precision etc), however some people have reported audio issues on lower end hardware.
 
 - [x] Gapless Playback
 - [x] EQ
