@@ -30,6 +30,7 @@ These are currently hard-coded so unfortunately there is no setting to change th
 | -------------               |:-------------:|
 | ***Show selected track info*** | <kbd>Ctrl</kbd> + <kbd>I</kbd> |
 | ***Show playing track info*** | <kbd>Ctrl</kbd> + <kbd>P</kbd> |
+| ***Create new playlist*** | <kbd>Ctrl</kbd> + <kbd>T</kbd> | 
 |***Delete current playlist***| <kbd>Ctrl</kbd> + <kbd>W</kbd>
 |***Rename current playlist***| <kbd>Ctrl</kbd> + <kbd>R</kbd>
 |***Add selected track to queue***| <kbd>Ctrl</kbd> + <kbd>Q</kbd>
