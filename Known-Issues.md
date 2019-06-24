@@ -1,3 +1,5 @@
+
+
 High Priority:
 
 Low Priority:
@@ -15,9 +17,13 @@ Blocked:
  - **[Arch Linux]** IME input is non-functional https://bugs.archlinux.org/task/59260?project=1&string=sdl2 
  - **[Wayland native]** Cursor set does not match environment (SDL bug)
  - **[Wayland native]** Scroll bars do not function from outside window (SDL bug)
+ - **[Flatpak]** Drag and drop from outside music folder requires manual permission (Flatpak/XDG-Dekstop-Portal issue)
+ - **[Flatpak]** Selecting output device fails, even with explicit permission (Flatpak bug? BASS bug?)
+ - **[Flatpak]** Host font config is not imported into sandbox (Flatpak issue, partial workaround in place)
 
 Hard:
 
  - No keyboard support for menu navigation
  - Spectrogram scroll animation is slightly jerky
+
 
