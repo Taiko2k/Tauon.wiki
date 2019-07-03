@@ -1,3 +1,5 @@
+> **Note:** This function may be un-intuitive and hard to understand on first glance :confused:, try make sure to read the details on this page carefully if you intend on trying it.
+
 > **WARNING:** This function writes and erases things. There may be bugs and cases not accounted for. Use with caution and not around data you cannot afford to lose.
 
 This function facilitates the moving folders between library locations.
