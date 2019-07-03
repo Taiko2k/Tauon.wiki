@@ -1,3 +1,5 @@
+> **Note**: This feature is currently poorly maintained and may be buggy or not work at all
+
 > **Note**: This function is experimental. Your feedback on its performance is welcome.
 
 > **Note**: This feature is currently only supported with the BASS backend
