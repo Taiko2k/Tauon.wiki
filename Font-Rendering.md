@@ -3,7 +3,7 @@
 The font rending used will **follow your fontconfig**.
 
 **If you want subpixel rendering**, this will need to be enabled in your system or local fontconfig.
-  > For **Flatpak version**, Tauon will symlink your host local fontconfig into the sandbox, but not the system config
+  > For **Flatpak version**, Tauon will symlink your host ***local*** fontconfig into the sandbox, but not the system config
 
 If it isn't enabled, and you want it to be, **you can try enable it**. The following should enable it for your local user (if your LCD uses RGB arrangement):
 
