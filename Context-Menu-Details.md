@@ -5,14 +5,14 @@
 |--------------|---------|
 | New&nbsp;Playlist       | Makes a new playlist. Will be given the title `New Playlist (n)` but you can change it. The name doesn't have to be unique. There are two names you can give that have special functions: <ul><li>`Downloads` will be the target of items imported by clicking the download indicator.</li><li>`Default` will be the target of items imported by using "Open With" from an external application or command line.</li></ul> |
 | Open&nbsp;Stream  | See [Inbound Streaming](https://github.com/Taiko2k/tauonmb/wiki/Inbound-Streaming). | 
-| Export as CSV | Exports details from database to a CSV file in the data directory. Please note that this function may not be reliable and may not produce a valid CSV file.|
+| Export as CSV | Exports details from database to a CSV file in the data directory. Please note that this function is not regularly maintained and may not produce a valid CSV file.|
 | Play&nbsp;History&nbsp;to&nbsp;New&nbsp;Playlist       | Creates a playlist of the playback history at the time of activation. Note that playback history is limited to approx 100 tracks.          |
-| Reset Image Cache       | For use in troubleshooting. Will reset all cached thumbnails.         |
+| Reset Image Cache       | Will reset all cached thumbnails. Useful if you want updated artwork to show in the gallery.         |
 | Remove Missing Tracks       | Every item in the database will be checked and removed if associated file cannot be found. |
 | Mark Missing as Found | All greyed out tracks due to missing file will be un-greyed out. |
 | Start Broadcast | See [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting) |
 | Scrobbling is Paused/Active | Use to temporarily stop scrobbling (This only shows if a scrobbler is enabled in settings) |
-| Show Playing in Discord | (AUR release only) Use Discord Rich Presence to show your Discord friends what you're listening to. This option is shown when enabled in settings. |
+| Show Playing in Discord | Use Discord Rich Presence to show your Discord friends what you're listening to. This option is shown when enabled in settings. |
 | Exit | Closes the application. Same as pressing the X button. |
 
 ### Playlist Tab Menu
