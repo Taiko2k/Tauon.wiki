@@ -11,8 +11,7 @@ If you don't have Flatpak already installed, see instructions for your distro [h
 
 Current differences of the Flatpak release are:
  - May need to configure permissions manually
- - Discord RP support requires Flatpaked Discord
- - Output device selector is bugged 
+ - Output device selection is bugged
 
 ### GStreamer only package
  The current official AUR and Flatpak packages include the proprietary BASS libs, however it's possible to use Tauon Music Box **exclusively using the GStreamer backend** (Only some features like the visualiser will be disabled). I don't currently package these separately simply because it's time consuming to do (Maybe I should? Let me know what you think.) 
