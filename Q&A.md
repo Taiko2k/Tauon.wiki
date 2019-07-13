@@ -9,6 +9,12 @@ Depends on what you mean by that. The design goal has been to provide a smooth u
 
 Being on the slightly heavier side for CPU usage, this app may not be suitable for laptops where power saving is a concern. 
 
+**Q: Can this application handle large music collections?**
+
+Tauon Music Box is intended to work well with ***medium*** to large music libraries. However, if you have a *huge* number of tracks, you may notice longer load times and degraded UI performance in some elements such as search.
+
+There's no hard limit to the number of tracks you can import, but to give a ballpark number, it should handle at least up to ~50k tracks comfortably.
+
 **Q: Does Tauon Music Box respect my privacy?**
 
 User privacy has been a design priority. See [Privacy and Network Access](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
@@ -18,10 +24,10 @@ User privacy has been a design priority. See [Privacy and Network Access](https:
 Maybe? Here are some reasons I can think of.
 
  - You want minimal CPU and RAM usage. Tauon Music Box is a little on the high side and intended for desktop use.
- - You want a player that uses library based / automatic organization and filtering. Tauon Music Box is playlist based.
+ - You want a player that uses library based / automatic organization and filtering. Tauon Music Box is playlist based and doesn't offer all the features that a typical library based player might.
  - You want an app that matches the visual style of your desktop environment. Tauon Music Box uses a custom user interface.
- - You demand 100% FOSS. Currently, Tauon Music Box includes BASS which is proprietary. There is a GStreamer back-end mode, however it lacks feature implementation in comparison.
- - You want sync functionality or automatic updating. Tauon Music Box currently has no built-in functionality for these.
+ - You demand 100% FOSS. Currently, Tauon Music Box includes BASS which is proprietary. There is a GStreamer back-end mode, however it currently lacks feature implementation.
+ - You want sync functionality. Tauon Music Box currently has no built-in functionality for this.
 
 **Q: What is the license?**
 
