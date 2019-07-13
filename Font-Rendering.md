@@ -1,3 +1,5 @@
+> **Update:** You can now find a setting to force subpixel rendering in Tauon Music Box settings under `Settings` > `View` > `Window`.
+
 ## Subpixel rendering
 
 The font rending used will **follow your fontconfig**.
