@@ -1,4 +1,4 @@
-> **Update:** You can now find a setting to force subpixel rendering in Tauon Music Box settings under `Settings` > `View` > `Window`.
+> **v4.5.2 Update:** You can now find a setting to force subpixel rendering in Tauon Music Box settings under `Settings` > `View` > `Window`.
 
 ## Subpixel rendering
 
