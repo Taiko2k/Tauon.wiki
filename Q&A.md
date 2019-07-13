@@ -35,4 +35,4 @@ The source code and files written by me in this git repository are released unde
 
 **Q: What toolkit is this program using?**
 
-It's using a custom hardware accelerated UI written in Python built upon SDL with dependency on pyGObject.
+It's using a custom hardware accelerated UI written in Python built upon SDL with dependency on Cairo.
