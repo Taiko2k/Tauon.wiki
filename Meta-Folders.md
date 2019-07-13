@@ -6,7 +6,7 @@ For example, imagine you have two sub folders in your music folder `/music/class
 
  Enter search term in the global search overlay. Such results are displayed as **META**. This will compile results from all playlists that match that folder stem.
 
-## :zap: Gallery Power-Tag-Bar :zap:
+## Gallery Power-Tag-Bar :zap:
 
 ![powertagbar](https://user-images.githubusercontent.com/17271572/55390787-6cc6cf00-5594-11e9-84fe-68b721dd18e6.png)
 
