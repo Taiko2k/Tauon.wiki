@@ -82,7 +82,9 @@ You can view the queue by opening the left side playlist panel (button in top le
 
   > **Note** Right click empty area below to reveal context menu
 
-> **Feature**: Queue takes priority over auto-stop, therefore auto-stop will activate once queue has finished.
+> ~~**Feature**: Queue takes priority over auto-stop, therefore auto-stop will activate once queue has finished.~~
+
+> **Feature**: You can force a stop after any items in the queue by right clicking an item and selecting `Auto-Stop`.
 
 ### Moving Tracks
 
