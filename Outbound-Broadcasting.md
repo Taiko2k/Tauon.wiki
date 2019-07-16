@@ -8,10 +8,10 @@ Starting a broadcast creates a separate 'playback head' that works asynchronousl
 
 #### Guide: 
 
-1. (OPTIONAL) Enable `Serve webpage for broadcast metadata` setting under `Settings` > `Functions`.
+1. ***(Optional)*** Enable `Serve webpage for broadcast metadata` setting under `Settings` > `Functions`.
    > This provides a landing page for listeners at http://localhost:7590/radio/ which servers a web player and information about the current track including album art, progress of current track and lyrics.
 
-2. (OPTIONAL) Create a new playlist of tracks you wish to stream
+2. ***(Optional)*** Create a new playlist of tracks you wish to stream
 
 3. From player top panel click MENU and select `Start Broadcast` to begin the broadcast
     > You should then see a blue highlight that shows the currently streaming track.
