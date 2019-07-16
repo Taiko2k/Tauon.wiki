@@ -1,10 +1,10 @@
 Playlists can be backed up using the XSPF playlist file format.
 
-- **To export:** 
+- To **export:** 
 
     - Right click playlist tab and select `Misc...` > `Export XSPF`
 
-- **To import:** 
+- To **import:** 
 
     - Drag and drop an XSPF playlist file onto program window.
 
