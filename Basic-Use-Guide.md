@@ -46,6 +46,10 @@ There are two ways of doing this:
 
  - With shuffle mode on, **Back** plays songs from playback history.
 
+### The Top Panel
+
+![top_panel_guide](https://user-images.githubusercontent.com/17271572/61271007-76004280-a7f7-11e9-883e-5beb6f63460e.png)
+
 ### Extra UI Functions
 
    ![Screenshot - Panel](https://user-images.githubusercontent.com/17271572/39978934-700b390e-5797-11e8-82bc-0576072c5f4f.png)
