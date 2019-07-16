@@ -2,7 +2,7 @@ Tauon Music Box is a **playlist** based music player that makes that assumption 
 
 > The words **album** and **folder** are often used interchangeably throughout the interface and documentation. 
 
-> *Playlist* based is meant as opposed to a *library* based player where you select specific folders to monitor, and view tracks using temporary filters, rather, in Tauon Music box you import tracks into playlists directly and changes to playlists are permanent.
+> *Playlist* based is meant as opposed to a *library* based player (where you select specific folders to monitor, and view tracks using temporary filters). Rather, in Tauon Music box you import tracks into playlists directly and changes to playlists are permanent.
 
 
 Playlists are intended to be easy to create and delete. While playlists can be used as traditional *playlists*. They are also intended to function as a kind of workspace or to keep different music collections separate.
@@ -84,8 +84,6 @@ You can view the queue by opening the left side playlist panel (button in top le
  - **Pause** the queue (Use to temporarily stop the queue from having effect)
 
   > **Note** Right click empty area below to reveal context menu
-
-> ~~**Feature**: Queue takes priority over auto-stop, therefore auto-stop will activate once queue has finished.~~
 
 > **Feature**: You can force a stop after any items in the queue by right clicking an item and selecting `Auto-Stop`.
 
