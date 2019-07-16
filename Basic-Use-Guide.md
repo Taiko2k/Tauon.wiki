@@ -1,8 +1,9 @@
 Tauon Music Box is a **playlist** based music player that makes that assumption that **folders are albums**.
 
-> As opposed to a *library* based player (where you select specific folders to monitor, and view tracks using temporary filters). Rather, in Tauon Music box you import tracks into playlists directly and changes to playlists are permanent.
-
 > The words **album** and **folder** are often used interchangeably throughout the interface and documentation. 
+
+> *Playlist* based is meant as opposed to a *library* based player where you select specific folders to monitor, and view tracks using temporary filters, rather, in Tauon Music box you import tracks into playlists directly and changes to playlists are permanent.
+
 
 Playlists are intended to be easy to create and delete. While playlists can be used as traditional *playlists*. They are also intended to function as a kind of workspace or to keep different music collections separate.
 
