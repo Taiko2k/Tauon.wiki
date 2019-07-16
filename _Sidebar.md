@@ -18,7 +18,7 @@
  - [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting)
  - [Folder Transfer](https://github.com/Taiko2k/tauonmb/wiki/Intelligent-Folder-Mover)
  - [Fix Japanese Mojibake](https://github.com/Taiko2k/tauonmb/wiki/Japanese-Mojibake)
- - [Transcoding](https://github.com/Taiko2k/tauonmb/wiki/Transcoding-for-PMP-DAP-Smartphone)
+ - [Transcoding](https://github.com/Taiko2k/tauonmb/wiki/Transcoding-audio-files)
  - [Lyrics](https://github.com/Taiko2k/TauonMusicBox/wiki/Lyrics)
  - [Guitar Chord Lyrics](https://github.com/Taiko2k/tauonmb/wiki/Guitar-Chord-Lyrics)
 
