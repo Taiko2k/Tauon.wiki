@@ -53,6 +53,13 @@ There are two ways of doing this:
 
 ![top_panel_guide](https://user-images.githubusercontent.com/17271572/61271007-76004280-a7f7-11e9-883e-5beb6f63460e.png)
 
+#### Playlist Management
+
+ - Tabs can be rearranged by dragging them.
+ - You can **merge** playlists together by holding <kbd>shift</kbd> when releasing mouse.
+ 
+> If there isn't room on the top bar to show all playlists, you can view them by opening the playlist side panel (The button in the far top left corner). From here you can also hide playlists from the top panel by clicking the toggle switches.
+
 ### Bottom Panel
 
 ![bottom_panel_guide](https://user-images.githubusercontent.com/17271572/61441569-0080a780-a99a-11e9-8c6d-dd850c9f69e1.png)
@@ -64,11 +71,6 @@ There are two ways of doing this:
  - Click an album picture to play the album. (You can change this to a double click in settings in the 'view' tab) 
  - To select an album using the keyboard only: Press <kbd>Tab</kbd> to toggle **gallery keyboard control mode**.
 
-### Playlist Management
-
- - Playlist tabs can be rearranged by dragging them.
- - If <kbd>shift</kbd> is held when mouse is released, the playlist will be appended onto and merged. *(Notice the blue/green indicator)*
- - If there isn't room on the top bar to show all the playlists, you can view them all by opening the playlist side panel (The button in the far top left corner). From here you can also hide playlists from the top panel by clicking the toggle switches.
 
 ### Enqueuing Tracks
 
