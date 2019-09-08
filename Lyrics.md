@@ -1,8 +1,8 @@
-Lyrics are primarily shown in the "Showcase + Lyrics View" layout. This layout showcases the currently playing track with album art, title and a visualization, replacing the latter two with lyrics when available. 
+Lyrics are primarily shown in the ***Showcase + Lyrics View*** layout. This layout showcases the currently playing track with album art, title and a visualization, replacing the latter two with lyrics when available. 
 
 **Right click** anywhere in the Lyrics View layout **to reveal a context menu** that gives various operations regarding lyrics.
 
-There are three kinds of lyrics that can be shown: ***Standard***, ***Timed*** and ***Chord***.
+There are three kinds of lyrics that can be shown: ***Standard***, ***Synced*** and ***Chord***.
 
 ## Standard Lyrics
 
@@ -16,7 +16,7 @@ Clicking `Clear Lyrics` will remove the lyrics from the internal database.
 
 > You can also view standard type lyrics from the left side panel. To enable showing lyrics here, right click in the side panel (under the album art box) and select `Show Lyrics`. 
 
-## Timed Lyrics
+## Synced Lyrics
 
 Timed lyrics highlight the currently active line in the lyrics and scroll automatically.
 
