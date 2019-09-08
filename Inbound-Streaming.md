@@ -17,6 +17,4 @@ To record a steam, once a stream has been opened, open stream box again and clic
 
 ___
 
-> **Note**: HTTPS is not supported (?)
-
-> **Note**: HLS is... maybe supported?
+> **Note**: HLS is not supported
