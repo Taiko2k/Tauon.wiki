@@ -11,7 +11,7 @@ Low Priority:
 - Scale factor does not affect album art
 - Networked tracks (Using PLEX) do not function with outbound broadcast function
 - Gapless playback with CUE files does not function when using the queue album function
-- Scroll hold speed is somewhat CPU speed bound
+- Scroll hold speed of main playlist is somewhat CPU speed bound (fixed with other scroll bars)
 
 Blocked:
 
