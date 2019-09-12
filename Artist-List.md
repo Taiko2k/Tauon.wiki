@@ -1,5 +1,7 @@
 The left side panel can be toggled to show a **list of artists** from the current playlist in ***alphabetical order***. To switch, **right click the top corner panel button**.
 
+![Screenshot from 2019-09-12 22-17-56](https://user-images.githubusercontent.com/17271572/64776039-95bfa700-d5ab-11e9-9446-75bccbb5b050.png)
+
 
 
 ## How it works
@@ -17,22 +19,24 @@ Artists are looked up automatically. If an image was not loaded, a matching arti
 
 Ways of getting artist thumbnails:
 
-#### ~~Last.fm~~
+### ~~Last.fm~~
 
 Thumbnails were previously sourced from last.fm and provided good coverage for artists, but unfortunately they have chosen to deem it against their TOS and have stopped providing this service.
 
-#### Fanart.tv
+### Fanart.tv
 
 This is enabled by default, however doesn't a large range of images.
 
-#### Discogs
+### Discogs
 
 This is not enabled by default. You will need a discogs ***Personal access token*** from the [discogs website](https://www.discogs.com/settings/developers), then enter this token into Tauon Music Box from clipbaord by going `MENU` > `Settings` > `Accounts` > `Discogs` > `Paste token`. 
 
 This provides a slightly wider range of artist images, but not as much as last.fm did.
 
-#### Manually
+### Manually
 
 You can manually place artist images in the user data older, inside a folder named `artist-pictures`. The name of the picture needs to match the artist name exactly, e.g. `Coldplay.jpg`, or `The Killers.png`.
 
-You can locate the data folder by going `MENU` > `Settings` > `Function` > `Open data folder`
+> You may wish to center and crop the images as squares
+
+> You can locate the data folder by going `MENU` > `Settings` > `Function` > `Open data folder`
