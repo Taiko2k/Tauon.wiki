@@ -1,4 +1,4 @@
-The left side panel can be toggled to show a **list of artists** from the current playlist in ***alphabetical order***. To switch, **right click the top corner panel button**.
+The left side panel can be toggled to show a **list of artists** from the current playlist in ***alphabetical order***. To switch, **right click the top corner panel button** (And click normally to open the panel if not already open)
 
 ![Screenshot from 2019-09-12 22-17-56](https://user-images.githubusercontent.com/17271572/64776039-95bfa700-d5ab-11e9-9446-75bccbb5b050.png)
 
