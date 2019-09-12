@@ -1,7 +1,7 @@
 
 **Q: Are there downloads for Windows?**
 
-See releases tab for latest installer. Note that quality assurance and support is primarily focused on the Linux version. Appearance differs slightly as the Windows version uses Arial as the font.
+See releases tab for any recent installer. Note that quality assurance and support is primarily focused on the Linux version. Appearance differs slightly as the Windows version uses Arial as the font.
 
 **Q: Is this application lightweight?**
 
@@ -36,3 +36,11 @@ The source code and files written by me in this git repository are released unde
 **Q: What toolkit is this program using?**
 
 It's using a custom hardware accelerated UI written in Python built upon SDL with dependency on Cairo/GObject.
+
+**Q: Are HiDPI displays supported?**
+
+If you have a single display, you can try adjust the `ui-scale` setting in Tauon's config file. Currently, only scale values 1.25 and 2.0 are (experimentally) supported.
+
+**Q: Can I run under Wayland?**
+
+Should run fine under xwayland. As for native Wayland, support is dependent on SDL2's Wayland support, which is still a little rough for daily use.
