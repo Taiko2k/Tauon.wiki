@@ -1,19 +1,38 @@
-The left side panel can be toggled to show a list of artists from the current playlist in ***alphabetical order***. To switch, **right click the top corner panel button**.
+The left side panel can be toggled to show a **list of artists** from the current playlist in ***alphabetical order***. To switch, **right click the top corner panel button**.
 
-#### Functions
+
+
+## How it works
 
  - **Click an artist to locate** their first appearance in the playlist
     - Double click to play
-    - Subsequent single presses will locate other blocks of that artist in the playlist
- - A right click context menu allows you to filter matching tracks to a new playlist
-    - The artist list will stay linked to the original playlist, replacing the artist in playlist on further clicks
- - Playing artist will be located in list when using `Go To Playing`
+ - A right click context menu allows you to create a new playlist of that artist
+    > The artist list will stay linked to the original playlist, replacing the artist in playlist on further clicks
+ - Playing artist will be located in list when using ***Go To Playing***
  - With cursor over the artist list, pressing a letter on the keyboard will jump to corresponding alphabetical position
 
-### Artist thumbnails 
+## Artist thumbnails 
 
-Thumbnails are sourced from last.fm and are downloaded automatically. This can take a while, but the list should fill eventually with general use.
+Artists are looked up automatically. If an image was not loaded, a matching artist was likely not found. If an image was not successfully found, that artist will be blacklisted from further download attempts. You can reset this by selecting `MENU` > `Database....` > `Reset Image Cache`. 
 
-If an image was not loaded, a matching artist was likely not found. If an image was not successfully found, that artist will be blacklisted from further download attempts. You can reset this by selecting `Reset Image Cache` from the `Database...` sub-menu of the main menu.
+Ways of getting artist thumbnails:
 
-You can load custom artist images by placing them in the `artist-pictures` folder in user data folder. Images can be `.jpg` or `.png`. Make the file name the same as the artist name with matching case, e.g. `Coldplay.jpg`.
+#### ~~Last.fm~~
+
+Thumbnails were previously sourced from last.fm and provided good coverage for artists, but unfortunately they have chosen to deem it against their TOS and have stopped providing this service.
+
+#### Fanart.tv
+
+This is enabled by default, however doesn't a large range of images.
+
+#### Discogs
+
+This is not enabled by default. You will need a discogs ***Personal access token*** from the [discogs website](https://www.discogs.com/settings/developers), then enter this token into Tauon Music Box from clipbaord by going `MENU` > `Settings` > `Accounts` > `Discogs` > `Paste token`. 
+
+This provides a slightly wider range of artist images, but not as much as last.fm did.
+
+#### Manually
+
+You can manually place artist images in the user data older, inside a folder named `artist-pictures`. The name of the picture needs to match the artist name exactly, e.g. `Coldplay.jpg`, or `The Killers.png`.
+
+You can locate the data folder by going `MENU` > `Settings` > `Function` > `Open data folder`
