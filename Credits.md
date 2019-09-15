@@ -6,10 +6,14 @@
 
  - gSilas
 
+#### Translation contributions
+
+ - tyzmodo
+
 ### Additional testing and thanks:
 
  - StrangeSeasOfThought
- - Tyzmodo
+ - tyzmodo
  - C0rn3j
  - Solarunit
  - legacychimera247
