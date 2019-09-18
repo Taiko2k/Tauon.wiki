@@ -92,6 +92,8 @@ You can view the queue by opening the left side playlist panel (button in top le
 ### Copying tracks to another playlist 
 
  - A selection can be quickly appended to another playlist by dragging it onto a playlist tab.
+ 
+> **Tip:** You can create a new playlist by dragging tracks into empty area of tab panel. 
 
 ### Moving tracks within a playlist
 
