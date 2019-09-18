@@ -89,12 +89,17 @@ You can view the queue by opening the left side playlist panel (button in top le
 
 > **Feature**: You can force a stop after any items in the queue by right clicking an item and selecting `Auto-Stop`.
 
-### Moving Tracks
+### Copying tracks to another playlist 
 
- - A single track can be quickly appended to another playlist by dragging it onto a playlist tab.
+ - A selection can be quickly appended to another playlist by dragging it onto a playlist tab.
+
+### Moving tracks within a playlist
+
  - Single tracks can be re-positioned within a playlist when holding <kbd>shift</kbd> while dragging.
- - To move a album block section, click the title and drag.
- - To make a selection of tracks, click the first track, then hold shift and click the last track.
+ - To move a selection, click and drag
+ - To move a single album, click the title and drag.
+ 
+ > **Hint:** To make a selection of tracks, click the first track, then hold shift and click the last track.
 
 ### Misc playback modes
 
