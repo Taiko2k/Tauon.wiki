@@ -96,7 +96,7 @@ You can view the queue by opening the left side playlist panel (button in top le
 ### Moving tracks within a playlist
 
  - Single tracks can be re-positioned within a playlist when holding <kbd>shift</kbd> while dragging.
- - To move a selection, click and drag
+ - To move a selection, click and drag.
  - To move a single album, click the title and drag.
  
  > **Hint:** To make a selection of tracks, click the first track, then hold shift and click the last track.
