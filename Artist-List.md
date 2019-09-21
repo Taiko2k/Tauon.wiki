@@ -21,7 +21,7 @@ Ways of getting artist thumbnails:
 
 ### ~~Last.fm~~
 
-Thumbnails were previously sourced from last.fm and provided good coverage for artists, but unfortunately they have chosen to deem it against their TOS and have stopped providing this service.
+Thumbnails were previously sourced from last.fm and provided good coverage for artists, but unfortunately they now deemed it against their TOS and have stopped providing this service.
 
 ### Fanart.tv
 
