@@ -3,7 +3,7 @@
 
 | Entry | Details |
 |--------------|---------|
-| New&nbsp;Playlist       | Makes a new playlist. Will be given the title `New Playlist (n)` but you can change it. The name doesn't have to be unique. There are two names you can give that have special functions: <ul><li>`Downloads` will be the target of items imported by clicking the download indicator.</li><li>`Default` will be the target of items imported by using "Open With" from an external application or command line.</li></ul> |
+| New&nbsp;Playlist       | Makes a new playlist. Will be given the title `New Playlist (n)`. You can change the name and it doesn't have to be unique. There are two names you can give that have special functions: <ul><li>`Downloads` will be the target of items imported by clicking the download indicator.</li><li>`Default` will be the target of items imported by using "Open With" from an external application or command line.</li></ul> |
 | Open&nbsp;Stream  | See [Inbound Streaming](https://github.com/Taiko2k/tauonmb/wiki/Inbound-Streaming). | 
 | Export as CSV | Exports details from database to a CSV file in the data directory. Please note that this function is not regularly maintained and may not produce a valid CSV file.|
 | Play&nbsp;History&nbsp;to&nbsp;New&nbsp;Playlist       | Creates a playlist of the playback history at the time of activation. Note that playback history is limited to approx 100 tracks.          |
