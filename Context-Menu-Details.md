@@ -23,7 +23,7 @@
 | Lock | This feature allows you to avoid accidentally deleting or sorting a playlist. Note that this does not prevent all forms of modification. You can still add tracks to a locked playlist. |
 | Clear | Remove all tracks in playlist |
 | Delete | Deletes the playlist. You can middle-mouse/wheel click a tab as a shortcut to delete. You can press <kbd>Ctrl</kbd> + <kbd>z</kbd> to undo this as long as the application remains open. |
-| Sorted... | Creates a **new playlist** from the current with applied function. |
+| Generate... | Creates a **new playlist** from the current with applied function. |
 | Sort&nbsp;by&nbsp;Filepath | Sorts tracks **in-place** according to filepath alphabetically. Note that this *may* be different to the order they were imported. |
 | Sort&nbsp;Year&nbsp;per&nbsp;Artist | Sorts each folder by release year by artist **in-place**. (So artists stay together and show their discography chronologically) |
 | Rescan Folder | See [Basic Use Guide # Updating Tracks](https://github.com/Taiko2k/TauonMusicBox/wiki/Basic-Use-Guide#updating-tracks). |
