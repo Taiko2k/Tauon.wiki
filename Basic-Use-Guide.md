@@ -6,7 +6,7 @@ Playlists are intended to be easy to create and delete. Playlists are not only i
 
 For best experience you should have an organized and structured music library, ideally made of albums with each album in its own folder.
 
-> **Suggestion:** If you have a large and varied music library, try keeping artists/albums in different folders based on ***genre*** in order to group similar music together.
+> **Suggestion:** If you have a large and varied music library, try keeping artists/albums in different folders based on ***genre*** in order to group similar music together. See [Category Folders](https://github.com/Taiko2k/tauonmb/wiki/Category-Folders) for more on this.
 
 ### Importing tracks
 
