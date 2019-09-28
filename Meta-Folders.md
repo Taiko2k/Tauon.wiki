@@ -38,11 +38,9 @@ Also, Tauon Music Box provides some ways to quickly navigate these folders.
 
 > For this function to be available, you will need ***at least*** 4 folder categories with at least ~10 albums in each.
 
-To start, open the album gallery.
+To start, open the album gallery. Then hover over the far right side to reveal the scroll bar, and click the lightning bolt.
 
 ![Screenshot from 2019-09-28 21-08-05-cropped](https://user-images.githubusercontent.com/17271572/65814340-5ee8c280-e234-11e9-93c4-62ab19d75608.jpg)
-
-Hover over the far right side to reveal the scroll bar, and click the lightning bolt.
 
 > **Hint:** If the lightning bold icon does not appear, the structure of the folder or playlist was not detected as suitable. 
 
