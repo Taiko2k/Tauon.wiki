@@ -1,24 +1,61 @@
-The use of ***meta folders*** allows you to quickly navigate to different folder groups / sub categories of your music collection that are **separated by folders**.
+### The issue
 
-For example, imagine you have two sub folders in your music folder `/music/classical` and `/music/jpop`. These *meta folder* features allow you to quickly navigate to music in such folders.
+A common way of organizing your music collection folder structure is simply by artist. For example:
+
+`~/Music/ARTIST/ALBUM/...`
+
+However, if you have a large music collection across multiple genres, this may be undesirable, as when you import music into a playlist, it is done do based on file-path, so different genres will end up mixed together.
+
+### Use genre tags?
+
+One method of organizing could be use genre tags and filter based on these inside the player. However this method can be a little futile, for reasons such as:
+
+ - Not all released music includes a genre tag, tagging a large library can be tedious if done manually and it may be undesirable to alter the audio files from their original state.
+ - It's difficult to classify and control user preferred granularity. E.g. should *indie-rock* be included in *rock*?
+ - Different tags can mean the same thing, e.g. *Anime*, *ANIME OST*, *アニメ*, *Soundtrack*
+ - Its not uncommon for the genre tag to be misused, for example, labels placing their name in the genre field.
+
+### Genre folder structure
+
+In Tauon Music Box, the suggested way of solving this is to manually sort your music into genre folders, or any other kind of broad categorisation you want. You decide how many divisions to make and what goes where.
+
+For example, your folder structure could look like this:
+
+```
+~/Music/K-POP/ARTIST/ALBUM/..
+~/Music/HIP-HOP/ARTIST/ALBUM/..
+~/Music/SOUNDTRACK/ARTIST/ALBUM/..
+...
+```
+
+This way, once you import your music into a playlist, like music will be kept together.
+
+Also, Tauon Music Box provides some ways to quickly navigate these folders.
+
+
+
+## The Gallery Power Bar :zap:
+
+> For this function to be available, you will need ***at least*** 4 folder categories with at least ~10 albums in each.
+
+To start, open the album gallery.
+
+![Screenshot from 2019-09-28 21-08-05-cropped](https://user-images.githubusercontent.com/17271572/65814340-5ee8c280-e234-11e9-93c4-62ab19d75608.jpg)
+
+Hover over the far right side to reveal the scroll bar, and click the lightning bolt.
+
+> **Hint:** If the lightning bold icon does not appear, the structure of the folder or playlist was not detected as suitable. 
+
+![Screenshot from 2019-09-28 21-07-17-cropped](https://user-images.githubusercontent.com/17271572/65814339-5b553b80-e234-11e9-9a58-69e708aa6ba0.jpg)
+
+This will reveal the relevant organizations folders as a list to tags you can click, to jump the gallery to that position.
+
+You can also ***right click*** to reveal a menu which gives you the options:
+ 
+  - To filter the folder to a new playlist
+  - To physically move the folder of the playing track to that folder. (For easy relocation)
+   > This function will place the folder inside a sub-folder with name of ARTIST
 
 ## Global Search 
 
- Enter search term in the global search overlay. Such results are displayed as **META**. This will compile results from all playlists that match that folder stem.
-
-## Gallery Power Bar :zap:
-
-![powertagbar](https://user-images.githubusercontent.com/17271572/55390787-6cc6cf00-5594-11e9-84fe-68b721dd18e6.png)
-
-If you have a large music collection that is divided into multiple sub folders, this feature will allow for quick navigation between those library categories in the gallery.  
-
-To find this feature, open the album gallery and click the lightning button near the top of the gallery scroll bar. If no icon shows, then the current playlist was not detected as suitable for this feature. (You will typically need a large playlist with multiple folder groups)
-
-As above, for best performance this will require your collection separated into folders. A minimum of three is required, such as:
-
-```
-/music/rock/artists/...
-/music/pop/artists/...
-/music/trance/albums/etc...
-/music/house/etc/etc...
-```
+You can also search for these folders in the global search overlay. Such results are displayed as **META**.
