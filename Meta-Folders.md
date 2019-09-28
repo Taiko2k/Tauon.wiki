@@ -46,7 +46,7 @@ To start, open the album gallery, then hover over the far right side to reveal t
 
 ![Screenshot from 2019-09-28 21-07-17-cropped](https://user-images.githubusercontent.com/17271572/65814339-5b553b80-e234-11e9-9a58-69e708aa6ba0.jpg)
 
-This will reveal the relevant organizations folders as a list to tags you can click, to jump the gallery to that position.
+This will reveal the relevant organizational folders as a list to tags you can click to jump the gallery view to that position.
 
 You can also ***right click*** to reveal a menu which gives you the options:
  
