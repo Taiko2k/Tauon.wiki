@@ -4,7 +4,7 @@ A common way of organizing your music collection's folder structure is simply by
 
 `~/Music/ARTIST/ALBUM/...`
 
-However, if you have a large music collection across multiple genres, this may be undesirable, as when you import music into a playlist, it is done so based on file-path, so different genres will end up mixed together.
+However, if you have a large music collection across multiple genres, this may be undesirable, as when you import music into a playlist, it is done so based on file-path, so **different genres will end up mixed together**.
 
 ### Use genre tags?
 
