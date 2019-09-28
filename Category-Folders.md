@@ -42,7 +42,7 @@ To start, open the album gallery, then hover over the far right side to reveal t
 
 ![Screenshot from 2019-09-28 21-08-05-cropped](https://user-images.githubusercontent.com/17271572/65814340-5ee8c280-e234-11e9-93c4-62ab19d75608.jpg)
 
-> **Hint:** If the lightning bold icon does not appear, the structure of the folder or playlist was not detected as suitable. 
+> **Hint:** If the lightning bolt icon does not appear, the structure of the folder or playlist was not detected as suitable. 
 
 ![Screenshot from 2019-09-28 21-07-17-cropped](https://user-images.githubusercontent.com/17271572/65814339-5b553b80-e234-11e9-9a58-69e708aa6ba0.jpg)
 
