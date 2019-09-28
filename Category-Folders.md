@@ -1,6 +1,6 @@
 ### The issue
 
-A common way of organizing your music collections folder structure is simply by artist. For example:
+A common way of organizing your music collection's folder structure is simply by artist. For example:
 
 `~/Music/ARTIST/ALBUM/...`
 
