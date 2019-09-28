@@ -54,7 +54,7 @@ You can also ***right click*** to reveal a menu which gives you the options:
  
   - To filter the folder to a new playlist
   - To physically move the folder of the playing track to that folder. (For easy relocation)
-   > This function will place the folder inside a sub-folder with name of ARTIST
+     > This function will place the folder inside a sub-folder with name of ARTIST
 
 ## Global Search 
 
