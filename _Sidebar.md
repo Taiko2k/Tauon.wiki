@@ -13,7 +13,7 @@
  - [Download Monitor](https://github.com/Taiko2k/tauonmb/wiki/Download-Monitor)
  - [Export and Import Playlists](https://github.com/Taiko2k/tauonmb/wiki/Export-and-Import-Playlists)
  - [Find and Search](https://github.com/Taiko2k/tauonmb/wiki/Find-and-Search)
- - [Folder Groups & Power Bar](https://github.com/Taiko2k/tauonmb/wiki/Meta-Folders)
+ - [Category Folders](https://github.com/Taiko2k/tauonmb/wiki/Category-Folders)
  - [Artist List Panel](https://github.com/Taiko2k/tauonmb/wiki/Artist-list)
  - [Inbound Streaming](https://github.com/Taiko2k/tauonmb/wiki/Inbound-Streaming)
  - [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting)
