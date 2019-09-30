@@ -39,6 +39,6 @@
 #### Other
 
  - [User Data Files](https://github.com/Taiko2k/tauonmb/wiki/User-Data-Files)
- - [Creating custom themes](https://github.com/Taiko2k/TauonMusicBox/wiki/Theming)
+ - [Custom Themes](https://github.com/Taiko2k/TauonMusicBox/wiki/Theming)
  - [Keeping track of playcounts](https://github.com/Taiko2k/tauonmb/wiki/Keeping-track-of-playcounts)
  - [Flatpak Permissions](https://github.com/Taiko2k/TauonMusicBox/wiki/Flatpak-Permissions)
