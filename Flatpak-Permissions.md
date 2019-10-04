@@ -4,7 +4,7 @@ For each function you want, run the associated command to unlock permission.
 
  - **File access**
      - Allow a specific path:  
-       `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=/mnt/example/mymusic/`
+       `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=`**`/mnt/example/mymusic/`**
      - Provide access to all host files:  
        `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=host`
 
