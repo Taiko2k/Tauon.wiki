@@ -87,6 +87,8 @@ You can view the queue by opening the left side playlist panel (button in top le
 
 > **Tip:** If you wish to enqueue many tracks, you could also consider simply making a new playlist.
 
+> **Tip:** When dragging and dropping an album to the queue, holding <kbd>Ctrl</kbd> will add tracks separately rather than grouped as an album
+
 > **Feature**: You can force a stop after any items in the queue by right clicking an item and selecting `Auto-Stop`.
 
 ### Copying tracks to another playlist 
