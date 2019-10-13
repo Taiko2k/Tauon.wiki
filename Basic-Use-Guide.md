@@ -113,12 +113,3 @@ Right click the shuffle/repeat buttons to find these.
  - **Album Shuffle Mode**: Starts a random album after the current one finishes.
  - **Shuffle within a single album**: Plays random tracks within a single album.
     > To activate, enable both **Album repeat mode** ***and*** standard shuffle.
-
-
-### Extra functions
-
- - **Radio Random**: Plays a random track with a random starting time.
-    > Useful for helping discover songs you may have previously disregarded.
-
- - **Revert**: Resumes from the previous position of the previous track played.
-    > Useful if you accidentally change track and want to return immediately back where you left off.
