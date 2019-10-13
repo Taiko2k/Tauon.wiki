@@ -12,6 +12,8 @@ Use <kbd>Up</kbd> and <kbd>Down</kbd> keys to navigate shown results and press <
 
 > **Tip**: Right clicking a result will simply locate the track without playing
 
+> **Tip**: You can **add** multiple items to the ***currently viewed playlist*** by holding <kbd>Ctrl</kbd> while clicking. Items already in the playlist are indicated with a *yellow* bar.
+
 ## Find in Current Playlist
 
 This find box only searches the current playlist. It can also create new playlists of matching results.
