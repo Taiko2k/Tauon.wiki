@@ -2,7 +2,7 @@ Tauon Music Box is a **playlist** based music player that makes that assumption 
 
 > The words **album** and **folder** are often used interchangeably throughout the interface and documentation. 
 
-Playlists are intended to be easy to create and delete. Playlists are not only intended to be used to be able to create selections of tracks, but also as a workspace or a way to keep different music collections separate.
+Playlists are intended to be easy to create and delete, and are not intended to be used just as a list of tracks, but also as a workspace or a way to keep different music collections separate.
 
 For best experience you should have an organized and structured music library, ideally made of albums with each album in its own folder.
 
