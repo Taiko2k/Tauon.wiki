@@ -15,6 +15,15 @@
 | Show Playing in Discord | Use Discord Rich Presence to show your Discord friends what you're listening to. This option is shown when enabled in settings. |
 | Exit | Closes the application. Same as pressing the X button. |
 
+### Extra menu (bottom panel menu)
+| Entry | Details |
+|--------------|---------|
+| Random Track | Plays a random track from the currently playing playlist. |
+| Radio Random | Plays a random track with a random seek position. |
+| Revert       | Undo last track change and continue playing where previous track left off. |
+| Locate Artist | Finds the first instance of the playing tracks artist in the currently view playlist. Subsequent activations this function will find subsequent group instances of the artist in the playlist.
+| Go to Playing | See [Show Playing](https://github.com/Taiko2k/TauonMusicBox/wiki/Basic-Use-Guide#show-playing).
+
 ### Playlist Tab Menu
 
 | Entry | Details |
