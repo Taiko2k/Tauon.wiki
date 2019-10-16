@@ -18,8 +18,6 @@ This feature allows you to import music from a PLEX server to a playlist in Tauo
    plex-servername = ""
    ```
 
-   For the server name, you can find this in the PLEX dashboard. By default it usually is the servers hostname.
-
 3. Save and close the config file, then back in Tauon, click `Reload config file`
 
 4. Click `MENU` > `Function` > `Import PLEX music` to import your collection to a new playlist.
