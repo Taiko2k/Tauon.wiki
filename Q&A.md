@@ -1,7 +1,7 @@
 
 **Q: Are there downloads for Windows?**
 
-See releases tab for any recent installer. Note that quality assurance and support is primarily focused on the Linux version. Appearance differs slightly as the Windows version uses Arial as the font.
+Windows support is not actively maintained. See previous releases for any old installer. Note that the appearance differs slightly as the Windows version uses Arial as the font.
 
 **Q: Is this application lightweight?**
 
@@ -39,7 +39,7 @@ It's using a custom hardware accelerated UI written in Python built upon SDL wit
 
 **Q: Are HiDPI displays supported?**
 
-If you have a single display, you can try adjust the `ui-scale` setting in Tauon's config file. Currently, only scale values 1.25 and 2.0 are (experimentally) supported.
+You can try adjust the experimental `ui-scale` setting in Tauon's config file. Fractional values are accepted.
 
 **Q: Can I run under Wayland?**
 
