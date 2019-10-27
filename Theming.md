@@ -17,7 +17,14 @@ You can change the colours for columns by adding lines using the name format `co
 240,50,240		column-album-artist
 ```
 
+You can specify the column playing colour by using a `+` like this:
 
+```
+240,50,50		column+codec
+50,240,50		column+comment
+50,50,240		column+title
+240,50,240		column+album-artist
+```
 
 #### Notes: 
 
