@@ -20,6 +20,6 @@ This feature allows you to import music from a PLEX server to a playlist in Tauo
 
 3. Save and close the config file, then back in Tauon, click `Reload config file`
 
-4. Click `MENU` > `Function` > `Import PLEX music` to import your collection to a new playlist.
+4. Click `Function` > `Import PLEX music` to import your collection to a new playlist.
 
  - This playlist will ***not*** auto synchronize. To update, simply delete the playlist and import again.
