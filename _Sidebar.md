@@ -25,7 +25,7 @@
 #### Network Sources
 
  - [PLEX](https://github.com/Taiko2k/TauonMusicBox/wiki/PLEX-Client-Streaming)
- - [koel](https://github.com/Taiko2k/TauonMusicBox/wiki/KOEL-Client-Streaming)
+ - [koel](https://github.com/Taiko2k/TauonMusicBox/wiki/koel-Client-Streaming)
 
 #### Development
 
