@@ -1,5 +1,3 @@
-#### Keyboard Shortcuts
-
 You can edit most of these by editing the `input.txt` file in the user data folder.
 
 ### Important Shortcuts:
