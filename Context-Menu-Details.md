@@ -15,7 +15,7 @@
 | Show Playing in Discord | Use Discord Rich Presence to show your Discord friends what you're listening to. This option is shown when enabled in settings. |
 | Exit | Closes the application. Same as pressing the X button. |
 
-### Extra menu (bottom panel menu)
+### Bottom Panel Menu
 | Entry | Details |
 |--------------|---------|
 | Random&nbsp;Track | Plays a random track from the currently playing playlist. |
