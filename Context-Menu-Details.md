@@ -18,11 +18,11 @@
 ### Extra menu (bottom panel menu)
 | Entry | Details |
 |--------------|---------|
-| Random Track | Plays a random track from the currently playing playlist. |
-| Radio Random | Plays a random track with a random seek position. |
+| Random&nbsp;Track | Plays a random track from the currently playing playlist. |
+| Radio&nbsp;Random | Plays a random track with a random seek position. |
 | Revert       | Undo last track change and continue playing where previous track left off. |
-| Locate Artist | Finds the first instance of the playing tracks artist in the currently view playlist. Subsequent activations this function will find subsequent group instances of the artist in the playlist.
-| Go to Playing | See [Show Playing](https://github.com/Taiko2k/TauonMusicBox/wiki/Basic-Use-Guide#show-playing).
+| Locate&nbsp;Artist | Finds the first instance of the playing tracks artist in the currently view playlist. Subsequent activations this function will find subsequent group instances of the artist in the playlist.
+| Go&nbsp;to&nbsp;Playing | See [Show Playing](https://github.com/Taiko2k/TauonMusicBox/wiki/Basic-Use-Guide#show-playing).
 
 ### Playlist Tab Menu
 
