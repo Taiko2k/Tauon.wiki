@@ -1,4 +1,4 @@
-It is possible to install Tauon on a raspberry pi. It runs just about as badly as everything else :laughing:. But usable!
+It is possible to install Tauon on a raspberry pi. It runs just about as badly as everything else :laughing:. But usable! (On a raspberry pi 4)
 
 ## Raspbian
 
