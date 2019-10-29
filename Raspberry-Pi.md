@@ -27,7 +27,7 @@ It is possible to install Tauon on a raspberry pi. It runs just about as badly a
  - It says the playback thread crashed.
     - Switch to GStreamer backend or try install BASS.
  - The program freezes when trying to switch to GStreamer.
-    - ?? Possible bug in tauon?
+    - ?? Possible bug?
  - The audio is crackly/slow with BASS backend.
     - ??. Try output to an alsa device instead of pulseaudio.
  - The default alsa device is HDMI but I want headphones.
