@@ -1,6 +1,6 @@
 #### Keyboard Shortcuts
 
-These are currently hard-coded so unfortunately there is no setting to change them.
+You can edit most of these by editing the `input.txt` file in the user data folder.
 
 ### Important Shortcuts:
 
