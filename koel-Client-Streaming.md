@@ -1,4 +1,4 @@
-> **Note**: Added in v5.0.0. This function is experimental. Your feedback on its performance is welcome.
+> **Note**: This function is experimental. Your feedback on its performance is welcome.
 
 > **Note**: This feature is currently only supported with the BASS backend
 
@@ -22,7 +22,7 @@ This feature allows you to import music from a koel server to a playlist in Tauo
 
  - This playlist will ***not*** auto synchronize. To update, simply delete the playlist and import again.
 
-## Koel setup
+## Setting up a koel server
 
 A quick way to setup and try out koel is to use Docker.
 
