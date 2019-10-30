@@ -19,7 +19,7 @@ You can edit most of these by editing the `input.txt` file in the user data fold
 |***Toggle gallery view***    | Mouse button 4
 |***Toggle side panel***    | Mouse button 5
 | ***Find in playlist***                | <kbd>\\</kbd>  or  <kbd>Ctrl</kbd> + <kbd>F</kbd>  |
-| ***Delete selected track*** | <kbd>Delete</kbd>
+| ***Remove selected track*** | <kbd>Delete</kbd>
 
 
 ### Other shortcuts:
