@@ -39,7 +39,7 @@ You can edit most of these by editing the `input.txt` file in the user data fold
 |***Toggle auto theme***            | <kbd>F3</kbd>  
 |***Quick find playing artist*** | <kbd>F4</kbd>  
 |**Toggle lyrics showcase** | <kbd>F5</kbd>  
-|Start Broadcaset | <kbd>F6</kbd> 
+|Start Broadcast | <kbd>F6</kbd> 
 |*Dev use only* | <kbd>F7</kbd>   
 |*Not used* | <kbd>F8</kbd> 
 |***Show encoding output folder*** | <kbd>F9</kbd>  
