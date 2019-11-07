@@ -6,7 +6,7 @@ It is possible to install Tauon on a raspberry pi. It runs just about as badly a
  2. `cd TauonMusicBox`
  3. `sudo apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 fonts-noto python3-gi python3-cairo gir1.2-notify python3-gi-cairo`
  4. `pip3 install --user -r requirements.txt`
- 5. Run using `python tauon.py`
+ 5. Run using `python3 tauon.py`
 
 ## Manjaro ARM
 
