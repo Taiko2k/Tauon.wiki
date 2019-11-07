@@ -29,5 +29,3 @@ ___
 > **Troubleshooting:** Make sure port 8000 isn't already in use by another application.
 
 > **Hint:** In order for stream to be accessible from outside internet; Ports **8000** (for audio) and optionally **7590** (For landing page) need to be open.
-
-> **Hint:** Some web browsers don't handle restarting the stream well, try refresh the page a few times if it gets stuck.
