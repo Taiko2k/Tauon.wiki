@@ -12,6 +12,8 @@ Currently the following features require Bass:
   - Visualizers
   - Crossfades
 
+Also Bass performs slightly better in some situations.
+
 **Q: Is this application lightweight?**
 
 Depends on what you mean by that. The design goal has been to provide a smooth user experience. In terms of optimization of resource usage, this has not been as much of a priority as you may find with other projects. You can expect system RAM usage to be around 300MB with a medium sized music library, and VRAM usage to around 150MB.
