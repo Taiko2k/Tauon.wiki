@@ -13,5 +13,6 @@ User data stored locally may be sent out as required such as in the following ca
 - Activating `Start Broadcast` listens and accepts network connections to stream audio.
 - Activating metadata page starts a web server and listens and accepts network connections to serve metadata and image files in folder of the broadcasting track.
 - Activating `Show Playing in Discord` sends track metadata of playing tracks (Track title, artist and album) to the running Discord application. 
+- Activating `Download and Install BASS` downloads an archive containing the closed-source libbass that is hosted in the releases section of this repository.
 
 > Remember that 3rd party websites/services may log usage and have their own privacy policies.
