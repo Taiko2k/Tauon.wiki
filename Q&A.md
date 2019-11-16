@@ -1,7 +1,16 @@
 
 **Q: Are there downloads for Windows?**
 
-Windows support is not actively maintained. See previous releases for any old installer. Note that the appearance differs slightly as the Windows version uses Arial as the font.
+Windows support is no longer maintained. The last release to support Windows was [v4.8.0](https://github.com/Taiko2k/TauonMusicBox/releases/tag/v4.8.0). Note that the appearance differs slightly as the Windows version uses Arial as the font.
+
+**Q: Whats the point of enabling the Bass backend?**
+
+Currently the following features require Bass:
+  - Inbound Icecast/Shoutcast streams
+  - Inbound network sources
+  - Outbound broadcasting
+  - Visualizers
+  - Crossfades
 
 **Q: Is this application lightweight?**
 
