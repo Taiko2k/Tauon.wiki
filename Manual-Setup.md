@@ -42,7 +42,7 @@ This guide may be out of date and not list exact steps. You can reference the PK
 Something like this (may be out of date):
 
 1. Download and extract the Tauon Music Box release package for linux from releases section.
-2. Install dependencies ```sudo apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 python3-pylast fonts-noto python3-pil python3-gi python3-bs4 python3-cairo```
+2. Install dependencies ```sudo apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 fonts-noto python3-gi python3-cairo gir1.2-notify python3-gi-cairo```
 3. Download or clone hsaudiotag https://github.com/hsoft/hsaudiotag and copy inner "hsaudiotag" folder to extracted tauon-music-box folder
 4. Download or clone stagger https://github.com/lorentey/stagger and copy inner "stagger" folder to extracted tauon-music-box folder
 
