@@ -2,29 +2,25 @@ Tauon Music Box is a **playlist** based music player that makes that assumption 
 
 > The words **album** and **folder** are often used interchangeably throughout the interface and documentation. 
 
-Playlists are intended to be easy to create and delete, and are not intended to be used just as a list of tracks, but also as a workspace or a way to keep different music collections separate.
-
 For best experience you should have an organized and structured music library, ideally made of albums with each album in its own folder.
-
-> **Suggestion:** If you have a large and varied music library, try keeping artists/albums in different folders based on ***genre*** in order to group similar music together. See [Category Folders](https://github.com/Taiko2k/tauonmb/wiki/Category-Folders) for more on this.
 
 ### Importing tracks
 
- - Drag and drop files and folders from your file manager to the center of the window. Tracks will be appended to the end of the actively viewed playlist.
+ - Drag and drop files and folders from your file manager to the center of the window. Tracks will be added to the end of the viewed playlist.
 
-- If you want to quickly import all music from your home music folder, you can also select `Import ~/Music` from the main menu.
+- If you want to quickly import all music from your home music folder, you can also select `Import Music Folder` from the main menu.
 
 > **Tip:** Try importing all your music to a single playlist to get started
 
 ### Updating tracks
 
-Updates to your playlists need to be done manually as there is no background file monitoring.
+Updates need to be done manually as there is no background file monitoring.
 
 There are two ways of doing this:
 
  - Simply clear a playlist and re-import.
  - Select `Rescan Folder` from the playlist tab menu.
-    > **Explanation:** The folder re-scanned by this function is the first folder ever imported into the playlist. So to take advantage of this feature, only import a single folder.
+    > **Explanation:** The folder re-scanned by this function is the first folder ever imported into the playlist. So to take advantage of this feature, only import a single folder after first making the playlist.
 
 ### Playlist scrolling
 
@@ -34,9 +30,13 @@ There are two ways of doing this:
 
 > **Feature:** Each playlist remembers its position individually
 
+### Playing a track
+
+Double click a track to begin playing
+
 ### Show playing
 
- - Right click the **play button** to ***jump*** the tracklist back to the currently playing track.
+ - Right click the **play button** to ***jump*** the track-list back to the currently playing track.
 
  > **Super Feature:** If there is an identical track in the currently viewed playlist, it will be jumped to and set to be the current active track position instead.
 
