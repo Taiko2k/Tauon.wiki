@@ -21,12 +21,13 @@ This guide may be out of date and not list exact steps. You can reference the PK
 
 ## Development setup on Arch Linux
 
-1. Install from AUR or install dependencies manually such as listed in the PKGBUILD.
-2. Copy program files or release package contents to a new folder.
-2. Git clone the TauonMusicBox repo and copy in the above folder but don't overwrite existing files. (optional)
+1. Install from AUR.
+2. `git clone https://github.com/Taiko2k/TauonMusicBox.git`
+3. `cd TauonMusicBox`
+2. `cp -rn /opt/tauon-music-box/* .` (Copies additional deps from AUR package)
 3. Run using `python tauon.py`
 
-## Development setup on Ubuntu/Debian
+## Setup on Ubuntu/Debian
 
 Something like this:
 
