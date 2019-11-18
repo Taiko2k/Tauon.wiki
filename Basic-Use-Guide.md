@@ -32,7 +32,7 @@ There are two ways of doing this:
 
 ### Playing a track
 
-Double click a track to begin playing
+Double click a track to begin playing.
 
 ### Show playing
 
