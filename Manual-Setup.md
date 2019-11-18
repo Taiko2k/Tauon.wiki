@@ -9,7 +9,6 @@ This guide may be out of date and not list exact steps. You can reference the PK
     - Python Stagger https://github.com/lorentey/stagger
     - Python hsaudiotag https://github.com/hsoft/hsaudiotag
     - Python pylast >= **3.1.0**
-    - Noto Fonts
     - Python flask
     - Python pygobject
     - Python pyCairo >= **1.10.1** https://github.com/pygobject/pycairo
@@ -17,7 +16,7 @@ This guide may be out of date and not list exact steps. You can reference the PK
     - Python plexapi
     - Python pysdl2
     - Python pylyrics
-
+    - Noto Fonts (Including Noto Sans ExtraCondensed. Noto Sans Emoji and Noto Sans CJK recommended)
 
 ## Development setup on Arch Linux
 
