@@ -14,6 +14,7 @@
  - [Exporting Playlists](https://github.com/Taiko2k/tauonmb/wiki/Export-and-Import-Playlists)
  - [Search](https://github.com/Taiko2k/tauonmb/wiki/Find-and-Search)
  - [Artist List](https://github.com/Taiko2k/tauonmb/wiki/Artist-list)
+ - [Folder Tree](https://github.com/Taiko2k/tauonmb/wiki/Folder-Tree)
  - [Inbound Streaming](https://github.com/Taiko2k/tauonmb/wiki/Inbound-Streaming)
  - [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting)
  - [Folder Transfer](https://github.com/Taiko2k/tauonmb/wiki/Intelligent-Folder-Mover)
