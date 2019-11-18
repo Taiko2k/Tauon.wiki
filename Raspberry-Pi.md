@@ -12,7 +12,6 @@ It is possible to install Tauon on a raspberry pi. It runs just about as badly a
 
  - Install `base-devel`
  - Install *tauon-music-box* from AUR
-    - Edit the PKGBUILD and change `x86-64` to `any`
 
 ### Enabling BASS backend:
 
