@@ -37,4 +37,3 @@ Something like this:
  4. `pip3 install --user -r requirements.txt` (or install these in a virtual env)
  5. Run using `python3 tauon.py`
 
-Finally, run from extracted tauon-music-box directory using ```python3 tauon.py```
