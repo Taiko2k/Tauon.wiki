@@ -12,7 +12,7 @@ Currently the following features require BASS:
   - Visualizers
   - Crossfades
 
-Also BASS performs slightly better or worse in some situations/configurations.
+Also BASS performs slightly better or worse in various situations/configurations.
 
 **Q: Is this application lightweight?**
 
