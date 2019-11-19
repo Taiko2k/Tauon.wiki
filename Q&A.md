@@ -50,7 +50,7 @@ It's using a custom hardware accelerated UI written in Python built upon SDL wit
 
 **Q: Are HiDPI displays supported?**
 
-You can try adjust the experimental `ui-scale` setting in Tauon's config file. Decimal values are accepted.
+You can try adjust the experimental `ui-scale` setting in Tauon's config file. Decimal values are accepted. This uses full native rendering without zooming.
 
 **Q: Can I run under Wayland?**
 
