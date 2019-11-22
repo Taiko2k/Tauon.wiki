@@ -37,7 +37,6 @@ Maybe? Here are some reasons I can think of.
  - You want minimal CPU and RAM usage. Tauon Music Box is a little on the high side and intended for desktop use.
  - You want a player that uses library based / automatic organization and filtering. Tauon Music Box is playlist based and doesn't offer all the features that a typical library based player might.
  - You want an app that matches the visual style of your desktop environment. Tauon Music Box uses a custom user interface.
- - You demand 100% FOSS. Currently, Tauon Music Box includes BASS which is proprietary. There is a GStreamer back-end mode, however it currently lacks feature implementation.
  - You want sync functionality. Tauon Music Box currently has no built-in functionality for this.
 
 **Q: What is the license?**
