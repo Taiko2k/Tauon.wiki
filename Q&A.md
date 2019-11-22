@@ -41,7 +41,9 @@ Maybe? Here are some reasons I can think of.
 
 **Q: What is the license?**
 
-The source code and files written by me in this git repository are released under the GPLv3. However included BASS libraries in release packages are closed source / proprietary and cannot be freely distributed commercially. See http://www.un4seen.com/ for further details on BASS. The windows installer is released under CC BY-NC-ND 4.0.
+GPLv3. 
+
+The BASS add-on is closed source / proprietary and cannot be freely distributed commercially. See http://www.un4seen.com/ for further details on BASS.
 
 **Q: What toolkit is this program using?**
 
