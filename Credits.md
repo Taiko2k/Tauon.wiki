@@ -5,6 +5,7 @@
 #### Additional code contribution by Github users:
 
  - gSilas
+ - RomanHargrave
 
 #### Translation contributions
 
