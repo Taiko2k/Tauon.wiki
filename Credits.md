@@ -11,14 +11,6 @@
 
  - tyzmodo
 
-### Additional testing and thanks:
-
- - StrangeSeasOfThought
- - tyzmodo
- - C0rn3j
- - Solarunit
- - legacychimera247
-
 ### 3rd party software used.
 
 - BASS http://www.un4seen.com/
