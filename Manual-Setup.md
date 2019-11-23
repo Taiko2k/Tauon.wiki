@@ -1,5 +1,25 @@
 This guide may be out of date and not list exact steps. You can reference the PKGBUILD or Flatpak manifest as a working example.
 
+## Dependencies
+
+```
+- Python 3 >= 3.5
+- SDL >= **2.0.5**
+- SDL_Image
+- Python Pillow
+- Python Stagger https://github.com/lorentey/stagger
+- Python hsaudiotag https://github.com/hsoft/hsaudiotag
+- Python pylast >= **3.1.0**
+- Python flask
+- Python pygobject
+- Python pyCairo >= **1.10.1** https://github.com/pygobject/pycairo
+- Python send2trash
+- Python plexapi
+- Python pysdl2
+- Python pylyrics
+- Noto Fonts (Including Noto Sans ExtraCondensed. Emoji and CJK recommended.)
+```
+
 ## Development setup on Arch Linux
 
 1. Install from AUR. e.g. `trizen -S tauon-music-box`
@@ -7,7 +27,7 @@ This guide may be out of date and not list exact steps. You can reference the PK
 3. `cd TauonMusicBox`
 2. `cp -rn /opt/tauon-music-box/* .` (Copies additional deps from AUR install)
 3. Run using `python tauon.py`
-
+```
 ## Setup on Ubuntu/Debian
 
 Something like this:
