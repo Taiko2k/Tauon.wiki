@@ -27,7 +27,7 @@ This guide may be out of date and not list exact steps. You can reference the PK
 3. `cd TauonMusicBox`
 2. `cp -rn /opt/tauon-music-box/* .` (Copies additional deps from AUR install)
 3. Run using `python tauon.py`
-```
+
 ## Setup on Ubuntu/Debian
 
 Something like this:
