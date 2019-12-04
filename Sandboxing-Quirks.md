@@ -13,6 +13,9 @@ The AUR version does not use sandboxing so has all features enabled (provided op
 
 ## Snap Troubleshooting
 
+**It gets stuck at the loading screen.**  
+Try wait a little while.
+
 **The cursor theme is weird.**  
 This is a limitation of snap.
 
