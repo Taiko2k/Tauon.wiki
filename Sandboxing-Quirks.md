@@ -1,7 +1,6 @@
-| Feature | Flatpak | Snap | AUR/Standard |
-|--------|---|---------|----|
+| Feature | Flatpak | Snap |
+|--------|---|---------|
 | **Read File** | ~/Music and ~/Downloads by default. Others require [override](Flatpak-Permissions). | Home files. Removable media if granted during install, or manually with `snap connect tauon:removable-media` |  |
-| **Launch Command** (e.g. Tag Editor) | None by default. Any host app with permission [override](Flatpak-Permissions). | Included old version of Picard only. |  |
-| **Open With** |  | Asks for permission each time. | |
-| **Audio Output** | PulseAudio only. |  |  | 
-|  |  |  | |
+| **Launch Command** (e.g. Tag Editor) | None by default. Any host app with permission [override](Flatpak-Permissions). | Included old version of Picard only. | 
+| **Open With** |  | Asks for permission each time. |
+| **Audio Output** | PulseAudio only. |  |
