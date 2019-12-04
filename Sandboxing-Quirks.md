@@ -1,6 +1,6 @@
 | Feature | Flatpak | Snap |
 |--------|---|---------|
-| **Read File** | ~/Music and ~/Downloads by default. Others require [override](Flatpak-Permissions). | Home files. Removable media by running `snap connect tauon:removable-media` |  |
+| **Read File** | `~/Music` and `~/Downloads` by default. Others require [override](Flatpak-Permissions). | Home files. Removable media by running `snap connect tauon:removable-media` |  |
 | **Launch Command** (e.g. Tag Editor) | None by default. Any host app with permission [override](Flatpak-Permissions). | Unavailable. | 
 | **Open Folder** |  | Asks for confirmation each time. |
 | **Audio Output** | PulseAudio only. | PulseAudio Only. BASS only working with Ubuntu.  |
