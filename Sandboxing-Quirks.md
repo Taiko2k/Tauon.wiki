@@ -4,3 +4,4 @@
 | **Launch Command** (e.g. Tag Editor) | None by default. Any host app with permission [override](Flatpak-Permissions). | Included old version of Picard only. | 
 | **Open With** |  | Asks for permission each time. |
 | **Audio Output** | PulseAudio only. |  |
+| **Discord RP** | Works with Flatpak Discord. With host Discord requires [command](Flatpak-Permissions). | Unavailable. | 
