@@ -1,7 +1,15 @@
 
 **Q: Are there downloads for Windows?**
 
-Windows support is no longer maintained. The last release to support Windows was [v4.8.0](https://github.com/Taiko2k/TauonMusicBox/releases/tag/v4.8.0). Note that the appearance differs slightly as the Windows version uses Arial as the font.
+Windows support is no longer actively maintained. The last Windows build is of [v5.1.2](https://github.com/Taiko2k/TauonMusicBox/releases/tag/v5.1.2). Note that the appearance differs slightly as the Windows version uses Arial as the font.
+
+The following features are unavailable in the Windows builds:
+ > - Folder navigator
+ > - GStreamer backend
+ > - Chart generator
+ > - UI scaling
+ > - UI localisation
+
 
 **Q: Whats the point of enabling the BASS backend?**
 
