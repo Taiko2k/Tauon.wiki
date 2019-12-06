@@ -20,7 +20,7 @@ Currently the following features require BASS:
   - Visualizers
   - Crossfades
 
-Also BASS performs slightly better or worse in various situations/configurations.
+BASS performs slightly better or worse in various situations/configurations.
 
 **Q: Is this application lightweight?**
 
@@ -63,4 +63,4 @@ You can try adjust the experimental `ui-scale` setting in Tauon's config file. D
 
 **Q: Can I run under Wayland?**
 
-Should run fine under xwayland. As for native Wayland, support is dependent on SDL2's Wayland support, which is still a little rough for daily use.
+Should run fine under xwayland. As for native Wayland, support is dependent on SDL2's Wayland support, which is still rough for daily use.
