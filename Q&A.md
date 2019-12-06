@@ -3,7 +3,7 @@
 
 Windows support is no longer actively maintained. The last Windows build is of [v5.1.2](https://github.com/Taiko2k/TauonMusicBox/releases/tag/v5.1.2). Note that the appearance differs slightly as the Windows version uses Arial as the font.
 
-The following features are unavailable in the Windows builds:
+The following features are non-functioning in the Windows builds:
  > - Folder navigator
  > - GStreamer backend
  > - Chart generator
