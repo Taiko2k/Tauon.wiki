@@ -11,10 +11,18 @@ By default, the Flatpak install will run in a restricted sandbox. However for so
 
 > **Note**: This permission allows the running of commands in the host environment. Only host installed (non-flatpak) type Picard is supported
 
-#### Flatpak Tauon to non-Flatpack Discord RP:  
+## Discord RP
+
+#### Flatpak Tauon to non-Flatpack Discord:  
 `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
 
 > **Note**: With this, you will need to have Discord running before starting Tauon for presence with Tauon to work.
+
+#### Non-Flatpak Tauon to Flatpak Discord:
+
+ `ln -sf {app/com.discordapp.Discord,$XDG_RUNTIME_DIR}/discord-ipc-0`
+
+> **Note**: You may need to re-run that command after every reboot
 
 Restart the app if open for change to take effect.
 
