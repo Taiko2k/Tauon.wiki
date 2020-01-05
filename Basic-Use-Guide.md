@@ -6,7 +6,7 @@ For best experience you should have an organized and structured music library, i
 
 ### Importing tracks
 
- - Drag and drop files and folders from your file manager to the center of the window. Tracks will be added to the end of the viewed playlist.
+ - Drag and drop files and folders from your file manager to the center of the application window. Tracks will be added to the end of the viewed playlist.
 
 - If you want to quickly import all music from your home music folder, you can also select `Import Music Folder` from the main menu.
 
@@ -20,7 +20,7 @@ There are two ways of doing this:
 
  - Simply clear a playlist and re-import.
  - Select `Rescan Folder` from the playlist tab menu.
-    > **Explanation:** The folder re-scanned by this function is the first folder ever imported into the playlist. So to take advantage of this feature, only import a single folder after first making the playlist.
+    > **Explanation:** The folder re-scanned by this function is the first folder ever imported into the playlist. So to take advantage of this feature, only import a single folder after initially making the playlist.
 
 ### Playlist scrolling
 
@@ -55,7 +55,7 @@ Double click a track to begin playing.
  - Tabs can be rearranged by dragging them.
  - You can **merge** playlists together by holding <kbd>shift</kbd> when releasing the mouse button.
  
-> If there isn't room on the top bar to show all playlists, you can view them by opening the playlist side panel (The button in the far top left corner). From here you can also ***hide*** playlists from the top panel by clicking the toggle switches.
+> If there isn't room on the top bar to show all playlists, you can view them all by opening the playlist side panel (The button in the far top left corner). From here you can also ***hide*** playlists from the top panel by clicking the toggle switches.
 
 ### Bottom panel
 
@@ -69,7 +69,7 @@ Double click a track to begin playing.
     - Press *mouse button 4* on a 5 button mouse.
     - Press <kbd>Tab</kbd> to enter in **gallery keyboard control mode**
 
- Click an album to play. (You can change this to a double click in settings in the 'view' tab) 
+ Click an album to play.
 
  > **Tip:** Albums in the gallery will play on just a single click. You can change this to a double click in settings in the 'view' tab.
 
@@ -85,9 +85,9 @@ You can view the queue by opening the left side playlist panel (button in top le
  - Re-arrange or remove individual queued items
  - ***Pause*** the queue from having effect
 
-> **Tip:** If you wish to enqueue many tracks, you could also consider simply making a new playlist.
+> **Tip:** If you wish to enqueue many tracks, you could also consider simply making a playlist.
 
-> **Tip:** When dragging and dropping an album to the queue, holding <kbd>Ctrl</kbd> will add tracks separately rather than grouped as an album
+> **Tip:** When dragging and dropping an album to the queue, holding <kbd>Ctrl</kbd> will add tracks separately rather than grouped as an album.
 
 > **Feature**: You can force a stop after any items in the queue by right clicking an item and selecting `Auto-Stop`.
 
@@ -101,15 +101,15 @@ You can view the queue by opening the left side playlist panel (button in top le
 
  - Single tracks can be re-positioned within a playlist when holding <kbd>shift</kbd> while dragging.
  - To move a selection, click and drag.
- - To move a single album, click the title and drag.
+ - To move a single album, click the title and drag. (Clicking a folder title will make that folder/album the selection.)
  
- > **Hint:** To make a selection of tracks, click the first track, then hold shift and click the last track.
+ > **Hint:** To make a selection of tracks, click the first track, then hold shift and click the last track. 
 
 ### Misc playback modes
 
 Right click the shuffle/repeat buttons to find these.
 
- - **Album Repeat Mode**: Repeats from beginning of album once end is reached.
+ - **Album Repeat Mode**: Repeats from beginning of current album once end is reached.
  - **Album Shuffle Mode**: Starts a random album after the current one finishes.
  - **Shuffle within a single album**: Plays random tracks within a single album.
-    > To activate, enable both **Album repeat mode** ***and*** standard shuffle.
+    > To activate, enable both **Album repeat mode** ***and*** **Shuffle Tracks** (standard shuffle).
