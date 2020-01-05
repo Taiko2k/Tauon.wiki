@@ -11,6 +11,8 @@ By default, the Flatpak install will run in a restricted sandbox. However for so
 
 > **Note**: This permission allows the running of commands in the host environment. Only host installed (non-flatpak) type Picard is supported
 
+Restart the app if open for change to take effect.
+
 ## Discord RP
 
 #### Flatpak Tauon to non-Flatpack Discord:  
@@ -23,8 +25,6 @@ By default, the Flatpak install will run in a restricted sandbox. However for so
  `ln -sf {app/com.discordapp.Discord,$XDG_RUNTIME_DIR}/discord-ipc-0`
 
 > **Note**: Effect may be lost on system reboot
-
-Restart the app if open for change to take effect.
 
 ## To revert permissions
 
