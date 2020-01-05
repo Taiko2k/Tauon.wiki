@@ -22,7 +22,7 @@ By default, the Flatpak install will run in a restricted sandbox. However for so
 
  `ln -sf {app/com.discordapp.Discord,$XDG_RUNTIME_DIR}/discord-ipc-0`
 
-> **Note**: You may need to re-run that command after every reboot
+> **Note**: Effect may be lost on system reboot
 
 Restart the app if open for change to take effect.
 
