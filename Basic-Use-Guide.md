@@ -10,7 +10,7 @@ For best experience you should have an organized and structured music library, i
 
 - If you want to quickly import all music from your home music folder, you can also select `Import Music Folder` from the main menu.
 
-> **Tip:** Try importing all your music to a single playlist to get started
+> **Tip:** Try importing all your music to a single playlist to get started.
 
 ### Updating tracks
 
@@ -28,7 +28,7 @@ There are two ways of doing this:
  - Click above or below the scroll bar to scroll quickly in that direction.
  - Right click anywhere in the scroll field to jump immediately to that location.
 
-> **Feature:** Each playlist remembers its position individually
+> **Feature:** Each playlist remembers its position individually.
 
 ### Playing a track
 
@@ -49,6 +49,8 @@ Double click a track to begin playing.
 ### Top panel
 
 ![top_panel_guide](https://user-images.githubusercontent.com/17271572/61271007-76004280-a7f7-11e9-883e-5beb6f63460e.png)
+
+> **Note:** Visualisers are only available with the BASS audio backend.
 
 #### Playlist management
 
