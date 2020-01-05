@@ -16,7 +16,7 @@ By default, the Flatpak install will run in a restricted sandbox. However for so
 #### Flatpak Tauon to non-Flatpack Discord:  
 `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
 
-> **Note**: With this, you will need to have Discord running before starting Tauon for presence with Tauon to work.
+> **Note**: With this, you will need to have Discord running before starting Tauon.
 
 #### Non-Flatpak Tauon to Flatpak Discord:
 
