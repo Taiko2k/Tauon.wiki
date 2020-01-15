@@ -7,7 +7,6 @@ Low Priority:
 - Hints don't update when keyboard shortcuts are remapped.
 - Can't calculate length of older versions of APE files
 - Can't drag slide text box text
-- CUE sheets representing files greater than 99 minutes import with incorrect times
 - Scale factor does not affect album art
 - Networked tracks (Using PLEX) do not function with outbound broadcast function
 - Gapless playback with CUE files does not function when using the queue album function
