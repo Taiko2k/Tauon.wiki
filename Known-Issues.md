@@ -1,10 +1,7 @@
-
-
-High Priority:
-
 Low Priority:
 
 - Hints don't update when keyboard shortcuts are remapped.
+- No keyboard support for menu navigation
 - Can't calculate length of older versions of APE files
 - Can't drag slide text box text
 - Scale factor does not affect album art
@@ -22,8 +19,5 @@ Blocked:
  - **[Flatpak]** Selecting output device fails, even with explicit permission (Flatpak bug? BASS bug?)
  - **[Flatpak]** Host font config is not imported into sandbox (Flatpak issue, partial workaround in place)
 
-Hard:
-
- - No keyboard support for menu navigation
 
 
