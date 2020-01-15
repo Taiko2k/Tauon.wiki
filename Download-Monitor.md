@@ -11,6 +11,8 @@ Its mainly intended to work with Bandcamp downloads, but can work with other typ
 
 > **Flatpak Note**: For RAR and 7z functionality, in addition to installing required programs on host, you will need to give permission to access external programs: `sudo flatpak override com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
 
+> **Snap Note**: RAR and 7z are already included with install.
+
 > **Windows Note**: Only folders and `.zip` archives are supported. 
 
 ### To Enable
