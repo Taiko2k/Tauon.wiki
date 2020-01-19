@@ -75,6 +75,10 @@ Double click a track to begin playing.
 
  > **Tip:** Albums in the gallery will play on just a single click. You can change this to a double click in settings in the 'view' tab.
 
+### Search
+
+Global search can be activated at any time on the main screen by typing. See [Find and Search](Find-and-Search).
+
 ### Enqueuing tracks
 
 You can override what tracks will be played immediately after the current by adding them to the queue. 
