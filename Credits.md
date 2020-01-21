@@ -2,7 +2,7 @@
 
  - Created by Taiko2k
 
-#### Additional code contribution by Github users:
+#### Additional code contribution:
 
  - gSilas (Sorting bug fix)
  - RomanHargrave (GStreamer pipeline)
