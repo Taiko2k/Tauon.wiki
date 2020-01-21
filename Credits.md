@@ -4,12 +4,21 @@
 
 #### Additional code contribution by Github users:
 
- - gSilas
- - RomanHargrave
+ - gSilas (Sorting bug fix)
+ - RomanHargrave (GStreamer pipeline)
 
 #### Translation contributions
 
- - tyzmodo
+ - tyzmodo (zh)
+ - brunob (fr)
+
+#### Theme design
+
+ - Bauke (dracula)
+
+#### Other
+
+ - brunob (Snapcraft yaml)
 
 ### 3rd party software used.
 
