@@ -24,7 +24,7 @@ Restart the app if open for change to take effect.
 
  `ln -sf {app/com.discordapp.Discord,$XDG_RUNTIME_DIR}/discord-ipc-0`
 
-> **Note**: Effect may be lost on system reboot
+> **Note**: Effect may be lost on system reboot. Run before starting Discord.
 
 ## To revert permissions
 
