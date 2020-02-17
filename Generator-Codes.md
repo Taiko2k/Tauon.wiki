@@ -6,6 +6,12 @@ Certain automatically created playlists will have their applicable function alre
 
 # Code Format
 
+The sequence to enter the codes is as follows:
+
+ 1. Select any particular playlists (optional)
+ 2. Perform a search, or add all tracks using `a`
+ 3. Add any filters or sorters (optional)
+
 ### Select source playlists
 
 | Function | Code | Notes |
@@ -14,12 +20,12 @@ Certain automatically created playlists will have their applicable function alre
 | Clear selection | clr | Selects all playlists as per above rule |
 
 
-### Add tracks from sources (At least one of these will be required for tracks to appear)
+### Add tracks from sources
 
 | Function | Code | Notes |
 |----------|:-------------:|------:|
 | Search artist (from selection) | a"Artist Name" | This is a search term, so it can be fuzzy like: `a"arti"` |
-| Add all tracks from selection | a |  |
+| Add all tracks from selection | a | You will need this if you didn't perform any searchers  |
 
 ### Filters
 
