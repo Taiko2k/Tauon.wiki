@@ -1,0 +1,67 @@
+This function allows you to create a preset combination of functions to apply when presses the `Regenerate` button from a playlists tabs context menu. This is analogous to the **smart playlists** features of other music players.
+
+Certain automatically created playlists will have their applicable function already applied. But you can customise a playlists generator string manually.
+
+**To edit a playlists generator:** Right click a playlist tab, select `Rename`, then press <kbd>Tab</kbd>.
+
+# Code Format
+
+### Select source playlists
+
+| Function | Code | Notes |
+|----------|:-------------:|------:|
+| Add playlist to selection | s"Name of Playlist" | If no selection is made, all playlists will be selected |
+| Clear selection | clr | Selects all playlists as per above rule |
+
+
+### Add tracks from sources (At least one of these will be required for tracks to appear)
+
+| Function | Code | Notes |
+|----------|:-------------:|------:|
+| Search artist (from selection) | a"Artist Name" | This is a search term, so it can be fuzzy like: `a"arti"` |
+| Add all tracks from selection | a |  |
+
+### Filters
+
+| Function | Code | Notes |
+|----------|:-------------:|------:|
+| Max number of tracks | n123 | In this case, limits playlist to 123 tracks |
+| Year greater than | y>2015 | This can also be inclusive by using `y>=2016` |
+| Year less than | y<2016 | This can also be inclusive by using `y<=2016` |
+| Year equels | y=2016 | This would be the equivient of doing `y>2015 y<2016` |
+| Playcount greather than | pc>5 | |
+| Playcount less then | pc<10 | For example, combining this and the above like `pc>5 pc<10` will filter the playlist to only include tracks with playcounts of 6 to 9 |
+| Duration less than | d<30 | In seconds. In this case, playlist will only include tracks less than 30 seconds |
+| Duration greater than | d>300 | In seconds. In this case, playlist will only include tracks greater then 5 minutes |
+| Has a rating | rat | Currently only uses FMPS_Rating from vorbis tags (**Note**: Tauon does not currently support writing ratings) |
+| Rating greater than | rat>0.2 | In this case, includes tracks with more than 1 star |
+| Loved tracks | l | | 
+
+### Sorters
+
+| Function | Code | Notes |
+|----------|:-------------:|------:|
+| Shuffle tracks | st | |
+| Shuffle albums | sf | |
+| Year Oldest to Latest | y> | |
+| Year Latest to Oldest | y< | |
+| Playcount highest | pc> | |
+| Playcount lowest | pc< | |
+| Duration longest | d> | |
+| Duration shortest | d< | |
+| Most played albums | pa> | |
+| Least played albums | pa< | |
+| Reversed tracks | rv | |
+| Reversed albums | rva | |
+| Highest ratings | rat> | If you would like to exclude tracks that don't have a rating, use `rat rat>` |
+| Recently modified files | m | | 
+| Track numbers per album | tn | |
+| Year per artist | ypn | |
+
+# Examples:
+
+| Function | Code Name |
+|----------|-------------|
+| Search for Coldplay from playlist Default and show tracks that have a playcount of less than 2 | `s"Default" a"Coldplay" p<2` 
+| Shuffle albums from every playlist | `a sf` |
+| Show loved tracks of artists Coldplay and Red Hot Chili Peppers in order of playcount from playlists Default and Downloads. <br> **Tip:** You can shorten the names and it will (probably) still return what you want. | `sDe sDo aCol a"Red H" pc> l` &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
