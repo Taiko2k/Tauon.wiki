@@ -1,4 +1,4 @@
-This function allows you to create a preset combination of functions to apply when presses the `Regenerate` button from a playlists tabs context menu. This is analogous to the **smart playlists** features of other music players.
+This function allows you to create a set of functions to apply to a playlist when pressing the `Regenerate` button from a playlists tabs context menu. This function is analogous to **smart playlist** features of other music players.
 
 Certain automatically created playlists will have their applicable function already applied. But you can customise a playlists generator string manually.
 
