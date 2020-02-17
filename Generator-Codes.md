@@ -68,6 +68,6 @@ The sequence to enter the codes is as follows:
 
 | Function | Code Name |
 |----------|-------------|
-| Search for Coldplay from playlist Default and show tracks that have a playcount of less than 2 | `s"Default" a"Coldplay" p<2` 
+| Search for Coldplay from playlist Default and show tracks that have a playcount of less than 2 | `s"Default" a"Coldplay" pc<2` 
 | Shuffle albums from every playlist | `a sf` |
 | Show loved tracks of artists Coldplay and Red Hot Chili Peppers in order of playcount from playlists Default and Downloads. <br> **Tip:** You can shorten the names and it will (probably) still return what you want. | `sDe sDo aCol a"Red H" pc> l` &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
