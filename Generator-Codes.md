@@ -37,8 +37,10 @@ The sequence to enter the codes is as follows:
 | Year greater than | y>2015 | This can also be inclusive by using `y>=2016` |
 | Year less than | y<2016 | This can also be inclusive by using `y<=2016` |
 | Year equels | y=2016 | This would be the equivient of doing `y>2015 y<2016` |
-| Playcount greather than | pc>5 | |
+| Playcount greater than | pc>5 | |
 | Playcount less then | pc<10 | For example, combining this and the above like `pc>5 pc<10` will filter the playlist to only include tracks with playcounts of 6 to 9 |
+| Playtime greater than | pt>5 | |
+| Playtime less then | pt<10 | |
 | Duration less than | d<30 | In seconds. In this case, playlist will only include tracks less than 30 seconds |
 | Duration greater than | d>300 | In seconds. In this case, playlist will only include tracks greater then 5 minutes |
 | Has a rating | rat | Currently only uses FMPS_Rating from vorbis tags (**Note**: Tauon does not currently support writing ratings) |
@@ -53,8 +55,8 @@ The sequence to enter the codes is as follows:
 | Shuffle albums | sf | |
 | Year Oldest to Latest | y> | |
 | Year Latest to Oldest | y< | |
-| Playcount highest | pc> | |
-| Playcount lowest | pc< | |
+| Playtime highest | pt> | |
+| Playtime lowest | pt< | |
 | Duration longest | d> | |
 | Duration shortest | d< | |
 | Most played albums | pa> | |
