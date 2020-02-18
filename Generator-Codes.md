@@ -24,7 +24,9 @@ The sequence to enter the codes is as follows:
 
 | Function | Code | Notes |
 |----------|:-------------:|------:|
-| Search artist (from selection) | a"Artist Name" | This is a search term, so it can be fuzzy like: `a"arti"` |
+| Search artist | a"Artist Name" | This is a search term, so it can be fuzzy like: `a"arti"` |
+| Search genre | g"Rock" | |
+| Search folder | f"/mnt/mymusic" | This can be a partial stem like `f"ingles/cold"` |
 | Add all tracks from selection | a | You will need this if you didn't perform any searchers  |
 
 ### Filters
