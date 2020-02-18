@@ -27,6 +27,7 @@ The sequence to enter the codes is as follows:
 | Search artist | a"Artist Name" | This is a search term, so it can be fuzzy like: `a"arti"` |
 | Search genre | g"Rock" | You may want to combine multiple of these like `g"k-pop" g"j-pop"`  |
 | Search folder | f"downloads" | This can be a partial stem like `f"ingles/cold"`, a folder name, or a full folder path e.g. `f"/mnt/mymusic"`. <br>**Note:** Tracks must already be imported. |
+| Add by file type | ext"flac" | Typically this is a file extension. | 
 | Add all tracks from selection | a | You will need this if you didn't perform any searchers  |
 
 ### Filters
@@ -46,6 +47,8 @@ The sequence to enter the codes is as follows:
 | Has a rating | rat | Currently only uses FMPS_Rating from vorbis tags (**Note**: Tauon does not currently support writing ratings) |
 | Rating greater than | rat>0.2 | In this case, includes tracks with more than 1 star |
 | Loved tracks | l | | 
+| Has lyrics | ly | |
+| Has cue sheet | cue | Only keeps tracks that are part of a larger file |
 
 ### Sorters
 
