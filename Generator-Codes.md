@@ -64,7 +64,8 @@ The sequence to enter the codes is as follows:
 | Reversed tracks | rv | |
 | Reversed albums | rva | |
 | Highest ratings | rat> | If you would like to exclude tracks that don't have a rating, use `rat rat>` |
-| Recently modified files | m | | 
+| Recently modified files | m> | | 
+| Oldest modified files | m< | | 
 | Track numbers per album | tn | |
 | Year per artist | ypn | |
 
