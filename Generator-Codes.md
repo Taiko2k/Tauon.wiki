@@ -72,6 +72,12 @@ The sequence to enter the codes is as follows:
 | Track numbers per album | tn | |
 | Year per artist | ypn | |
 
+### Special
+
+| Function | Code | Notes |
+|----------|:-------------:|------:|
+| Automatically update | auto | Has no effect if `Update generated playlists on import` is enabled |
+
 # Examples:
 
 | Function | Code Name |
