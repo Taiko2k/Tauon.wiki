@@ -1,7 +1,3 @@
-> **Note**: This function is experimental. Your feedback on its performance is welcome.
-
-> **Note**: This feature is currently only supported with the BASS backend
-
 This feature allows you to import music from a koel server to a playlist in Tauon Music Box.
 
 ### How to enable:
@@ -20,7 +16,7 @@ This feature allows you to import music from a koel server to a playlist in Tauo
 
 4. Click `Function` > `Import KOEL music` to import your collection to a new playlist.
 
- - This playlist will ***not*** auto synchronize. To update, simply delete the playlist and import again.
+> **Note:** This playlist will ***not*** auto synchronize. To update, simply delete the playlist and import again.
 
 ## Setting up a koel server
 
