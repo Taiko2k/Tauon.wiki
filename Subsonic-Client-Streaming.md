@@ -1,0 +1,19 @@
+This feature allows you to import music from a Subsonic API compatible server to a playlist in Tauon Music Box.
+
+### How to enable:
+
+1. Make sure you have a server running and accessible
+2. Edit the config file with your account details by going `MENU` > `Function` > `Open Config File`. Fill the following three fields:
+
+   ```
+   [subsonic_account]
+   subsonic-username = ""
+   subsonic-password = ""
+   subsonic-server-url = ""
+   ```
+
+3. Save and close the config file, then back in Tauon, click `Reload config file`
+
+4. Click `Function` > `Import SUBSONIC music` to import your collection to a new playlist.
+
+> **Note:** This playlist will ***not*** auto synchronize. To update, simply delete the playlist and import again.
