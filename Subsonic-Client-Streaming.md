@@ -1,4 +1,14 @@
-This feature allows you to import music from a Subsonic API compatible server to a playlist in Tauon Music Box.
+This feature allows you to import and stream music from a Subsonic API compatible server to a playlist in Tauon Music Box.
+
+
+Potential compatible servers:
+
+ - Subsonic (non-free)
+ - Madsonic (non-free)
+ - Airsonic
+ - Ampache
+ - Supysonic
+
 
 ### How to enable:
 
