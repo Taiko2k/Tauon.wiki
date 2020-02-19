@@ -80,7 +80,7 @@ The sequence to enter the codes is as follows:
 
 # Examples:
 
-| Function | Code Name |
+| Function | Code String |
 |----------|-------------|
 | Search for Coldplay from playlist Default and show tracks that have a playcount of less than 2 | `s"Default" a"Coldplay" pc<2` 
 | Shuffle albums from every playlist | `a sf` |
