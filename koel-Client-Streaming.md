@@ -46,7 +46,7 @@ sudo docker run -d \
 ```
 Replace `/media/music` with path to your music collection
 
-You should now be able to access locally: `http://0.0.0.0:8050`
+You should now be able to access locally: `http://localhost:8050`
 
 > By default the email is `admin@example.com` and password is `admin`
 
