@@ -9,7 +9,6 @@ Potential compatible servers:
  - Ampache
  - Supysonic
 
-
 ### How to enable:
 
 1. Make sure you have a server running and accessible
@@ -27,3 +26,7 @@ Potential compatible servers:
 4. Click `Function` > `Import SUBSONIC music` to import your collection to a new playlist.
 
 > **Note:** This playlist will ***not*** auto synchronize. To update, simply delete the playlist and import again.
+
+> **Note:** Server side playlists are currently not supported.
+
+> **Note:** Multiple servers are not supported. If you switch or reset your server, you should remove all existing subsonic playlists in Tauon.
