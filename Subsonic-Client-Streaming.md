@@ -29,4 +29,4 @@ Potential compatible servers:
 
 > **Note:** Server side playlists are currently not supported.
 
-> **Note:** Multiple servers are not supported. If you switch or reset your server, you should remove all existing subsonic playlists in Tauon.
+> **Note:** Multiple servers are not supported. If you switch or reset your server, you should remove all existing subsonic playlists in Tauon before importing.
