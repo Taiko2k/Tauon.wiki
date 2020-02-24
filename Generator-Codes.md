@@ -44,11 +44,11 @@ The sequence to enter the codes is as follows:
 | Playtime less then | pt<10 | |
 | Duration less than | d<30 | In seconds. In this case, playlist will only include tracks less than 30 seconds |
 | Duration greater than | d>300 | In seconds. In this case, playlist will only include tracks greater then 5 minutes |
-| *Has a rating* | rat | Currently only uses **FMPS_Rating** from mp3 and vorbis tags (**Note**: Tauon does not currently support displaying or editing ratings) |
-| *Has no rating* | norat | i.e when the FMPS_Rating tag is not present |
-| *Rating greater than* | rat>0.2 | In this case, includes tracks with more than 1 star |
-| *Rating less than* | rat<0.9 | In this case, includes tracks with less than 4.5 stars |
-| *Rating equals* | rat=1.0 | In this case, includes tracks exactly 5 stars |
+| Has a rating | rat | Same as `rat>0` |
+| Has no rating | norat | Same as `rat=0` |
+| Rating greater than | rat>2 | In this case, includes tracks with more than 2 star stars |
+| Rating less than | rat<4.5 | In this case, includes tracks with less than 4.5 stars |
+| Rating equals | rat=5 | In this case, includes tracks exactly 5 stars |
 | Loved tracks | l | | 
 | Has lyrics | ly | |
 | Has cue sheet | cue | Only keeps tracks that are part of a larger file |
@@ -69,8 +69,9 @@ The sequence to enter the codes is as follows:
 | Least played albums | pa< | |
 | Reversed tracks | rv | |
 | Reversed albums | rva | |
-| *Highest ratings* | rat> | If you would like to exclude tracks that don't have a rating, use `rat rat>` |
-| *Lowest ratings* | rat< | If you would like to exclude tracks that don't have a rating, use `rat rat<` |
+| Highest track ratings | rat> | If you would like to exclude tracks that don't have a rating, use `rat rat>` |
+| Lowest track ratings | rat< | If you would like to exclude tracks that don't have a rating, use `rat rat<` |
+| Highest album ratings | rata> | |
 | Recently modified files | m> | | 
 | Oldest modified files | m< | | 
 | Track numbers per album | tn | |
