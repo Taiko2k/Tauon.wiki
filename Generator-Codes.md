@@ -48,7 +48,7 @@ The sequence to enter the codes is as follows:
 | Has no rating | norat | Same as `rat=0` |
 | Rating greater than | rat>2 | In this case, includes tracks with more than 2 star stars |
 | Rating less than | rat<4.5 | In this case, includes tracks with less than 4.5 stars |
-| Rating equals | rat=5 | In this case, includes tracks exactly 5 stars |
+| Rating equals | rat=5 | In this case, includes tracks with exactly 5 stars |
 | Loved tracks | l | | 
 | Has lyrics | ly | |
 | Has cue sheet | cue | Only keeps tracks that are part of a larger file |
