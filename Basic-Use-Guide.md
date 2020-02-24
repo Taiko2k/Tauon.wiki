@@ -1,4 +1,4 @@
-Tauon Music Box is a **playlist** based music player that makes that assumption that **folders are albums**.
+Tauon Music Box is a **playlist** oriented music player that makes that assumption that **folders are albums**.
 
 > The words **album** and **folder** are often used interchangeably throughout the interface and documentation. 
 
