@@ -15,7 +15,6 @@ The following features are non-functioning in the Windows builds:
 
 Currently the following features require BASS:
   - Inbound Icecast/Shoutcast streams
-  - Inbound network sources
   - Outbound broadcasting
   - Visualizers
   - Crossfades
