@@ -7,7 +7,7 @@ There are three kinds of lyrics that can be shown: ***Standard***, ***Synced*** 
 Standard lyrics are shown by default when available. They are stored in the internal database and can be sourced from three types of locations:
 
  - From the audio files metadata tag. (These will automatically be scanned when importing. You can use the `Reload Metadata` function to manually re-scan)
- - By using the `Search lyrics` function to automatically find lyrics on the internet.
+ - By using the `Search lyrics` function to automatically find lyrics from the internet.
  - By pasting text from the system clipboard using the `Paste Lyrics` function.
 
 Clicking `Clear Lyrics` will remove the lyrics from the internal database.
