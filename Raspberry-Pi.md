@@ -18,7 +18,7 @@ It is possible to install Tauon on a raspberry pi. It runs just about as badly a
  - Delete any existing contents of lib folder (`/opt/tauon-music-box/lib` with aur install), and copy in ARM versions of BASS *.so.
     - Download from zip files from http://www.un4seen.com/forum/?topic=13804.0 and extract `*.so` files to `lib` folder. Minimum required are `bass24-linux-arm.zip`, `bassenc24-linux-arm.zip` and `bass_fx24-linux-arm.zip`.
     - Use *.so files from `aarch` subfolder if on 64bit / Manjaro.
-    - User *.so files from `hardfp` subfolder if on Raspbian.
+    - Use *.so files from `hardfp` subfolder if on Raspbian.
 
  > **Tip:** Leave the visualizer off to converse CPU usage
 
