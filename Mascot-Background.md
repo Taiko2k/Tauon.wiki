@@ -6,7 +6,7 @@ To use, place a PNG image named `bg.png` in the user-data folder.
 Some recommendations:
 
  - The image should have a transparent background.
- - The contents of the image should be either free floating or aligned to the bottom of the image, but not the sides or top.
- - The maximum height of the image should be about 400px
+ - The contents of the image should ***not*** intersect the left, right, or top image borders. (Bottom border is okay)
+ - A good height of the image is around 300 to 400px
 
-> **Warning:** Due to the current implementation of how text is rendered, this feature may cause a moderate performance hit. To minimize this, try use only small images and make sure to **crop away any unused border area of the image**.
+> **Warning:** For performance reasons, its important to **crop away unused border area of the image** to make the image only as large as necessary.
