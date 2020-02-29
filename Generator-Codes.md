@@ -9,7 +9,7 @@ Certain automatically created playlists will have their applicable function alre
 The sequence to enter the codes is as follows:
 
  1. Select any particular playlists (optional)
- 2. Perform a search, or add all tracks using `a`
+ 2. Perform a search **or** add all tracks using `a`
  3. Add any filters or sorters (optional)
 
 ### Select source playlists
