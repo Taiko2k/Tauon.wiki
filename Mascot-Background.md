@@ -1,4 +1,4 @@
-This feature lets you put a transparent image in the bottom right corner of the main playlist.
+This feature lets you put a transparent image in the bottom right corner of the main tracklist.
 
 To use, place a PNG image named `bg.png` in the user-data folder. Then restart the app to apply the change.
 > This folder can be found by going to `MENU` > `Settings...` > `Function` and clicking the `Open data folder` button.
