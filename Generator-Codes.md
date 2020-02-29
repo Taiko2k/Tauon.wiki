@@ -44,8 +44,6 @@ The sequence to enter the codes is as follows:
 | Playtime less then | pt<10 | |
 | Duration less than | d<30 | In seconds. In this case, playlist will only include tracks less than 30 seconds |
 | Duration greater than | d>300 | In seconds. In this case, playlist will only include tracks greater then 5 minutes |
-| Has a rating | rat | Same as `rat>0` |
-| Has no rating | norat | Same as `rat=0` |
 | Rating greater than | rat>2 | In this case, includes tracks with more than 2 star stars |
 | Rating less than | rat<4.5 | In this case, includes tracks with less than 4.5 stars |
 | Rating equals | rat=5 | In this case, includes tracks with exactly 5 stars |
