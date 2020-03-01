@@ -37,7 +37,7 @@ The sequence to enter the codes is as follows:
 | Max number of tracks | n123 | In this case, limits playlist to 123 tracks |
 | Year greater than | y>2015 | This can also be inclusive by using `y>=2016` |
 | Year less than | y<2016 | This can also be inclusive by using `y<=2016` |
-| Year equels | y=2016 | This would be the equivient of doing `y>2015 y<2016` |
+| Year equals | y=2016 | This would be the equivient of doing `y>2015 y<2016` |
 | Playcount greater than | pc>5 | |
 | Playcount less then | pc<10 | For example, combining this and the above like `pc>5 pc<10` will filter the playlist to only include tracks with playcounts of 6 to 9 |
 | Playtime greater than | pt>5 | |
