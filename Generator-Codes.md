@@ -81,7 +81,7 @@ The sequence to enter the codes is as follows:
 
 | Function | Code | Notes |
 |----------|:-------------:|------:|
-| Automatically update | auto | Has no effect if `Update generated playlists on import` is enabled |
+| Automatically update | auto | This can be enabled for all playlists by enabling `Update generated playlists on import` |
 
 # Examples:
 
