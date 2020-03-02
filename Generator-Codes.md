@@ -1,6 +1,6 @@
 This function allows you to create a set of functions to apply to a playlist when pressing the `Regenerate` button from a playlists tabs context menu. This function is analogous to **smart playlist** features of other music players.
 
-Certain automatically created playlists will have their applicable function already applied. But you can customise a playlists generator string manually.
+Playlists made by using ***global search*** or a ***generate...*** function, will have their applicable codes already applied. But you can customise a playlist's generator string manually.
 
 **To edit a playlists generator:** Right click a playlist tab, select `Rename`, then press <kbd>Tab</kbd>.
 
