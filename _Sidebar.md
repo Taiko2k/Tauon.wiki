@@ -22,6 +22,7 @@
  - [Transcoding](https://github.com/Taiko2k/tauonmb/wiki/Transcoding-audio-files)
  - [Lyrics](https://github.com/Taiko2k/TauonMusicBox/wiki/Lyrics)
  - [Guitar Chord Lyrics](https://github.com/Taiko2k/tauonmb/wiki/Guitar-Chord-Lyrics)
+ - [Smart Playlists](https://github.com/Taiko2k/TauonMusicBox/wiki/Generator-Codes)
 
 #### Network Sources
 
