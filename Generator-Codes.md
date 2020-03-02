@@ -32,7 +32,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Search genre | g"Rock" | You may want to combine multiple of these like `g"k-pop" g"j-pop"`  |
 | Search folder | f"downloads" | This can be a partial stem like `f"ingles/cold"`, a folder name, or a full folder path e.g. `f"/mnt/mymusic"`. <br>**Note:** Tracks must already be imported. |
 | Add by file type | ext"flac" | Typically this is a file extension. | 
-| Add all tracks from selection | a | You will need this if you didn't perform any searchers  |
+| Add all tracks from selection | a | You will need this if you didn't use any of the above  |
 
 ### Filters
 
