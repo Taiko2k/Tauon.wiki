@@ -49,7 +49,9 @@ The sequence to enter the codes is as follows:
 | Rating equals | rat=5 | In this case, includes tracks with exactly 5 stars |
 | Loved tracks | l | | 
 | Has lyrics | ly | |
-| Has cue sheet | cue | Only keeps tracks that are part of a larger file |
+| Has cue sheet | cue | Only keeps tracks that are part of a larger file | |
+| Today's day of the year | today | Includes release dates that match today's month and day. Tracks will need to have full date in date field | 
+| Comment match | com"bandcamp" | Includes tracks that have matching string segment in comment field |  
 
 ### Sorters
 
