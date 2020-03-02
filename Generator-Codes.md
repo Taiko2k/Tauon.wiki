@@ -12,6 +12,10 @@ The sequence to enter the codes is as follows:
  2. Perform a search **or** add all tracks using `a`
  3. Add any filters or sorters (optional)
 
+For example, if you wanted a playlist of all your loved tracks you could use: `a l`. If you wanted all loved tracks from only a specific playlist, you could use: `s"MyPlaylist" a l`
+
+If you wanted all loved tracks from a specific artist, you could use: `a"Artistname" l`
+
 ### Select source playlists
 
 | Function | Code | Notes |
@@ -83,7 +87,7 @@ The sequence to enter the codes is as follows:
 |----------|:-------------:|------:|
 | Automatically update | auto | This can be enabled for all playlists by enabling `Update generated playlists on import` |
 
-# Examples:
+## More examples:
 
 | Function | Code String |
 |----------|-------------|
