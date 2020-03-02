@@ -24,7 +24,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Clear selection | clr | Selects all playlists as per above rule |
 
 
-### Search from selection
+### Search from selected playlists
 
 | Function | Code | Notes |
 |----------|:-------------:|------:|
