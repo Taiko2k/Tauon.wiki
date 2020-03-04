@@ -80,6 +80,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Oldest modified files | m< | | 
 | Track numbers per album | tn | |
 | Year per artist | ypn | |
+| Sort tracks by filepath | path | This may not be the same order as was originally imported|
 
 ### Special
 
