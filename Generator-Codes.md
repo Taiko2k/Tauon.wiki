@@ -55,8 +55,8 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Loved tracks | l | | 
 | Has lyrics | ly | |
 | Has cue sheet | cue | Only keeps tracks that are part of a larger file | |
-| Today's day of the year | today | Includes release dates that match today's month and day. Tracks will need to have full date in date field | 
-| Comment match | com"bandcamp" | Includes tracks that have matching string segment in comment field |  
+| Today's day of the year | today | **New in v5.3.1** Includes release dates that match today's month and day. Tracks will need to have full date in date field | 
+| Comment match | com"bandcamp" | **New in v5.3.1** Includes tracks that have matching string segment in comment field |  
 
 ### Sorters
 
