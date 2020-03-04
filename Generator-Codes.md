@@ -21,7 +21,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Function | Code | Notes |
 |----------|:-------------:|------:|
 | Add playlist to selection | s"Name of Playlist" | If no selection is made, all playlists will be selected |
-| Select current playlist | self | **New in v5.3.1** Makes a selection of tracks already in the playlist. Useful when combined with `auto` and any sorters to re-sort tracks on import | 
+| Select current playlist | self | **New in v5.3.1** Makes the selection the playlist itself. Useful when combined with `auto` and any sorters to re-sort tracks on import | 
 | Clear selection | clr | Selects all playlists as per above rule |
 
 
