@@ -14,6 +14,14 @@ Clicking `Clear Lyrics` will remove the lyrics from the internal database.
 
 > You can also view standard type lyrics from the left side panel. To enable showing lyrics here, right click in the side panel (under the album art box) and select `Show Lyrics`. 
 
+#### Substitute Lyrics Search (new in v5.3.1)
+
+If searching of song lyrics needs to be done under a different name e.g. Remove or add featured artists. You can create a search substitution by going Showcase/lyrics context menu > `Misc...` > `Substitute Search...`.
+
+Edit values where necessary then click away to enter. This will apply to all songs, not just the one you clicked on. To remove a substitution, re-enter then Substitute Lyrics box and clear the field.
+
+
+
 ## Synced Lyrics
 
 Timed lyrics highlight the currently active line in the lyrics and scroll automatically.
