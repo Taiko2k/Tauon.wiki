@@ -82,7 +82,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Track numbers per album | tn | |
 | Year per artist | ypn | |
 | Sort tracks by filepath | path | **New in v5.3.1** This may not be the same order as was originally imported |
-| Column sort | "bitrate"> | **New in v5.3.1** Sort by any column. Name must be the exact title of the column. Can also use < |
+| Column sort | "bitrate"> | **New in v5.3.1** Sort by any column. Name must be the exact title of a column as shown in the columns view. Can also use < |
 
 ### Special
 
