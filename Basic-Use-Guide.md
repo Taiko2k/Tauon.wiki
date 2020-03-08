@@ -63,15 +63,29 @@ Double click a track to begin playing.
 
 ![bottom_panel_guide](https://user-images.githubusercontent.com/17271572/61441569-0080a780-a99a-11e9-8c6d-dd850c9f69e1.png)
 
+### Right side panel (Album-art + Metadata + Lyrics)
+
+Ways to show side panel:
+ - Click **MENU** then click the **first** icon from top
+ - Press *mouse button 5* on a 5 button mouse
+
+#### There are 3 main layouts of the side panel:
+ - Large album-art
+   > **Tip:** You can drag the side panel to make the art larger or smaller. Tapping <kbd>Shift</kbd> while dragging left will allow you to unlock the 1:1 width constraint.
+ - Centered album-art
+ - Lyrics
+   > **Note:** Will only show if lyrics are available. 
+
+You can **cycle** the side panel layouts clicking the **middle mouse button**
 
 ### Gallery view
 
- - Ways to enter gallery view:
-    - Click **MENU** then click the second icon from top 
-    - Press *mouse button 4* on a 5 button mouse.
-    - Press <kbd>Tab</kbd> to enter in **gallery keyboard control mode**
+Ways to enter gallery view:
+ - Click **MENU** then click the **second** icon from top 
+ - Press *mouse button 4* on a 5 button mouse.
+ - Press <kbd>Tab</kbd> to enter in **gallery keyboard control mode**
 
- Click an album to play.
+Click an album to play.
 
  > **Tip:** Albums in the gallery will play on just a single click. You can change this to a double click in settings in the 'view' tab.
 
