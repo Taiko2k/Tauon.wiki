@@ -24,18 +24,18 @@ Edit values where necessary then click away to enter. This will apply to all son
 
 ## Synced Lyrics
 
-Timed lyrics highlight the currently active line in the lyrics and scroll automatically.
+Synced lyrics highlight the currently active line in the lyrics and scroll automatically.
 
 These lyrics are loaded from `.lrc` files. These need to be in the same location as the source audio file and need to have the same name part of the filename in order to be detected. For example, having `clocks.mp3` and `clocks.lrc` in the same folder.
 
-The file format is made up of lines of the lyrics with each line taking the format of `[mm:ss.ms]words` such as follows:
+The file format is made up of lines of the lyrics with timestamps, with each line taking the format of `[mm:ss.ms]words` such as follows:
 
 ```
 [01:32.21]On my fears, on my loose ends
 [01:38.99]All the strength leaves the ghosts alone
 ```
 
-When both standard and timed types are available, a button will be shown to switch between preferring to show either type.
+When both standard and synced types are available, a button will be shown to switch between preferring to show either type.
 
 ## Guitar Chord Lyrics
 
