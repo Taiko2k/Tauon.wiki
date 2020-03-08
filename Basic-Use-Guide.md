@@ -30,10 +30,6 @@ There are two ways of doing this:
 
 > **Feature:** Each playlist remembers its position individually.
 
-### Playing a track
-
-Double click a track to begin playing.
-
 ### Show playing
 
  - Right click the **play button** to ***jump*** the track-list back to the currently playing track.
