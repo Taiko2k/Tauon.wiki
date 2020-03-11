@@ -12,16 +12,6 @@ For best experience you should have an organized and structured music library, i
 
 > **Tip:** Try importing all your music to a single playlist to get started.
 
-### Updating tracks
-
-Updates need to be done manually as there is no background file monitoring.
-
-There are two ways of doing this:
-
- - Simply clear a playlist and re-import.
- - Select `Rescan Folder` from the playlist tab menu.
-    > **Explanation:** The folder re-scanned by this function is the first folder ever imported into the playlist. So to take advantage of this feature, only import a single folder after initially making the playlist.
-
 ### Playlist scrolling
 
  - The playlist scroll bar is to the **left** of the playlist, hidden until moused over.
@@ -129,3 +119,13 @@ Right click the shuffle/repeat buttons to find these.
  - **Album Shuffle Mode**: Starts a random album after the current one finishes.
  - **Shuffle within a single album**: Plays random tracks within a single album.
     > To activate, enable both **Album repeat mode** ***and*** **Shuffle Tracks** (standard shuffle).
+
+### Updating tracks
+
+Updates need to be done manually as there is no background file monitoring.
+
+There are two ways of doing this:
+
+ - Simply clear a playlist and re-import.
+ - Select `Rescan Folder` from the playlist tab menu.
+    > **Explanation:** The folder re-scanned by this function is the first folder ever imported into the playlist. So to take advantage of this feature, only import a single folder after initially making the playlist.
