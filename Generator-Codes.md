@@ -4,7 +4,7 @@ A generator can triggered either manually by right clicking a playlist tab and c
 
 You can create/edit a playlist generator code by *right clicking* a playlist tab, select `Rename`, then press <kbd>Tab</kbd>. 
 
-If you create a now playlist by selecting `Generate...` or from the **global search**, the new playlist will have an applicable code already applied.
+If you create a new playlist by selecting `Generate...` or from the **global search**, the new playlist will have an applicable code already applied.
 
 
 # Code Format
