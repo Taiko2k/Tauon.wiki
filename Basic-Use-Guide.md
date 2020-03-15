@@ -8,7 +8,7 @@ For best experience you should have an organized and structured music library, i
 
  - Drag and drop files and folders from your file manager to the center of the application window. Tracks will be added to the end of the viewed playlist.
 
-- If you want to quickly import all music from your home music folder, you can also select `Import Music Folder` from the main menu.
+- If you want to quickly import all music from your **home music folder**, you can also select `Import Music Folder` from the main menu.
 
 > **Tip:** Try importing all your music to a single playlist to get started.
 
