@@ -8,4 +8,4 @@ Tips:
  - *Single click* a base folder to locate in the playlist.
  - *Single click* upper level nodes to expand/collapse.
  - *Middle clicking* an item filters to a new playlist. 
- - You can also ***drag*** any item to a playlist tab on the top panel.
+ - You can also ***drag and drop*** an item to a **playlist tab** on the top panel to add tracks to that playlist.
