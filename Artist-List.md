@@ -11,7 +11,7 @@ To switch, **click the top corner panel button** open the panel, then **right cl
  - **Click an artist to locate** their first appearance in the playlist
     - Double click to play
  - A right click context menu allows you to create a new playlist of that artist
-    > **Tip:** The artist list will stay linked to the original playlist, replacing the artist in playlist on further clicks
+    > **Feature:** The artist list will stay linked to the original playlist, replacing the artist in playlist on further clicks
  - Playing artist will be located in list when using ***Go To Playing***
  - With cursor over the artist list, pressing a letter on the keyboard will jump to corresponding alphabetical position
 
