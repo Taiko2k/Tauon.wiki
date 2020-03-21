@@ -6,7 +6,7 @@
  - [Q&A](https://github.com/Taiko2k/tauonmb/wiki/Q&A)
  - [Privacy](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
 
-#### Features
+#### Other topics
 
  - [Mini Mode](https://github.com/Taiko2k/TauonMusicBox/wiki/Mini-Mode)
  - [Delete and Rename Folders](https://github.com/Taiko2k/tauonmb/wiki/Delete-and-Rename-Physical-Folders)
