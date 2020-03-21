@@ -3,7 +3,7 @@
  - [Q&A](https://github.com/Taiko2k/tauonmb/wiki/Q&A)
  - [Privacy](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
 
-#### Other topics
+#### Advanced features
 
  - [Keyboard Shortcuts](https://github.com/Taiko2k/tauonmb/wiki/Keyboard-Shortcuts)
  - [Context Menu Functions](https://github.com/Taiko2k/TauonMusicBox/wiki/Context-Menu-Details)
