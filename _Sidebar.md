@@ -1,21 +1,16 @@
-#### Getting Started
+#### About
 
- - [Basic Use Guide](https://github.com/Taiko2k/tauonmb/wiki/Basic-Use-Guide)
- - [Keyboard Shortcuts](https://github.com/Taiko2k/tauonmb/wiki/Keyboard-Shortcuts)
- - [Context Menu Functions](https://github.com/Taiko2k/TauonMusicBox/wiki/Context-Menu-Details)
  - [Q&A](https://github.com/Taiko2k/tauonmb/wiki/Q&A)
  - [Privacy](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
 
 #### Other topics
 
- - [Mini Mode](https://github.com/Taiko2k/TauonMusicBox/wiki/Mini-Mode)
+ - [Keyboard Shortcuts](https://github.com/Taiko2k/tauonmb/wiki/Keyboard-Shortcuts)
+ - [Context Menu Functions](https://github.com/Taiko2k/TauonMusicBox/wiki/Context-Menu-Details)
  - [Delete and Rename Folders](https://github.com/Taiko2k/tauonmb/wiki/Delete-and-Rename-Physical-Folders)
  - [Download Monitor](https://github.com/Taiko2k/tauonmb/wiki/Download-Monitor)
  - [Exporting Playlists](https://github.com/Taiko2k/tauonmb/wiki/Export-and-Import-Playlists)
- - [Search](https://github.com/Taiko2k/tauonmb/wiki/Find-and-Search)
  - [Artist List](https://github.com/Taiko2k/tauonmb/wiki/Artist-list)
- - [Folder Tree](https://github.com/Taiko2k/tauonmb/wiki/Folder-Tree)
- - [Inbound Streaming](https://github.com/Taiko2k/tauonmb/wiki/Inbound-Streaming)
  - [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting)
  - [Folder Transfer](https://github.com/Taiko2k/tauonmb/wiki/Intelligent-Folder-Mover)
  - [Fix Japanese Mojibake](https://github.com/Taiko2k/tauonmb/wiki/Japanese-Mojibake)
