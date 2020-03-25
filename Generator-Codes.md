@@ -106,5 +106,3 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 > **Note:** If you rename a targeted playlist, you will need to update any strings manually
 
 > **Note:** If multiple playlists have the same name, just the first one will be selected
-
-> **Note:** Generators that shuffle tracks won't automatically regenerate. (So for example, "auto" will have no effect if there is an "st"
