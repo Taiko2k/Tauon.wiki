@@ -8,7 +8,8 @@ BASS is a proprietary closed source library. It tends to have slightly better pe
 - [x] EQ
 - [x] Visualizers
 - [x] Fading + crossfading
-- [x] Inbound and outbound streaming
+- [x] Inbound streaming
+- [x] Outbound streaming
 - [x] Network streaming
 - [x] Device selection (broken on flatpak)
 - [x] Replay Gain
@@ -22,8 +23,9 @@ GStreamer is FOSS / free software.
 - [ ] EQ
 - [ ] Visualizers
 - [ ] Fading + crossfading
-- [ ] Inbound and Outbound streaming
-- [ ] Network streaming
+- [x] Inbound streaming
+- [ ] Outbound streaming
+- [x] Network streaming
 - [x] Device selection
 - [x] Replay Gain
 - [x] WMA playback
