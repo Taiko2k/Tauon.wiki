@@ -14,7 +14,7 @@ The following features are non-functioning in the Windows builds:
 **Q: Whats the point of enabling the BASS backend?**
 
 Currently the following features require BASS:
-  - Inbound Icecast/Shoutcast streams
+
   - Outbound broadcasting
   - Visualizers
   - Crossfades
