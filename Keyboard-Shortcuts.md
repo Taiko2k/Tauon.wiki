@@ -32,6 +32,7 @@ You can edit most of these by editing the `input.txt` file in the user data fold
 |***Delete current playlist***| <kbd>Ctrl</kbd> + <kbd>W</kbd>
 |***Rename current playlist***| <kbd>Ctrl</kbd> + <kbd>R</kbd>
 |***Add selected track to queue***| <kbd>Ctrl</kbd> + <kbd>Q</kbd>
+|***Love / Un-love selected track***| <kbd>Ctrl</kbd> + <kbd>L</kbd>
 |***Play/Pause***| <kbd>Space</kbd>
 |***Toggle playlist side panel*** | <kbd>~</kbd> (tilde)  
 |***Toggle playlist breaks*** | <kbd>F1</kbd>  
