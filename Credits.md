@@ -11,6 +11,8 @@
 
  - tyzmodo (zh)
  - brunob (fr)
+ - eson57 (sv)
+ - Ricardo Simões (pt)
 
 #### Theme design
 
