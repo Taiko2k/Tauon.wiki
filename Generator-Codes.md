@@ -25,19 +25,22 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Function | Code | Notes |
 |----------|:-------------:|------:|
 | Add playlist to selection | s"Name of Playlist" | If no selection is made, all playlists will be selected |
-| Select current playlist | self | **New in v5.3.1** Makes the selection the playlist itself. Useful when combined with `auto` and any sorters to re-sort tracks on import | 
+| Select current playlist | self | Makes the selection the playlist itself. Useful when combined with `auto` and any sorters to re-sort tracks on import | 
 | Clear selection | clr | Selects all playlists as per above rule |
 
 
 ### Search from selected playlists
 
+>**Note**: Entries in **Bold** are additional codes not shown in the in-app legend.
+
 | Function | Code | Notes |
 |----------|:-------------:|------:|
 | Search artist | a"Artist Name" | This is a search term, so it can be fuzzy like: `a"arti"` |
 | Search genre | g"Rock" | You may want to combine multiple of these like `g"k-pop" g"j-pop"`  |
-| Search folder | f"downloads" | This can be a partial stem like `f"ingles/cold"`, a folder name, or a full folder path e.g. `f"/mnt/mymusic"`. <br>**Note:** Tracks must already be imported. |
-| Add by file type | ext"flac" | Typically this is a file extension. | 
-| Add all tracks from selection | a | You will need this if you didn't perform any of the above  |
+| Search folder | p"downloads" | This can be a partial stem like `p"ingles/cold"`, a folder name, or a full folder path e.g. `p"/mnt/mymusic"`. <br>**Note:** Tracks must already be imported. |
+| Find in all | f"artist" | This produces the same results as the *find box*. Includes searching the filename and comment, but not lyrics or genre. |
+| **Add by file type** | ext"flac" | You could also do `f".flac"` which will probably give you what you want since that includes searching the file name, but you would need this function to include, say, your Airsonic collection by doing ext"sub" | 
+| Add all tracks from selection | a | You will need this if you didn't perform any of the above searches |
 
 ### Filters
 
@@ -58,9 +61,11 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Rating equals | rat=5 | In this case, includes tracks with exactly 5 stars |
 | Loved tracks | l | | 
 | Has lyrics | ly | |
-| Has cue sheet | cue | Only keeps tracks that are part of a larger file | |
-| Today's day of the year | today | **New in v5.3.1** Includes release dates that match today's month and day. Tracks will need to have full date in date field | 
-| Comment match | com"bandcamp" | **New in v5.3.1** Includes tracks that have matching string segment in comment field |  
+| **Has cue sheet** | cue | Only keeps tracks that are part of a larger file | |
+| **Today's day of the year** | today | Includes release dates that match today's month and day. Tracks will need to have full date in date field | 
+| **Comment match** | com"bandcamp" | The `f""` code already includes searching the comment, but you can use this code to only search the comment. (Also this must be an exact match of a string segment and isn't fuzzy like `f"text"`) |  
+| Find and keep | ff"text" | Same as `f"text"` but for tracks already *added*. |
+| Find and exclude | fx"text" | Same as `ff"text"` but removes the matching tracks instead. |
 
 ### Sorters
 
@@ -85,8 +90,8 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Oldest modified files | m< | | 
 | Track numbers per album | tn | |
 | Year per artist | ypn | |
-| Sort tracks by filepath | path | **New in v5.3.1** This may not be the same order as was originally imported |
-| Column sort | "bitrate"> | **New in v5.3.1** Sort by any column. Name must be the exact title of a column as shown in the columns view. Can also use < |
+| Sort tracks by filepath | path | This may not be the same order as was originally imported |
+| Column sort | "bitrate"> | Sort by any column. Name must be the exact title of a column as shown in the columns view. Can also use < |
 
 ### Special
 
