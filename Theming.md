@@ -31,6 +31,6 @@ You can also specify the columns ***playing*** row colour by using a `+` like th
 
 #### Notes: 
 
- - Themes are intended to be dark/negative styles only.
- - Some fields may no longer be used.
  - Some elements are hard-coded or are generated during runtime.
+ - Add the line `light-theme` if your theme is intended to be light.
+
