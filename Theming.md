@@ -1,10 +1,13 @@
+### Installing a custom theme
+
+To install a custom theme (`.ttheme` file), place it in the `theme` folder inside Tauon's **user data folder**.
+  > **Tip:** You can find the user data folder by going `MENU` > `Settings...` > `Functions` > `Open data folder`.
+
 ### Creating a user theme
 
-To create a new user theme, look in this repos `theme` folder and copy an existing theme file (`*.ttheme`) to the user theme folder. Rename the file to give it a new name.
-  > The user **theme folder** is inside the **user data folder**.  
-  > You can find the user data folder with `MENU` > `Settings...` > `Functions` > `Open data folder`.
+To create a new user theme, look in this repos `theme` folder and copy an existing theme file. Give the theme a new name by renaming the file.
 
-Then edit the values in the file to change colours. 
+Edit the values in the file to change colours. 
 
 #### Columns view
 
