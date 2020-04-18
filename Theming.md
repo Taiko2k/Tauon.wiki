@@ -32,5 +32,5 @@ You can also specify the columns ***playing*** row colour by using a `+` like th
 #### Notes: 
 
  - Some elements are hard-coded or are generated during runtime.
- - Add the line `light-theme` if your theme is intended to be light.
+ - Add the line `light-mode` if your theme is intended to be light.
 
