@@ -5,13 +5,13 @@ Low Priority:
 - Can't calculate length of older versions of APE files
 - Can't drag slide text box text
 - Scale factor does not affect album art
-- Networked tracks (Using PLEX) do not function with outbound broadcast function
+- Networked tracks do not function with outbound broadcast function
 - Gapless playback with CUE files does not function when using the queue album function
 - Scroll hold speed of main playlist is somewhat CPU speed bound (fixed with other scroll bars)
+- Coloured menu icons do not show with coloured background or UI scaling
 
 Blocked:
 
- - **[Arch Linux]** IME input is non-functional https://bugs.archlinux.org/task/59260?project=1&string=sdl2 
  - **[Wayland native]** Cursor set does not match environment (SDL bug)
  - **[Wayland native]** Cursor cannot be tracked when outside of window (SDL bug)
  - **[Wayland native]** Holding down a key does not produce repeats (SDL bug)
