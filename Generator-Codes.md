@@ -56,7 +56,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Playtime less then | pt<10 | |
 | Duration less than | d<30 | In seconds. In this case, playlist will only include tracks less than 30 seconds |
 | Duration greater than | d>300 | In seconds. In this case, playlist will only include tracks greater then 5 minutes |
-| Rating greater than | rat>2 | In this case, includes tracks with more than 2 star stars |
+| Rating greater than | rat>2 | In this case, includes tracks with more than 2 stars |
 | Rating less than | rat<4.5 | In this case, includes tracks with less than 4.5 stars |
 | Rating equals | rat=5 | In this case, includes tracks with exactly 5 stars |
 | Loved tracks | l | | 
@@ -89,7 +89,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Recently modified files | m> | | 
 | Oldest modified files | m< | | 
 | Track numbers per album | tn | |
-| Year per artist | ypn | |
+| Year per artist | ypa | |
 | Sort tracks by filepath | path | This may not be the same order as was originally imported |
 | Column sort | "bitrate"> | Sort by any column. Name must be the exact title of a column as shown in the columns view. Can also use < |
 
