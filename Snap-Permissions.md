@@ -7,3 +7,7 @@ If you get an error message while trying to import your music from an external H
 Then, make sure the setting "*Read/write files on removable storage devices*" is enabled:
 
 ![Screenshot from 2020-05-11 22-30-37-cropped-cropped](https://user-images.githubusercontent.com/17271572/81552341-734e8980-93d7-11ea-9abb-0ea3c034dada.jpg)
+
+____
+
+> **Details:** This settings extends access to `/media`. If you need access to other mounted locations, this may not be possible with Snap. Consider installing from Flathub as Flatpak has more robust access control.
