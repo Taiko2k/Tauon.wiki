@@ -26,6 +26,10 @@ Restart the app if open for change to take effect.
 
 > **Note**: Effect may be lost on system reboot. Run before starting Tauon.
 
+#### Flatpak Tauon to Flatpak Discord
+
+No special configuration should be necessary.
+
 ## To revert permissions
 
 If you later want to revert to the default permissions, run:  
