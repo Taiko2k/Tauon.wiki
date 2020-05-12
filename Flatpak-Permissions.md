@@ -9,9 +9,11 @@ By default, the Flatpak install will run in a restricted sandbox. However for so
 #### Edit with Picard + Other functions:   
 `sudo flatpak override com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
 
-> **Note**: This permission allows the running of commands in the host environment. Only host installed (non-flatpak) type Picard is supported
+> **Note**: This permission allows the running of commands in the host environment. 
 
-Restart the app if open for change to take effect.
+> **Note**: Only host installed (non-flatpak) type Picard is supported at this time.
+
+Restart the app if open for changes to take effect.
 
 ## Discord RP
 
