@@ -8,7 +8,6 @@
  - [Keyboard Shortcuts](https://github.com/Taiko2k/tauonmb/wiki/Keyboard-Shortcuts)
  - [Context Menu Functions](https://github.com/Taiko2k/TauonMusicBox/wiki/Context-Menu-Details)
  - [Delete and Rename Folders](https://github.com/Taiko2k/tauonmb/wiki/Delete-and-Rename-Physical-Folders)
- - [Download Monitor](https://github.com/Taiko2k/tauonmb/wiki/Download-Monitor)
  - [Exporting Playlists](https://github.com/Taiko2k/tauonmb/wiki/Export-and-Import-Playlists)
  - [Artist List](https://github.com/Taiko2k/tauonmb/wiki/Artist-list)
  - [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting)
