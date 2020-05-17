@@ -14,10 +14,6 @@
  - eson57 (sv)
  - Ricardo Simões (pt)
 
-#### Theme design
-
- - Bauke (dracula)
-
 #### Other
 
  - brunob (Snapcraft yaml)
