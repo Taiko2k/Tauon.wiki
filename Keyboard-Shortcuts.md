@@ -7,11 +7,12 @@ You can edit most of these by editing the `input.txt` file in the user data fold
 | -------------               |:-------------:|
 | ***Global Search***                | *Type to trigger* |
 |***Seek***                   | <kbd>+</kbd> and <kbd>-</kbd>  
-|***Go to playing***                   | <kbd>"</kbd>
-|***Random Track***                   | <kbd>;</kbd>
+|***Go to playing***                   | <kbd>"</kbd> |
+|***Go to last playing***                   | <kbd>Ctrl</kbd> + <kbd>"</kbd> |
+|***Random Track***                   | <kbd>;</kbd> 
 |***Random Track Random Start***                   | <kbd>/</kbd>
 |***Revert to previous track***                   | <kbd>Shift</kbd> + <kbd>/</kbd>
-|***Cycle Playlists***        | <kbd>Left</kbd> and <kbd>Right</kbd>
+|***Cycle playlists***        | <kbd>Left</kbd> and <kbd>Right</kbd>
 |***Volume UP/DOWN***         | <kbd>Shift</kbd> + <kbd>Up</kbd> / <kbd>Down</kbd>
 |***Undo delete***   | <kbd>Ctrl</kbd> + <kbd>Z</kbd>
 |***Back and Advance***       | <kbd>Shift</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd>
@@ -35,17 +36,30 @@ You can edit most of these by editing the `input.txt` file in the user data fold
 |***Rename current playlist***| <kbd>Ctrl</kbd> + <kbd>R</kbd>
 |***Add selected track to queue***| <kbd>Ctrl</kbd> + <kbd>Q</kbd>
 |***Love / Un-love selected track***| <kbd>Ctrl</kbd> + <kbd>L</kbd>
-|***Play/Pause***| <kbd>Space</kbd>
-|***Toggle playlist side panel*** | <kbd>~</kbd> (tilde)  
+|***Play*** | *Unbound* |
+|***Play/Pause***| <kbd>Space</kbd> |
+|***Stop*** | *Unbound* |
+|***Toggle columns*** | *Unbound* |
+|***Toggle artist info*** | *Unbound* |
+|***Toggle right side panel*** | *Unbound* |
+|***Toggle left side panel*** | <kbd>~</kbd> (tilde)
+|***Toggle last left panel mode*** | *Unbound* |  
 |***Toggle playlist breaks*** | <kbd>F1</kbd>  
 |***Cycle theme***            | <kbd>F2</kbd>   
 |***Toggle auto theme***            | <kbd>F3</kbd>  
-|***Quick find playing artist*** | <kbd>F4</kbd>  
-|**Toggle lyrics showcase** | <kbd>F5</kbd>  
-|Start Broadcast | <kbd>F6</kbd> 
+|***Quick locate playing artist*** | <kbd>F4</kbd>  
+|**Toggle showcase view** | <kbd>F5</kbd>  
+|***Start Broadcast*** | <kbd>F6</kbd> 
 |*Dev use only* | <kbd>F7</kbd>   
-|*Not used* | <kbd>F8</kbd> 
+|***Toggle Mini Mode*** | <kbd>F8</kbd> 
 |***Show encoding output folder*** | <kbd>F9</kbd>  
 |***Reload theme*** *for use with editing* | <kbd>F10</kbd>
 |**Fullscreen toggle** | <kbd>F11</kbd>  
 |*Not used* | <kbd>F12</kbd>  
+| ***Jump to playlist n.o.*** | <kbd>Ctrl</kbd> + <kbd>1</kbd> ... <kbd>9</kbd> |
+| ***Cycle layouts*** | <kbd>[</kbd> / <kbd>]</kbd> |
+| ***New playlist with generator*** | *Unbound* |
+| ***Search lyrics for selected track*** | *Unbound* |
+| ***Decrease window opacity*** | <kbd>Ctrl</kbd> + <kbd>-</kbd> | 
+| ***Increase window opacity*** | <kbd>Ctrl</kbd> + <kbd>+</kbd> | 
+  
