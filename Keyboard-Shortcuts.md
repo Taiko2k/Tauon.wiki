@@ -56,10 +56,11 @@ You can edit most of these by editing the `input.txt` file in the user data fold
 |***Reload theme*** *for use with editing* | <kbd>F10</kbd>
 |**Fullscreen toggle** | <kbd>F11</kbd>  
 |*Not used* | <kbd>F12</kbd>  
-| ***Jump to playlist n.o.*** | <kbd>Ctrl</kbd> + <kbd>1</kbd> ... <kbd>9</kbd> |
+| ***Jump to playlist n.o.*** * | <kbd>Ctrl</kbd> + <kbd>1</kbd> ... <kbd>9</kbd> |
 | ***Cycle layouts*** | <kbd>[</kbd> / <kbd>]</kbd> |
 | ***New playlist with generator*** | *Unbound* |
 | ***Search lyrics for selected track*** | *Unbound* |
 | ***Decrease window opacity*** | <kbd>Ctrl</kbd> + <kbd>-</kbd> | 
 | ***Increase window opacity*** | <kbd>Ctrl</kbd> + <kbd>+</kbd> | 
   
+> ***Note**: You may need to add this from the reference input.txt file if upgrading from an old version
