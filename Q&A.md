@@ -18,6 +18,7 @@ Currently the following features require BASS:
   - Outbound broadcasting
   - Visualizers
   - Crossfades
+  - Radio recording
 
 BASS performs slightly better or worse in various situations/configurations.
 
@@ -42,7 +43,7 @@ User privacy has been a design priority. See [Privacy and Network Access](https:
 Maybe? Here are some reasons I can think of.
 
  - You want minimal CPU and RAM usage. Tauon Music Box is a little on the high side and intended for desktop use.
- - You want a player that uses library based / automatic organization and filtering. Tauon Music Box is playlist based and doesn't offer all the features that a typical library based player might.
+ - You want a player that organises your music primarily on a library based paradigm. Tauon Music Box is playlist based.
  - You want an app that matches the visual style of your desktop environment. Tauon Music Box uses a custom user interface.
  - You want sync functionality. Tauon Music Box currently has no built-in functionality for this.
 
