@@ -53,6 +53,6 @@ Something like this:
 7. Run in that same window as before:
    > pip install -r c:/msys64/TauonMusicBox/extra/requirements-windows.txt
 8. Download https://github.com/Taiko2k/TauonMusicBox/releases/download/v5.5.3/win-basslibs.zip and extract the `lib` folder to `c:\msys64\TauonMusicBox` so that it now looks like  `c:\msys64\TauonMusicBox\lib`
-9. Create a desktop shortcut by right click on your desktop and create a new shortcut. Enter the target as:
+9. Run using `python tauon.py` or create a desktop shortcut by right click on your desktop and create a new shortcut. Enter the target as:
    >  C:\msys64\usr\bin\mintty.exe -w hide /bin/env MSYSTEM=MINGW64 /bin/bash -lc C:/msys64/TauonMusicBox/extra/win-run.sh
 
