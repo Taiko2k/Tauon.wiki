@@ -1,15 +1,7 @@
 
 **Q: Are there downloads for Windows?**
 
-Windows support is no longer actively maintained. See previous releases for any recent windows package. Note that the appearance differs slightly as the Windows version uses Arial as the font.
-
-The following features are non-functioning in the Windows builds:
- > - Folder navigator
- > - GStreamer backend
- > - Chart generator
- > - UI scaling
- > - UI localisation
-
+You can download and try an experimental installer [here](https://github.com/Taiko2k/TauonMusicBox/releases/download/v5.5.3/tauon-setup64-v5.5.5-testing-5.exe). I no longer have the time to fully maintain and give proper QA for the Windows version, so this may not be updated often and should be regarded as beta quality. 
 
 **Q: Whats the point of enabling the BASS backend?**
 
