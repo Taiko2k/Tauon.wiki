@@ -1,7 +1,7 @@
 
 **Q: Are there downloads for Windows?**
 
-You can download and try an experimental installer [here](https://github.com/Taiko2k/TauonMusicBox/releases/download/v5.5.3/tauon-setup64-v5.5.5-testing-5.exe). I no longer have the time to fully maintain and give proper QA for the Windows version, so this may not be updated often and should be regarded as beta quality. 
+You can download and try an experimental installer [here](https://github.com/Taiko2k/TauonMusicBox/releases/download/v5.5.3/tauon-setup64-v5.5.5-testing-6.exe) v5.5.5-6. I no longer have the time to fully maintain and give proper QA for the Windows version, so this may not be updated often and should be regarded as beta quality. 
 
 **Q: Whats the point of enabling the BASS backend?**
 
