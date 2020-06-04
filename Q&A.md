@@ -6,6 +6,7 @@ You can download and try an experimental installer here [v5.5.5-6](https://githu
     Known issues:
      - Issues with font rendering
      - Window maximize not working
+     - Other possible quality issues
 
 **Q: Whats the point of enabling the BASS backend?**
 
