@@ -1,0 +1,35 @@
+> **Note**: Feature added in v5.6.0
+
+The purpose of this feature is to copy music from a single playlist to your portable device.
+
+## Tutorial
+
+#### 1. Create a sync playlist
+
+Firstly, we want to make a playlist of the albums we want on the device. You could use an existing playlist, but for this tutorial we will create a new playlist, lets name it `Sync Playlist`. To make this the ***sync source playlist***, right click its tab, then select "Misc..." > **"Set as Sync Playlist"**
+
+#### 2. Copy albums to that playlist
+
+To easily copy albums to this playlist, you can use the "Engage Gallery Quick Add" function that's next to that last "Set as Sync Playlist". Then, you can right-click any album in the gallery view to add it or remove it from this playlist. Once done, click MENU and select "Disengage Gallery Quick Add"
+
+#### 3. Setup transcoder
+
+So now we have our playlist ready, we want to select transcode settings. Go to MENU, Settings..., Transcode, And select a lossy codec. 
+
+If you're using an Android phone; I suggest selecting OPUS and setting the bitrate to 64kbps for a good quality/size balance. Make sure to enable the "Write as .ogg extension" toggle as most Android apps don't recognise the .opus extension. 
+
+#### 4. Setup sync 
+
+Now click the "Sync..." button to switch to the sync page.
+
+At this point we will want our device connected and ready. The device file system must be mounted and contain a folder to sync music to. 
+
+For an Android/MTP device connected by USB, try open this in your file browser to trigger a mount, then you can click the lighting bolt icon to automatically try detect this location. If that failed, you will need to supply the path manually.
+
+There is an option named "Delete folders on target" which you can optionally enabled. If enabled, any folders in the target path **not** in the playlist will be deleted.
+
+Finally click "Transcode and Sync" to begin the process.
+
+> **Note**: This function is designed to be used with transcoding and cannot copy the original files or folder structure.
+
+> **Tip**: This function syncs based on the generated folder name. Clear both the encode output directory and target directory to fix incomplete albums or to update transcode codec/bitrate.
