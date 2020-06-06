@@ -12,4 +12,4 @@ Then, make sure the setting "*Read/write files on removable storage devices*" is
 
 ____
 
-> **Details:** This settings extends access to `/media`, `/run/media` and `/mnt`.
+> **Details:** This setting extends access to `/media`, `/run/media` and `/mnt`.
