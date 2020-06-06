@@ -2,6 +2,10 @@
 
 The purpose of this feature is to copy music from a single playlist to your portable device.
 
+> **Flatpak Note**: Refer to instructions for adding file permissions [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Snap-Permissions).
+
+> **Snap Note**: Refer to instructions for adding file permissions [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Snap-Permissions).
+
 ## Tutorial
 
 #### 1. Create a sync playlist
