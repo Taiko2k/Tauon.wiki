@@ -12,4 +12,4 @@ Then, make sure the setting "*Read/write files on removable storage devices*" is
 
 ____
 
-> **Details:** This settings extends access to `/media`. If you need access to other mounted locations, this may not be possible with Snap. Consider installing from Flathub as Flatpak has more robust access control.
+> **Details:** This settings extends access to `/media`, `/run/media` and `/mnt`.
