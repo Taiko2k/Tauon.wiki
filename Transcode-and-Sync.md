@@ -14,7 +14,9 @@ Firstly, we want to make a playlist of the albums we want on the device. You cou
 
 #### 2. Copy albums to that playlist
 
-To easily copy albums to this playlist, you can use the "Engage Gallery Quick Add" function that's next to that last "Set as Sync Playlist". Then, you can right-click any album in the gallery view to add it or remove it from this playlist. Once done, click MENU and select "Disengage Gallery Quick Add"
+To easily copy albums to this playlist, you can use the **"Engage Gallery Quick Add"** function by right clicking the playlist tab, then selecting "Misc..." > "Engage Gallery Quick Add".
+
+Then, you can right-click any album in the gallery view to add it or remove it from this playlist. Once done, click MENU and select "Disengage Gallery Quick Add"
 
 #### 3. Setup transcoder
 
@@ -30,7 +32,7 @@ At this point we will want our device connected and ready. The device file syste
 
 For an Android/MTP device connected by USB, try open this in your file browser to trigger a mount, then you can click the lighting bolt icon to automatically try detect this location. If that failed, you will need to supply the path manually.
 
-There is an option named "Delete folders on target" which you can optionally enabled. If enabled, any folders in the target path **not** in the playlist will be deleted.
+There is an option named **"Delete folders on target"** which you can optionally enable. If enabled, any folders in the target path **not** in the playlist will be deleted.
 
 Finally click "Transcode and Sync" to begin the process.
 
