@@ -10,7 +10,7 @@ The purpose of this feature is to copy music from a single playlist to your port
 
 #### 1. Create a sync playlist
 
-Firstly, we want to make a playlist of the albums we want on the device. You could use an existing playlist, or use a new playlist. You could for example name it something like `Sync Playlist`. To make this the ***sync source playlist***, right click its tab, then select "Misc..." > **"Set as Sync Playlist"**
+Firstly, we want to make a playlist of the albums we want on the device. You could use an existing playlist, or make a new playlist. You could for example name it something like `Sync Playlist`. To make this the ***sync source playlist***, right click its tab, then select "Misc..." > **"Set as Sync Playlist"**
 
 #### 2. Copy albums to that playlist
 
