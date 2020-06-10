@@ -14,9 +14,9 @@ Firstly, we want to make a playlist of the albums we want on the device. You cou
 
 #### 2. Copy albums to that playlist
 
-One way to easily copy albums to this playlist is to use the **Gallery Quick Add** function by right clicking the playlist tab, then selecting "Misc..." > "Engage Gallery Quick Add".
+One way to easily copy albums to a playlist is to use the **Gallery Quick Add** function by right clicking the target playlist tab, then selecting "Misc..." > "Engage Gallery Quick Add".
 
-Then, you can **right-click any album in the gallery view** to add it or remove it from this playlist. Once done, click MENU and select "Disengage Gallery Quick Add"
+Then, you can **right-click any album in the gallery view** to add it or remove it from that particular playlist. Once done, click MENU and select "Disengage Gallery Quick Add"
 
 #### 3. Setup transcoder
 
