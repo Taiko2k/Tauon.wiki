@@ -30,7 +30,7 @@ Now click the "Sync..." button to switch to the sync page.
 
 At this point we will want our device connected and ready. The device file system must be mounted and contain a folder to sync music to. 
 
-For an Android/MTP device connected by USB, try open this in your file browser to trigger a mount, then you can click the lighting bolt icon to automatically try detect this location. If that failed, you will need to supply the path manually.
+For an Android/MTP device connected by USB, try open this in your file browser to trigger a mount. Then back in Tauon you can click the lighting bolt icon to automatically try detect this location. If that failed, you will need to supply the path manually.
 
 There is an option named **"Delete folders on target"** which you can optionally enable. If enabled, any folders in the target path **not** in the playlist will be deleted.
 
