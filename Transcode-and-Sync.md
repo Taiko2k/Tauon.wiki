@@ -10,13 +10,13 @@ The purpose of this feature is to copy music from a single playlist to your port
 
 #### 1. Create a sync playlist
 
-Firstly, we want to make a playlist of the albums we want on the device. You could use an existing playlist, but for this tutorial we will create a new playlist, lets name it `Sync Playlist`. To make this the ***sync source playlist***, right click its tab, then select "Misc..." > **"Set as Sync Playlist"**
+Firstly, we want to make a playlist of the albums we want on the device. You could use an existing playlist, or use a new playlist. You could for example name it something like `Sync Playlist`. To make this the ***sync source playlist***, right click its tab, then select "Misc..." > **"Set as Sync Playlist"**
 
 #### 2. Copy albums to that playlist
 
-To easily copy albums to this playlist, you can use the **"Engage Gallery Quick Add"** function by right clicking the playlist tab, then selecting "Misc..." > "Engage Gallery Quick Add".
+One way to easily copy albums to this playlist is to use the **Gallery Quick Add** function by right clicking the playlist tab, then selecting "Misc..." > "Engage Gallery Quick Add".
 
-Then, you can right-click any album in the gallery view to add it or remove it from this playlist. Once done, click MENU and select "Disengage Gallery Quick Add"
+Then, you can **right-click any album in the gallery view** to add it or remove it from this playlist. Once done, click MENU and select "Disengage Gallery Quick Add"
 
 #### 3. Setup transcoder
 
