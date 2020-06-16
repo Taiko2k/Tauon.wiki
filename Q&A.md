@@ -42,7 +42,6 @@ Maybe? Here are some reasons I can think of.
  - You want minimal CPU and RAM usage. Tauon Music Box is a little on the high side and intended for desktop use.
  - You want a player that organises your music primarily on a library based paradigm. Tauon Music Box is playlist based.
  - You want an app that matches the visual style of your desktop environment. Tauon Music Box uses a custom user interface.
- - You want sync functionality. Tauon Music Box currently has no built-in functionality for this.
 
 **Q: What is the license?**
 
