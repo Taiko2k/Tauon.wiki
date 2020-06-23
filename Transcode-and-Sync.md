@@ -1,5 +1,3 @@
-> **Note**: Feature added in v5.6.0
-
 The purpose of this feature is to copy transcoded music to your portable device.
 
 The way this is intended to work is you maintain a playlist of all the albums you want on your device. Then you can add and remove items and only the difference needs to be copied.
