@@ -4,8 +4,7 @@ You can create/edit a playlist generator code by *right clicking* a playlist tab
 
 If you create a new playlist by selecting `Generate...` or from the **global search**, the new playlist will have an applicable code already applied. 
 
-A generator can triggered either manually by right clicking a playlist tab and clicking `Regenerate` ***or*** be triggered automatically; either globally by enabling the setting `Auto update generated playlists` under the `Function` tab of settings, or per playlist individually by including generator code `auto`.
-
+A generator can triggered either manually by right clicking a playlist tab and clicking `Regenerate` ***or*** be triggered automatically by including generator code `auto`.
 
 
 # Code Format
