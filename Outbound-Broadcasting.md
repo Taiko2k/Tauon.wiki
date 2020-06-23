@@ -1,14 +1,14 @@
-> **Note**: This feature is currently only supported with the BASS backend
-
 This feature creates an HTTP audio stream that broadcasts music in the background. 
+
+> **Note**: This feature is currently only supported with the BASS backend.
 
 Starting a broadcast creates a separate 'playback head' that works asynchronously so music played locally will be unaffected.
   
-> **Tip**: This allows you to opperate like a DJ might, by allowing you to sample music before streaming it.
+> **Tip**: This allows you to opperate like a DJ might, by allowing you to sample music before adding it to the stream.
 
 #### Guide: 
 
-1. ***(Optional)*** Enable `Serve webpage for broadcast metadata` setting under `Settings` > `Functions`.
+1. ***(Optional)*** Enable `Serve broadcast landing page` setting under `Settings` > `Functions`.
    > This provides a landing page for listeners at http://localhost:7590/radio/ which servers a web player and information about the current track including album art, progress of current track and lyrics.
 
 2. ***(Optional)*** Create a new playlist of tracks you wish to stream
