@@ -1,0 +1,21 @@
+> **Note:** This feature will work only with a Spotify **premium account**.
+
+> **Note:** Playback of actual audio must be handled by an external application.
+
+## Getting started tutorial
+
+In order for Spotify features to function, we will need to setup access to the Spotify API.
+
+1. In Tauon Music Box, open the account settings under `MENU` > `Settings` > `Accounts` > `Spotify`.
+2. In your web browser navigate here https://developer.spotify.com/dashboard/applications and log in.
+3. Click `Create an App` and fill in the fields to proceed. (It doesn't matter too much what you put here)
+4. Go to `Edit Settings`, and under `Redirect URIs` add the following: `http://localhost:7811/spotredir`
+5. Back in the dashboard page, copy the **Client ID** and **Client Secret** keys into the corresponding fields in Tauon Music Box.
+6. In Tauon Music Box, click the `Authorise` button. You will be redirected to Spotify to log in.
+7. If all went well, Spotify features should now be able to work. You can click the `Enable` toggle next to the Spotify tab to toggle Spotify specific features on or off.
+
+## What you can do:
+
+You can **paste** Spotify **album**, **artist** or **playlist** URL's by pressing <kbd>Ctrl</kbd> + <kbd>v</kbd>. This will import albums to the end of the current playlist, or create a new playlist in the case of playlist URL's.
+
+You can **Search** for albums and artists. To do so, type your search query (this will trigger the standard global search). Then, press <kbd>Tab</kbd> to switch from local search to Spotify search.
