@@ -1,6 +1,4 @@
-> **Note:** This feature will work only with a Spotify **premium account**.
-
-> **Note:** Playback of actual audio must be handled by an external application.
+> **Note:** Controlling playback of tracks will only work with a Spotify **premium account**.
 
 ## Getting started tutorial
 
@@ -19,3 +17,7 @@ In order for Spotify features to function, we will need to setup access to the S
 You can **paste** Spotify **album**, **artist** or **playlist** URL's by pressing <kbd>Ctrl</kbd> + <kbd>v</kbd>. This will import albums to the end of the current playlist, or create a new playlist in the case of playlist URL's.
 
 You can **Search** for albums and artists. To do so, type your search query (this will trigger the standard global search). Then, press <kbd>Tab</kbd> to switch from local search to Spotify search.
+
+## Limitation
+
+Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client, the Spotify web player, or an alternative such as [Spotifyd](https://github.com/Spotifyd/spotifyd).
