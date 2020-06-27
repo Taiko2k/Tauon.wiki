@@ -38,7 +38,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Search genre | g"Rock" | You may want to combine multiple of these like `g"k-pop" g"j-pop"`  |
 | Search folder | p"downloads" | This can be a partial stem like `p"ingles/cold"`, a folder name, or a full folder path e.g. `p"/mnt/mymusic"`. <br>**Note:** Tracks must already be imported. |
 | Find in all | f"artist" | This produces the same results as the *find box*. Includes searching the filename and comment, but not lyrics or genre. |
-| **Add by file type** | ext"flac" | You could also do `f".flac"` which will probably give you what you want since that includes searching the file name, but you would need this function to include, say, your Airsonic collection by doing ext"sub" | 
+| **Add by file type** | ext"flac" | You could also do `f".flac"` which will probably give you what you want since that includes searching the file name, but you would need this function to include, say, your Airsonic collection by doing `ext"sub"` | 
 | Add all tracks from selection | a | You will need this if you didn't perform any of the above searches |
 
 ### Filters
@@ -88,15 +88,15 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Recently modified files | m> | | 
 | Oldest modified files | m< | | 
 | Track numbers per album | tn | |
-| Year per artist | ypa | |
+| Year per artist | ypa | Use this if you want discographies in order for each artist. (Artists albums must already be groups together in the playlist). |
 | Sort tracks by filepath | path | This may not be the same order as was originally imported |
-| Column sort | "bitrate"> | Sort by any column. Name must be the exact title of a column as shown in the columns view. Can also use < |
+| Column sort | "bitrate"> | Sort by any column. Name must be the exact title of a column as shown in the columns view. Can also use < to sort in reverse |
 
 ### Special
 
 | Function | Code | Notes |
 |----------|:-------------:|------:|
-| Automatically update | auto | This can be enabled for all playlists by enabling `Update generated playlists on import` |
+| Automatically update | auto | |
 
 ## More examples:
 
