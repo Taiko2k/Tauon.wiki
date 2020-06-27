@@ -14,7 +14,7 @@ In order for Spotify features to function, you will need to setup access to the 
 4. Go to `Edit Settings`, and under `Redirect URIs` add the following: `http://localhost:7811/spotredir`. Then click `Save`.
 5. Back in the dashboard page, copy the **Client ID** and **Client Secret** keys into the corresponding fields in Tauon Music Box.
 6. Once both keys have been entered, click the `Authorise` button. You will be redirected to Spotify to log in.
-7. If all went well, Spotify features should now be able to work. You can click the `Enable` toggle next to the Spotify tab to toggle Spotify specific features on or off.
+7. If all went well, Spotify features should now be able to work. You can now click the `Enable` toggle next to the Spotify tab to toggle on Spotify specific features.
 
 ## What you can do
 
