@@ -1,4 +1,4 @@
-:warning: This feature has been moved to the "Folder Navigator" panel. The instructions below are out of date.
+:warning: This feature has been moved to the "Folder Navigator" panel. The instructions below are out of date and no longer applicable.
 
 ___
 
