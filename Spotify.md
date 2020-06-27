@@ -18,7 +18,7 @@ In order for Spotify features to function, you will need to setup access to the 
 
 ## What you can do
 
-You can **paste** Spotify **album**, **artist** or **playlist** URL's by pressing <kbd>Ctrl</kbd> + <kbd>v</kbd>. This will import albums to the end of the current playlist, or create a new playlist in the case of playlist URL's.
+You can **paste** Spotify **album**, **artist** or **playlist** URL's by pressing <kbd>Ctrl</kbd> + <kbd>v</kbd>. This will import albums to the end of the current playlist, or create a new playlist in the case of artist and playlist URL's.
 
 You can **Search** for albums and artists. To do so, type your search query (this will trigger the standard global search). Then, press <kbd>Tab</kbd> to switch from local search to Spotify search.
 
