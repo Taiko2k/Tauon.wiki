@@ -32,5 +32,3 @@
 - Flask http://flask.pocoo.org/
 - Python-PlexAPI https://github.com/pkkid/python-plexapi
 - pypresence https://github.com/qwertyquerty/pypresence
-- infi.systray https://github.com/DungFu/infi.systray
-- pywin32 https://github.com/mhammond/pywin32
