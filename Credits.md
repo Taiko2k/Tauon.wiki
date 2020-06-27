@@ -32,3 +32,6 @@
 - Flask http://flask.pocoo.org/
 - Python-PlexAPI https://github.com/pkkid/python-plexapi
 - pypresence https://github.com/qwertyquerty/pypresence
+- musicbrainzngs https://github.com/alastair/python-musicbrainzngs
+- isounidecode https://github.com/redvasily/isounidecode
+- tekore https://github.com/felix-hilden/tekore
