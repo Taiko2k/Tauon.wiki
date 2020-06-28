@@ -1,3 +1,5 @@
+:warning: Feature will be released in upcoming v6.0.0
+
 ## Overview
 
 This feature allows for the importing, searching and playback control of Spotify music.
