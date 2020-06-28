@@ -1,4 +1,4 @@
-:warning: Feature will be released in upcoming v6.0.0
+:warning: Feature to be released in upcoming v6.0.0
 
 ## Overview
 
