@@ -27,6 +27,8 @@ You can **Search** for albums and artists. To do so, type your search query (thi
 You can *monitor* active playback from a remote Spotify device by clicking `MENU` > `Start Spotify Remove`
 > **Tip**: If you want to **import** the remotely playing album, click the ***playback menu*** in the bottom panel and select `Copy Album URL`. Then right click in a playlist and click `Paste Spotify Album`.
 
+See [here]() for more information.
+
 ## Limitations
 
 Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client, the Spotify web player, or an alternative such as [Spotifyd](https://github.com/Spotifyd/spotifyd).
