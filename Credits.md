@@ -13,6 +13,7 @@
  - brunob (fr)
  - eson57 (sv)
  - Ricardo Simões (pt)
+ - msmafra (pt)
 
 #### Other
 
