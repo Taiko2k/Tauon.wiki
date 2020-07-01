@@ -32,6 +32,8 @@ See [here]() for more information.
 
 ## Limitations
 
-Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client, the Spotify web player, or an alternative such as [Spotifyd](https://github.com/Spotifyd/spotifyd).
+Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client or the Spotify web player. 
+
+You could also use [Spotifyd](https://github.com/Spotifyd/spotifyd) for playback, though, you still need to select it as the target device in an official client per session.
 
 Support for creating and editing Spotify playlists is not yet implemented.
