@@ -13,3 +13,5 @@ You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](htt
 > **Warning:** Multiple simultaneous source servers are not supported. If you switch or reset your server, you must remove all existing network tracks before importing again. You can do this by going `MENU` > `Database...` > `Remove Network Tracks`.
 
 > **AUR users:** For PLEX, install python-plexapi package from AUR.
+
+> **Tip:** For quick setup of a koel server, see [here](https://github.com/Taiko2k/TauonMusicBox/wiki/koel-Quick-Setup)
