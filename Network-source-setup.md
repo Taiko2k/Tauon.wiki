@@ -10,6 +10,6 @@ You can import tracks from your **PLEX**, **koel** or **Airsonic** server.
 
 > **Note:** Server side playlists are currently not supported.
 
-> **Note:** Multiple simultaneous source servers are not supported. If you switch or reset your server, you must remove all existing network tracks before importing again. You can do this by going `MENU` > `Database...` > `Remove Network Tracks`.
+> **Warning:** Multiple simultaneous source servers are not supported. If you switch or reset your server, you must remove all existing network tracks before importing again. You can do this by going `MENU` > `Database...` > `Remove Network Tracks`.
 
 > **AUR users:** For PLEX, install python-plexapi package from AUR.
