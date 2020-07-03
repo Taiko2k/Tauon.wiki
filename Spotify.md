@@ -1,5 +1,3 @@
-:warning: Feature to be released in upcoming v6.0.0
-
 ## Overview
 
 This feature allows for the importing, searching and playback control of Spotify music.
@@ -28,12 +26,12 @@ You can *monitor* active playback from a remote Spotify device by clicking `MENU
 
 > **Tip**: If you want to **import** the remotely playing album, click the ***playback menu*** in the bottom panel and select `Copy Album URL`. Then right click in a playlist and click `Paste Spotify Album`.
 
-See [here]() for more information.
+Also see [here](https://tauonmusicbox.rocks/spotify.html) for more information.
 
 ## Limitations
 
 Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client or the Spotify web player. 
 
-You could also use [Spotifyd](https://github.com/Spotifyd/spotifyd) for playback, though you still need to select it as the target device in an official client per session.
+> **Note:** Support for creating and editing Spotify playlists is not yet implemented.
 
-Support for creating and editing Spotify playlists is not yet implemented.
+> **Note:** Support for adding albums to your Spotify library is not yet implemented.
