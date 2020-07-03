@@ -8,4 +8,4 @@ You can import tracks from your **PLEX**, **koel** or **Airsonic** server.
 2. In Tauon, to go `MENU` > `Settings` > `Accounts` and click the tab button for your server type.
 3. Fill the relevant fields with your account information. Then click the `Import music to playlist` button.
 
-> **Note:** This playlist will ***not*** auto synchronize. To update, simply delete the playlist and import again.
+> **Note:** This playlist will **not** auto synchronize. To update, simply delete the playlist and import again.
