@@ -1,4 +1,4 @@
-This feature allows you to relocate a folder to another location in your music library.
+This feature allows you to relocate a folder to another physical location on disk in your music library.
 
 ### How to:
 
