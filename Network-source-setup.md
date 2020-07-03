@@ -1,5 +1,3 @@
-> :warning: For v6.0.0
-
 You can import tracks from your **PLEX**, **koel** or **Airsonic** server.
 
 ## To setup:
