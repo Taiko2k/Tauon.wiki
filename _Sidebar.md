@@ -21,9 +21,6 @@
 #### Network Sources
  
  - [PLEX | koel | Airsonic](https://github.com/Taiko2k/TauonMusicBox/wiki/Network-source-setup)
- - [koel](https://github.com/Taiko2k/TauonMusicBox/wiki/koel-Client-Streaming)
- - [PLEX](https://github.com/Taiko2k/TauonMusicBox/wiki/PLEX-Client-Streaming)
- - [Airsonic](https://github.com/Taiko2k/TauonMusicBox/wiki/Subsonic-Client-Streaming)
  - [Spotify](https://github.com/Taiko2k/TauonMusicBox/wiki/Spotify)
 
 #### Development
