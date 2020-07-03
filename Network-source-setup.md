@@ -1,4 +1,4 @@
-You can import tracks from your **PLEX**, **koel** or **Airsonic** server.
+You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](https://koel.dev/) or [**Airsonic**](https://airsonic.github.io/) server.
 
 ## To setup:
 
