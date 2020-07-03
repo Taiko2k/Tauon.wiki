@@ -1,6 +1,6 @@
 You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](https://koel.dev/) or [**Airsonic**](https://airsonic.github.io/) server.
 
-## To setup:
+## To connect Tauon to your server:
 
 1. Make sure your server is setup, running and accessible.
 2. In Tauon, to go `MENU` > `Settings` > `Accounts` and click the tab button for your server type.
