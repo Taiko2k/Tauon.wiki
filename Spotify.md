@@ -8,6 +8,8 @@ This feature allows for the importing, searching and playback control of Spotify
 
 In order for Spotify features to function, you will need to setup access to the Spotify API and authorise the application with your account.
 
+> **Note:** You'll be responsible for the applications interaction with the Spotify platform.
+
 1. In Tauon Music Box, open the account settings under `MENU` > `Settings` > `Accounts` > `Spotify`.
 2. In your web browser navigate to the [Spotify developer dashboard](https://developer.spotify.com/dashboard/applications) and log in.
 3. Click `Create an App` and fill in the fields to proceed.
