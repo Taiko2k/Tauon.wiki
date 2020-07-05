@@ -2,11 +2,12 @@
 
 | Feature | Flatpak | Snap |
 |--------|---|---------|
-| **File access** | `~/Music` and `~/Downloads` by default. Others require [override](Flatpak-Permissions). | Home directories. Removable media access can be enabled from software center.  |  |
+| **File access** | `~/Music` and `~/Downloads` by default. Others require [override](Flatpak-Permissions). | Home directories by default. Removable media access can be enabled from software center.  |  |
 | **Launch external app** (e.g. Tag editor) | Unavailable by default. Any host (non-Flatpak) app with permission [override](Flatpak-Permissions). | Unavailable. | 
 | **Open folder** |  | Asks for confirmation each time. |
 | **Audio output** | PulseAudio only. | PulseAudio only. BASS only working with Ubuntu.  |
 | **Discord RP** | Works with Flatpak Discord. With host Discord requires [command](Flatpak-Permissions). | Unavailable. | 
+| **Spotify control** | | Cannot automatically launch Spotify desktop client. |
 | **Other notes** | | **Warning:** Uninstalling the Snap will delete all related user data.
 
 The AUR version does not use sandboxing so has all features enabled (provided optional dependencies are installed).
