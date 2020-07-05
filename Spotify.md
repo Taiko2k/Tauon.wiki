@@ -38,4 +38,4 @@ Playback of actual audio must be handled by an external application. For this, y
 
 > **Note:** Support for adding albums to your Spotify library is not yet implemented.
 
-> **Note:** When importing library, only the first 20 albums are imported. 
+> **Note:** Support for importing more than the first 20 albums of a library is not yet implemented.
