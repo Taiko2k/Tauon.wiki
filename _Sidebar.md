@@ -2,6 +2,7 @@
 
  - [Q&A](https://github.com/Taiko2k/tauonmb/wiki/Q&A)
  - [Privacy](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
+ - [Snap/Flatpak Notes](https://github.com/Taiko2k/TauonMusicBox/wiki/Sandboxing-Quirks)
 
 #### Advanced features
 
