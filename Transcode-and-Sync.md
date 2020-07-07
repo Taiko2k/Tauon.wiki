@@ -37,8 +37,6 @@ There is an option named **"Delete all other folders in target"** which you can 
 
 Finally click "Transcode and Sync" to begin the process.
 
-> **Note**: This function is designed to be used with transcoding and cannot copy the original files or folder structure.
-
 > **Tip**: This function syncs based on the generated folder name. Clear both the encode output directory and target directory to fix incomplete albums or to update transcode codec/bitrate.
 
 > **Tip**: You can safely interrupt the process by clicking `Stop...` (or right click status bar text and select `Cancel`). Starting again will effectively resume where you left off.
