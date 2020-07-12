@@ -1,5 +1,3 @@
-### Details
-
 By default, this function transcodes albums to a single dedicated output folder.
 
  - The original files and folders are not modified
