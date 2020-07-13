@@ -15,6 +15,7 @@
  - [Folder Relocate](https://github.com/Taiko2k/tauonmb/wiki/Folder-Relocate)
  - [Fix Japanese Mojibake](https://github.com/Taiko2k/tauonmb/wiki/Japanese-Mojibake)
  - [Transcoding](https://github.com/Taiko2k/tauonmb/wiki/Transcoding-audio-files)
+ - [Sync](https://github.com/Taiko2k/TauonMusicBox/wiki/Transcode-and-Sync)
  - [Lyrics](https://github.com/Taiko2k/TauonMusicBox/wiki/Lyrics)
  - [Guitar Chord Lyrics](https://github.com/Taiko2k/tauonmb/wiki/Guitar-Chord-Lyrics)
  - [Smart Playlists](https://github.com/Taiko2k/TauonMusicBox/wiki/Generator-Codes)
