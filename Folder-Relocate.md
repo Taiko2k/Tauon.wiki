@@ -1,6 +1,6 @@
 This feature allows you to relocate a folder to another physical location on disk in your music library.
 
-### How to:
+### How to use:
 
 1. Start playing a track from the folder you want to move.
 2. In the **Folder navigator** panel, right click a folder node, and click `Move playing folder here`  
