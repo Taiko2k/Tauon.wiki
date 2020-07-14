@@ -7,6 +7,8 @@ This feature allows you to relocate a folder to another physical location on dis
   
     The folder will be placed in a subfolder width the **artist name**. This artist folder will be created if it does not exist already.
 
+> **Tip:** You can lock the folder navigator view to a playlist by selecting "Lock Panel" from the context menu. This allows you to transfer folders while browsing a different playlist.
+
 ___
 
 
