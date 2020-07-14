@@ -5,7 +5,7 @@ This feature allows you to relocate a folder to another physical location on dis
 1. Start playing a track from the folder you want to move.
 2. In the **Folder navigator** panel, right click a folder node, and click `Move playing folder here`  
   
-    The folder will be placed in a subfolder width the **artist name**. This artist folder will be created if it does not exist already.
+    The folder will be placed in an **artist name** subfolder. This artist folder will be created if it does not exist already.
 
 > **Tip:** You can lock the folder navigator view to a playlist by selecting "Lock Panel" from the context menu. This allows you to transfer folders while browsing a different playlist.
 
