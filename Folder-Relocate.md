@@ -14,4 +14,4 @@ ___
 
 > **WARNING:** This function writes and erases things. Use with caution and not around data you cannot afford to lose.
 
-> **WARNING:** The entire source directory tree will be moved, so make sure it only contains folders and files you want to transfer.
+> **WARNING:** The **entire** source directory tree will be moved, so make sure it only contains folders and files you want to transfer.
