@@ -10,6 +10,8 @@
 | **Spotify control** | | Cannot automatically launch Spotify desktop client. |
 | **Other notes** | | **Warning:** Uninstalling the Snap will delete all related user data.
 
+A blank cell in the above table implies the feature should work as expected.
+
 The AUR version does not use sandboxing so has all features enabled (provided optional dependencies are installed).
 
 ## Snap Troubleshooting
