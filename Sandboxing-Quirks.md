@@ -2,7 +2,7 @@
 
 | Feature | Flatpak | Snap |
 |--------|---|---------|
-| **File access** | `~/Music` and `~/Downloads` by default. Others require [override](Flatpak-Permissions). | Home directories by default. Removable media access can be enabled from software center.  |  |
+| **File access** | `~/Music` and `~/Downloads` by default. Others require [override](Flatpak-Permissions). | Home directories by default. Removable media access can be enabled from the **software center**.  |  |
 | **Launch external app** (e.g. Tag editor) | Unavailable by default. Any non-Flatpak app with [override](Flatpak-Permissions). | Unavailable. | 
 | **Open folder** |  | Asks for confirmation each time. |
 | **Audio output** | PulseAudio only. | PulseAudio only. BASS only working with Ubuntu.  |
