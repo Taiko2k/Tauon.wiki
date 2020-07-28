@@ -34,7 +34,7 @@ You can edit most of these by editing the `input.txt` file in the user data fold
 | ***Create new playlist*** | <kbd>Ctrl</kbd> + <kbd>T</kbd> | 
 |***Delete current playlist***| <kbd>Ctrl</kbd> + <kbd>W</kbd>
 |***Rename current playlist***| <kbd>Ctrl</kbd> + <kbd>R</kbd>
-|***Add selected track to queue***| <kbd>Ctrl</kbd> + <kbd>Q</kbd>
+|***Add selected track to queue***| <kbd>Alt</kbd> + <kbd>Q</kbd>
 |***Love / Un-love selected track***| <kbd>Ctrl</kbd> + <kbd>L</kbd>
 |***Play*** | *Unbound* |
 |***Play/Pause***| <kbd>Space</kbd> |
@@ -62,5 +62,6 @@ You can edit most of these by editing the `input.txt` file in the user data fold
 | ***Search lyrics for selected track*** | *Unbound* |
 | ***Decrease window opacity*** | <kbd>Ctrl</kbd> + <kbd>-</kbd> | 
 | ***Increase window opacity*** | <kbd>Ctrl</kbd> + <kbd>+</kbd> | 
+| ***Quit*** | <kbd>Ctrl</kbd> + <kbd>Q</kbd> |
   
 > ***Note**: You may need to add this from the reference input.txt file if upgrading from an old version
