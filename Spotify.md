@@ -34,6 +34,4 @@ Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed gu
 
 Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client or the Spotify web player. 
 
-> **Note:** Support for creating and editing Spotify playlists is not yet implemented.
-
 > **Note:** Support for adding albums to your Spotify library is not yet implemented.
