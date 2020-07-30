@@ -34,6 +34,6 @@ Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed gu
 
 Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client or the Spotify web player. 
 
-> **Tip**: You could also use a Spotify connect client for audio playback such as [Spotifyd](https://github.com/Spotifyd/spotifyd), though note you may need to manually select the source in the Spotify client.
+> **Tip**: You could also use a Spotify connect client for audio playback such as [Spotifyd](https://github.com/Spotifyd/spotifyd), though note you may need to manually select this source in the Spotify client.
 
 > **Note:** Support for adding albums to your Spotify library is not yet implemented.
