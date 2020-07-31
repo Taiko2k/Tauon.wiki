@@ -2,7 +2,7 @@
 
 This feature creates an HTTP audio stream that broadcasts music in the background. 
 
-> **Note**: This feature is currently only supported with the BASS backend.
+> **Note**: This feature is currently only supported with the BASS back-end. You can switch back-ends in the `Audio` tab in `MENU` > `Settings...`.
 
 Starting a broadcast creates a separate 'playback head' that works asynchronously so music played locally will be unaffected.
   
