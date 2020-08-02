@@ -1,7 +1,7 @@
 
 **Q: Are there downloads for Windows?**
 
-You can download and try an experimental installer here [v5.5.5-6](https://github.com/Taiko2k/TauonMusicBox/releases/download/v5.5.3/tauon-setup64-v5.5.5-testing-6.exe). I no longer have the time to fully maintain and give proper QA for the Windows version, so this may not be updated often and should be regarded as beta quality.
+You can download and try an experimental installer here [v5.5.5-6](https://github.com/Taiko2k/TauonMusicBox/releases/download/v5.5.3/tauon-setup64-v5.5.5-testing-6.exe). I no longer have the time to fully maintain and give proper QA for the Windows version, so this may not be updated often and should be regarded as testing quality.
 
     Known issues:
      - Issues with font rendering
@@ -17,7 +17,7 @@ Currently the following features require BASS:
   - Crossfades
   - Radio recording
 
-BASS performs slightly better or worse in various situations/configurations.
+The BASS backend performs better generally, but your experience many vary.
 
 **Q: Is this application lightweight?**
 
@@ -51,12 +51,12 @@ The BASS add-on is closed source / proprietary and cannot be freely distributed 
 
 **Q: What toolkit is this program using?**
 
-It's using a custom hardware accelerated UI written in Python built upon SDL with dependency on Cairo/GObject.
+It's using a custom GPU accelerated UI written in Python built upon SDL2 with dependency on Cairo/GObject.
 
 **Q: Are HiDPI displays supported?**
 
-You can try adjust the experimental `ui-scale` setting in Tauon's config file. Decimal values are accepted. This uses full native rendering without zooming. There may be various issues that need work.
+By default, Tauon will apply a UI scale based on your xft-dpi setting. You can manually adjust the scale by going `MENU` > `Settings...` > `Window` and adjusting the slider. This uses full native rendering without zooming. There may be various issues that need work.
 
 **Q: Can I run under Wayland?**
 
-Should run fine under xwayland. As for native Wayland, support is dependent on SDL2's Wayland support, which is still rough for daily use.
+Should run fine under xwayland. As for native Wayland, support is dependent on SDL2's Wayland support which is currently too broken for general use.
