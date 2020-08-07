@@ -57,6 +57,10 @@ It's using a custom GPU accelerated UI written in Python built upon SDL2 with de
 
 By default, Tauon will apply a UI scale based on your xft-dpi setting. You can manually adjust the scale by going `MENU` > `Settings...` > `Window` and adjusting the slider. This uses full native rendering without zooming. There may be various issues that need work.
 
+If album art tends to look too small, consider enabling the setting `Zoom album art to fit` under `Settings...` > `View`.
+
+If text in the tracklist seems vertically off-centre, consider tweaking the setting `Baseline offset` under `Settings...` > `Tracklist` to whatever looks visually best to you.
+
 **Q: Can I run under Wayland?**
 
 Should run fine under xwayland. As for native Wayland, support is dependent on SDL2's Wayland support which is currently too broken for general use.
