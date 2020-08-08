@@ -59,4 +59,4 @@
 | Entry | Details |
 |--------------|---------|
 | Purge Folder Embedded | Removes embedded image from all tracks in folder (Of tracks in current playlist) (Built in support for MP3 only. FLAC if `flac` package is installed (For Flatpak installations see permissions page)). 
-| Search Google for Image | Open a google image search of album. Note you can (*may be able to*) drag images from your browser directly to the album art display box to download them to the tracks associated folder automatically. (Tested using Firefox only) |   
+| Quick Fetch Cover Art | Searches fanart.tv for high resolution album art, will fall-back to searching Musicbrainz. Any found artwork is downloaded to the folder of the track. |
