@@ -1,5 +1,3 @@
-User privacy has been a design priority. 
-
 Standard use of the application should not produce any network activity unless required by user action, settings or functioning of specific UI elements such as the **Artist info panel** and the **Artist list panel**.
 
 User data stored locally may be sent out as required such as in the following cases:
