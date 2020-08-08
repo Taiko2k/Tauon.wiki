@@ -40,14 +40,14 @@
 | Sort&nbsp;by&nbsp;Filepath | Sorts tracks **in-place** according to filepath alphabetically. Note that this *may* be different to the order they were imported. |
 | Sort&nbsp;Year&nbsp;per&nbsp;Artist | Sorts each folder by release year by artist **in-place**. (So artists stay together and show their discography chronologically) |
 | Make Playlist Auto Sorting | Sets a generator code that applies the above sorting functions whenever tracks are imported. |
-| Rescan Folder | See [Basic Use Guide # Updating Tracks](https://github.com/Taiko2k/TauonMusicBox/wiki/Basic-Use-Guide#updating-tracks). |
+| Rescan Folder | Re-imports any previously imported top-level folders. |
 | Paste | Copy tracks to end of this playlist. (From internal clipboard only) |
 | Append Playing | Add the currently playing track to end of this playlist. |
 | Export Playlist Stats | Creates a text file with various statistics such as play time per artist. |
 | Transcode All | Applies the transcode function to all folders in playlist. [Transcoding](https://github.com/Taiko2k/tauonmb/wiki/Transcoding-for-PMP-DAP-Smartphone). |
 | Rescan Tags | Reload metadata from files for all tracks in playlist. |
 | Export XSFP | See [Export and Import Playlists](https://github.com/Taiko2k/tauonmb/wiki/Export-and-Import-Playlists)
-| Toggle Breaks | Toggle whether to show folder titles for this playlist. |
+| Toggle Breaks | Toggle whether to show folder titles for this playlist. The keyboard shortcut for this is <kbd>F1</kbd>. |
 
 ### Track Menu
 
