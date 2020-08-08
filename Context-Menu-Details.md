@@ -8,8 +8,12 @@
 | Export as CSV | Exports details from database to a CSV file in the data directory. Please note that this function is not regularly maintained and may not produce a valid CSV file.|
 | Play&nbsp;History&nbsp;to&nbsp;New&nbsp;Playlist       | Creates a playlist of the playback history at the time of activation. Note that playback history is limited to 100 tracks.          |
 | Reset Image Cache       | Will reset all cached thumbnails. Useful if you want updated artwork to show in the gallery.         |
+| Remove Network Tracks       | Removes all tracks that were imported from servers such as PLEX, Airsonic etc. Excludes Spotify tracks. |
 | Remove Missing Tracks       | Every item in the database will be checked and removed if associated file cannot be found. |
 | Mark Missing as Found | All greyed out tracks due to missing file will be un-greyed out. |
+| Import FMPS_Ratings from Tags | Overwrites local database ratings with tags FMPS rating if present. (You may want to run a tag rescan before using this to load any updated tag information) |
+| Reset User Ratings | Deletes all ratings in the local database |
+| Find Incomplete Albums | Creates a new playlist of imported albums that logically have missing tracks based on track numbers present |
 | Start Broadcast | See [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting) |
 | Scrobbling is Paused/Active | Use to temporarily stop scrobbling (This only shows if a scrobbler is enabled in settings) |
 | Show Playing in Discord | Use Discord Rich Presence to show your Discord friends what you're listening to. This option is shown when enabled in settings. |
@@ -21,8 +25,8 @@
 | Random&nbsp;Track | Plays a random track from the currently playing playlist. |
 | Radio&nbsp;Random | Plays a random track with a random seek position. |
 | Revert       | Undo last track change and continue playing where previous track left off. |
-| Locate&nbsp;Artist | Finds the first instance of the playing tracks artist in the currently viewed playlist. Subsequent activations of this function will find subsequent group instances of the artist in the playlist.
-| Go&nbsp;to&nbsp;Playing | See [Show Playing](https://github.com/Taiko2k/TauonMusicBox/wiki/Basic-Use-Guide#show-playing).
+| Locate&nbsp;Artist | Finds the first instance of the playing track artist in the currently viewed playlist. Subsequent activations of this function will find subsequent group instances of the artist in the playlist.
+| Go&nbsp;to&nbsp;Playing | You can also activate this by right clicking the play button. This will locate the currently playing track. If an identical track is already in the viewed playlist but its not the playing track, it will be set to be the playing track and playback will continue from this new position.
 
 ### Playlist Tab Menu
 
@@ -54,5 +58,5 @@
 
 | Entry | Details |
 |--------------|---------|
-| Purge Folder Embedded | Removes embedded image from all tracks in folder (Of tracks in current playlist) (Built in support for MP3 only. FLAC if `flac` package is installed). 
+| Purge Folder Embedded | Removes embedded image from all tracks in folder (Of tracks in current playlist) (Built in support for MP3 only. FLAC if `flac` package is installed (For Flatpak installations see permissions page)). 
 | Search Google for Image | Open a google image search of album. Note you can (*may be able to*) drag images from your browser directly to the album art display box to download them to the tracks associated folder automatically. (Tested using Firefox only) |   
