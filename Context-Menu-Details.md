@@ -39,6 +39,7 @@
 | Generate... | Creates a **new playlist** from the current with applied function. |
 | Sort&nbsp;by&nbsp;Filepath | Sorts tracks **in-place** according to filepath alphabetically. Note that this *may* be different to the order they were imported. |
 | Sort&nbsp;Year&nbsp;per&nbsp;Artist | Sorts each folder by release year by artist **in-place**. (So artists stay together and show their discography chronologically) |
+| Make Playlist Auto Sorting | Sets a generator code that applies the above sorting functions whenever tracks are imported. |
 | Rescan Folder | See [Basic Use Guide # Updating Tracks](https://github.com/Taiko2k/TauonMusicBox/wiki/Basic-Use-Guide#updating-tracks). |
 | Paste | Copy tracks to end of this playlist. (From internal clipboard only) |
 | Append Playing | Add the currently playing track to end of this playlist. |
