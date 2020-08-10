@@ -19,7 +19,26 @@ Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`.
 
 > **Hint:** If install was successful, you should see Tauon Music box in your launcher. (You might need to log out an in again). 
 
-> **Hint:** You can optionally install BASS using the in-app install button. (Then restart app to complete install. Note there may be issues outputting to ALSA with BASS).
+> **Hint:** You can optionally install BASS using the in-app install button. Then restart app to complete install.
+
+> **Issue**: There may be issues outputting to ALSA with BASS. If you're getting bad audio quality with Pulseaudio, you might need to switch to GStreamer or setup manually as below:
+
+## Manual/Portable setup
+
+### Raspbian
+
+1. `git clone https://github.com/Taiko2k/TauonMusicBox.git`
+2. `cd TauonMusicBox`
+3. `sudo apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 fonts-noto python3-gi python3-cairo gir1.2-notify python3-gi-cairo python3-gst-1.0`
+4. `pip3 install --user -r requirements.txt`
+5. Run using `python3 tauon.py`
+
+### Manjaro ARM
+
+1. Install `base-devel`
+2. Install `tauon-music-box` from AUR
+
+> **Hint:** You can optionally install BASS using the in-app install button. Then restart app to complete install.
 
 ## Troubleshooting:
 
