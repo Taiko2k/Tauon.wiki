@@ -21,7 +21,7 @@ Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`.
 
 > **Hint:** You can optionally install BASS using the in-app install button. Then restart app to complete install.
 
-> **Issue**: There may be issues outputting to ALSA with BASS. If you're getting bad audio quality with Pulseaudio, you might need to switch to GStreamer or setup manually as below:
+> **Issue**: There may be issues outputting to ALSA on Flatpak. If you're getting bad audio quality with Pulseaudio, you might need to setup manually as below:
 
 ## Manual/Portable setup
 
@@ -48,5 +48,5 @@ Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`.
     - ?? Possible bug?
  - The audio is crackly/slow with BASS backend.
     - ??. Try set output to an ALSA device instead of pulseaudio.
- - The default ALSA device is HDMI but I want headphones.
-    - See "Selecting the Primary Audio Device" here https://wiki.manjaro.org/index.php?title=ALSA.
+ - The output device is HDMI but I want headphones.
+    - Try change the output device in your system audio settings.
