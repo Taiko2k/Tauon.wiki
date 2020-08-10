@@ -23,7 +23,7 @@ Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`.
 
 > **Issue**: There may be issues outputting to ALSA on Flatpak. If you're getting bad audio quality with Pulseaudio, you might need to setup manually as below:
 
-## Manual/Portable setup
+## Manual setup
 
 ### Raspbian
 
