@@ -17,7 +17,7 @@ For up to date instructions on installing Flatpak / for other distros, see [here
 
 Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`. 
 
-> **Hint:** If install was successful, you should see Tauon Music box in your launcher. (You might need to log out an in again). 
+> **Hint:** If install was successful, you should see Tauon Music box in your launcher. (You might need to log out and in again). 
 
 > **Hint:** You can optionally install BASS using the in-app install button. Then restart app to complete install. Turn off the visualiser to conserve CPU usage.
 
