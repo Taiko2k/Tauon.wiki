@@ -1,34 +1,31 @@
-It is possible to install Tauon on a raspberry pi. It runs just about as badly as everything else :laughing:. But usable! (On a raspberry pi 4)
+It is possible to install Tauon on ARM. (Tested on a Raspberry Pi 4. It runs just about as badly as everything else :laughing:. But usable!)
 
-## Raspbian
+## Installing using Flatpak
 
- 1. `git clone https://github.com/Taiko2k/TauonMusicBox.git`
- 2. `cd TauonMusicBox`
- 3. `sudo apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 fonts-noto python3-gi python3-cairo gir1.2-notify python3-gi-cairo`
- 4. `pip3 install --user -r requirements.txt`
- 5. Run using `python3 tauon.py`
+First, you will need Flatpak installed. 
 
-## Manjaro ARM
+#### For Raspbian: 
+ 1. `apt install flatpak`
+ 2. `flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo`
 
- - Install `base-devel`
- - Install *tauon-music-box* from AUR
+#### For Manjaro:
+ 1. `sudo pacman -S flatpak`
 
-### Enabling BASS backend:
+For up to date instructions on installing Flatpak / for other distros, see [here](https://flatpak.org/setup/).
 
- - Delete any existing contents of lib folder (`/opt/tauon-music-box/lib` with aur install), and copy in ARM versions of BASS *.so.
-    - Download from zip files from http://www.un4seen.com/forum/?topic=13804.0 and extract `*.so` files to `lib` folder. Minimum required are `bass24-linux-arm.zip`, `bassenc24-linux-arm.zip` and `bass_fx24-linux-arm.zip`.
-    - Use *.so files from `aarch` subfolder if on 64bit / Manjaro.
-    - Use *.so files from `hardfp` subfolder if on Raspbian.
+Then install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`. 
 
- > **Tip:** Leave the visualizer off to converse CPU usage
+> **Hint:** If install was successful, you should see Tauon Music box in your launcher. (You might need to log out an in again). 
+
+> **Hint:** You can optionally install BASS using the in-app install button. (Then restart app to complete install).
 
 ## Troubleshooting:
 
  - It says the playback thread crashed.
-    - Switch to GStreamer backend or try install BASS.
+    - Try switch to the BASS backing in `MENU` > `Settings...` > `Audio`.
  - The program freezes when trying to switch to GStreamer.
     - ?? Possible bug?
  - The audio is crackly/slow with BASS backend.
-    - ??. Try output to an alsa device instead of pulseaudio.
- - The default alsa device is HDMI but I want headphones.
+    - ??. Try set output to an ALSA device instead of pulseaudio.
+ - The default ALSA device is HDMI but I want headphones.
     - See "Selecting the Primary Audio Device" here https://wiki.manjaro.org/index.php?title=ALSA.
