@@ -19,7 +19,7 @@ Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`.
 
 > **Hint:** If install was successful, you should see Tauon Music box in your launcher. (You might need to log out an in again). 
 
-> **Hint:** You can optionally install BASS using the in-app install button. Then restart app to complete install.
+> **Hint:** You can optionally install BASS using the in-app install button. Then restart app to complete install. Turn off the visualiser to conserve CPU usage.
 
 > **Issue**: There may be issues outputting to ALSA on Flatpak. If you're getting bad audio quality with Pulseaudio, you might need to setup manually as below:
 
@@ -38,7 +38,7 @@ Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`.
 1. Install `base-devel`
 2. Install `tauon-music-box` from AUR
 
-> **Hint:** You can optionally install BASS using the in-app install button. Then restart app to complete install.
+> **Hint:** You can optionally install BASS using the in-app install button. Then restart app to complete install. Turn off the visualiser to conserve CPU usage.
 
 ## Troubleshooting:
 
