@@ -13,7 +13,9 @@ First, you will need Flatpak installed.
 
 For up to date instructions on installing Flatpak / for other distros, see [here](https://flatpak.org/setup/).
 
-Then install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`. 
+#### Installing Tauon Music Box Flatpak
+
+Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`. 
 
 > **Hint:** If install was successful, you should see Tauon Music box in your launcher. (You might need to log out an in again). 
 
