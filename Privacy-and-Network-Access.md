@@ -4,8 +4,8 @@ By default while either of the UI elements **Artist info panel** or **Artist lis
 
 User data stored locally may be sent out as required such as in the following cases:
 
-- Opening the **'Artist info panel'** UI panel sends the artist name of the currently playing track to last.fm, fanart.tv and optionally Discogs.
-- Opening the **'Artist list panel'** sends any/all artist names in current playlist to last.fm, fanart.tv and optionally discogs.com.
+- Opening the **'Artist info panel'** UI panel sends the artist name of the currently playing track to last.fm, fanart.tv, discogs.com* unless disabled.
+- Opening the **'Artist list panel'** sends any/all artist names in current playlist to last.fm, fanart.tv, discogs.com* unless disabled.
 - Enabling last.fm scrobbling and/or ListenBrainz sends metadata (track title, artist, album) of the currently playing track to respective websites.
 - Activating `Quck-Fetch Cover Art` sends track metadata (Track title, artist, MBID's) to MusicBrainz and fanart.tv
 - Selecting 'Search Lyrics' sends track metadata (Track title, artist) to any enabled source websites.
@@ -16,5 +16,7 @@ User data stored locally may be sent out as required such as in the following ca
 - Activating `Download and Install BASS` downloads an archive containing the closed-source libbass that is hosted in the releases section of this repository.
 - Playing tracks imported from a network server (e.g. Airsonic, Koel, PLEX) sends configured authentication to the configured server when playing tracks or viewing cover art. Note that passwords are typically stored and transmitted as plaintext. PLEX sources require authentication and sending requests to PLEX servers.
 - Activating Spotify specific features requires interacting with the Spotify API. These Spotify features are disabled by default.
+
+> *Discogs will only be used if a user personal access token is entered in account settings.
 
 > Remember that 3rd party websites/services may log usage and have their own privacy policies.
