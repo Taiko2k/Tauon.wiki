@@ -1,4 +1,4 @@
-Translations are managed at https://hosted.weblate.org/projects/tauon-music-box/tauon-music-box/#translations
+Translations are managed at Weblate: https://hosted.weblate.org/engage/tauon-music-box/
 
 Note that there may be limited room for text in many UI locations,
 
