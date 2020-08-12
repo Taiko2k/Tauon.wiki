@@ -17,6 +17,6 @@ User data stored locally may be sent out as required such as in the following ca
 - Playing tracks imported from a network server (e.g. Airsonic, Koel, PLEX) sends configured authentication to the configured server when playing tracks or viewing cover art. Note that passwords are typically stored and transmitted as plaintext. PLEX sources require authentication and sending requests to PLEX servers.
 - Activating Spotify specific features requires interacting with the Spotify API. These Spotify features are disabled by default.
 
-> *Discogs will only be used if a user personal access token is entered in account settings.
+> *Discogs will only be used if a user personal access token is entered in settings.
 
 > Remember that 3rd party websites/services may log usage and have their own privacy policies.
