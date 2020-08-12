@@ -1,3 +1,5 @@
+[![Translation status](https://hosted.weblate.org/widgets/tauon-music-box/-/tauon-music-box/svg-badge.svg)](https://hosted.weblate.org/engage/tauon-music-box/?utm_source=widget)
+
 Translations are managed at Weblate: https://hosted.weblate.org/engage/tauon-music-box/
 
 Note that there may be limited space for text in many UI locations,
