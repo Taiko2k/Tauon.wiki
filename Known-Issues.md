@@ -11,6 +11,8 @@ Low Priority:
 
 Blocked:
 
+ - Application sometimes segfaults on startup. (Possible GStreamer or DBus bug)
+ - Application always segfaults on startup on some environments (GDK bug, use flag `--nogdk` to bypass)
  - **[Wayland native]** Cursor set does not match environment (SDL bug)
  - **[Wayland native]** Cursor cannot be tracked when outside of window (SDL bug)
  - **[Wayland native]** Holding down a key does not produce repeats (SDL bug)
