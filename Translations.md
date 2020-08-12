@@ -4,7 +4,7 @@ Translations are managed at Weblate: https://hosted.weblate.org/engage/tauon-mus
 
 Note that there may be limited space for text in many UI locations,
 
-For strings at appear in **settings**, there is often very limited room, try keep the translated text length to less or equal to that of the English string.
+For strings at appear in **settings**, there is often strictly limited room, try keep the translated text length to less or equal to that of the English string.
 
 For strings that appear in **menus**, the menu will automatically adjust to make room, but try to keep strings concise as to avoid the menu becoming too wide. 
 
