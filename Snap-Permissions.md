@@ -1,5 +1,3 @@
-# External media access
-
 If you get an error message while trying to import your music from an external HDD/device, then you likely need to enable this permission. 
 
 To do so, locate *Tauon Music Box* in the Software Center, and click **Permissions**:
