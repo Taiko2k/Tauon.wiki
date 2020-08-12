@@ -1,4 +1,17 @@
 
+**Q: Can this application handle large music collections?**
+
+Tauon Music Box is intended to work well with ***medium*** to large music libraries. However, if you have a *huge* number of tracks, you may notice longer load times and degraded UI performance in some elements such as search.
+
+There's no hard limit to the number of tracks you can import, but to give a ballpark number, it should handle at least up to ~50k tracks comfortably.
+
+
+**Q: Is this application lightweight?**
+
+Depends on what you mean by that. The design goal has been to provide a smooth user experience. In terms of optimization of resource usage, this has not been as much of a priority as you may find with other projects. You can expect system RAM usage to be around 300MB with a medium sized music library, and VRAM usage to around 150MB.
+
+Being on the slightly heavier side for CPU usage, this app may not be suitable for laptops where power saving is a concern. 
+
 **Q: Are there downloads for Windows?**
 
 Windows is no longer supported. Mainly due do packaging and licensing issues, plus being time consuming, I'd rather give full priority to making the experience great on Linux.
@@ -14,21 +27,10 @@ Currently the following features require BASS:
 
 The BASS backend performs better generally. Your experience may vary.
 
-**Q: Is this application lightweight?**
-
-Depends on what you mean by that. The design goal has been to provide a smooth user experience. In terms of optimization of resource usage, this has not been as much of a priority as you may find with other projects. You can expect system RAM usage to be around 300MB with a medium sized music library, and VRAM usage to around 150MB.
-
-Being on the slightly heavier side for CPU usage, this app may not be suitable for laptops where power saving is a concern. 
-
-**Q: Can this application handle large music collections?**
-
-Tauon Music Box is intended to work well with ***medium*** to large music libraries. However, if you have a *huge* number of tracks, you may notice longer load times and degraded UI performance in some elements such as search.
-
-There's no hard limit to the number of tracks you can import, but to give a ballpark number, it should handle at least up to ~50k tracks comfortably.
-
 **Q: Does Tauon Music Box respect my privacy?**
 
 User privacy has been a design priority. See [Privacy and Network Access](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
+
 
 **Q: Amazing. Are there any reasons I wouldn't want to use this player?**
 
