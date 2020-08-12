@@ -1,7 +1,7 @@
 
 **Q: Are there downloads for Windows?**
 
-Windows is no longer supported, sorry!
+Windows is no longer supported. Mainly due do packaging and licensing issues, plus being time consuming, I'd rather give full priority to making the experience great on Linux.
 
 **Q: Whats the point of enabling the BASS backend?**
 
