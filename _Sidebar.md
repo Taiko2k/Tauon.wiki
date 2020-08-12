@@ -1,8 +1,10 @@
-#### About
+#### Main
 
  - [Q&A](https://github.com/Taiko2k/tauonmb/wiki/Q&A)
+ - [Translations](https://github.com/Taiko2k/tauonmb/wiki/Translations)
  - [Privacy](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
  - [Snap/Flatpak Notes](https://github.com/Taiko2k/TauonMusicBox/wiki/Sandboxing-Quirks)
+ - [Credits](https://github.com/Taiko2k/TauonMusicBox/wiki/Credits)
 
 #### Advanced features
 
@@ -25,13 +27,11 @@
  - [PLEX | koel | Airsonic](https://github.com/Taiko2k/TauonMusicBox/wiki/Network-source-setup)
  - [Spotify](https://github.com/Taiko2k/TauonMusicBox/wiki/Spotify)
 
-#### Development
+#### Development notes
 
- - [Translations](https://github.com/Taiko2k/tauonmb/wiki/Translations)
  - [Known Issues](https://github.com/Taiko2k/tauonmb/wiki/Known-Issues)
  - [Manual Setup](https://github.com/Taiko2k/tauonmb/wiki/Manual-Setup)
  - [Backend Comparison](https://github.com/Taiko2k/TauonMusicBox/wiki/Backend-Comparison)
- - [Credits](https://github.com/Taiko2k/TauonMusicBox/wiki/Credits)
 
 
 #### Other
