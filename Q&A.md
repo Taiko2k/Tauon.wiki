@@ -16,17 +16,6 @@ Being on the slightly heavier side for CPU usage, this app may not be suitable f
 
 Windows is no longer supported. Mainly due do packaging and licensing issues, plus being time consuming, I'd rather give full priority to making the experience great on Linux.
 
-**Q: Whats the point of enabling the BASS backend?**
-
-Currently the following features require BASS:
-
-  - Outbound broadcasting
-  - Visualizers
-  - Crossfades
-  - Radio recording
-
-The BASS backend performs better generally. Your experience may vary.
-
 **Q: Does Tauon Music Box respect my privacy?**
 
 User privacy has been a design priority. See [Privacy and Network Access](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
