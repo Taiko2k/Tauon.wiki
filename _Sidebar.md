@@ -31,8 +31,6 @@
 
  - [Known Issues](https://github.com/Taiko2k/tauonmb/wiki/Known-Issues)
  - [Manual Setup](https://github.com/Taiko2k/tauonmb/wiki/Manual-Setup)
- - [Backend Comparison](https://github.com/Taiko2k/TauonMusicBox/wiki/Backend-Comparison)
-
 
 #### Other
 
