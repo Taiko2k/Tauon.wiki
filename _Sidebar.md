@@ -13,7 +13,6 @@
  - [Delete and Rename Folders](https://github.com/Taiko2k/tauonmb/wiki/Delete-and-Rename-Physical-Folders)
  - [Exporting Playlists](https://github.com/Taiko2k/tauonmb/wiki/Export-and-Import-Playlists)
  - [Artist List](https://github.com/Taiko2k/tauonmb/wiki/Artist-list)
- - [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting)
  - [Folder Relocate](https://github.com/Taiko2k/tauonmb/wiki/Folder-Relocate)
  - [Fix Japanese Mojibake](https://github.com/Taiko2k/tauonmb/wiki/Japanese-Mojibake)
  - [Transcoding](https://github.com/Taiko2k/tauonmb/wiki/Transcoding-audio-files)
