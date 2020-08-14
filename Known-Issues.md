@@ -9,10 +9,15 @@ Low Priority:
 - Scroll hold speed of main playlist is somewhat CPU speed bound (fixed with other scroll bars)
 - Coloured menu icons do not show with coloured background or UI scaling
 
+Unknown:
+
+ - **[GStreamer]** Some network track types are unseekable.
+ - **[GStreamer]** Slight crackle on volume change.
+
 Blocked:
 
- - Application sometimes segfaults on startup. (Possible GStreamer or DBus bug)
- - Application always segfaults on startup on some environments (GDK bug, use flag `--nogdk` to bypass)
+ - **[GStreamer]** Application sometimes segfaults on startup.
+ - **[GDK]** Application always segfaults on startup on some environments (GDK bug, use flag `--nogdk` to bypass)
  - **[Wayland native]** Cursor set does not match environment (SDL bug)
  - **[Wayland native]** Cursor cannot be tracked when outside of window (SDL bug)
  - **[Wayland native]** Holding down a key does not produce repeats (SDL bug)
