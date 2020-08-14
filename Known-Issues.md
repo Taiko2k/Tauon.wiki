@@ -4,7 +4,6 @@ Low Priority:
 - No keyboard support for menu navigation
 - Can't calculate length of older versions of APE files
 - Can't drag slide text box text
-- Networked tracks do not function with outbound broadcast function
 - Gapless playback with CUE files does not function when using the queue album function
 - Scroll hold speed of main playlist is somewhat CPU speed bound (fixed with other scroll bars)
 - Coloured menu icons do not show with coloured background or UI scaling
