@@ -40,7 +40,7 @@ Something like this:
 
 ## Development setup in Windows
 
-> **Note:** Windows may not be fully supported in any given version.
+> **Note:** Windows may not be fully supported in any given version. Instructions may be out of date
 
 1. Go to http://www.msys2.org/ and download the one click installer, and install it with the defaults.
 2. Go to and run C:\msys64\mingw64.exe
@@ -52,7 +52,6 @@ Something like this:
 6. Download the zip file of this repo, and extract the `TauonMusicBox` folder to `c:\msys64` so that it now looks like `c:\msys64\TauonMusicBox`.
 7. Run in that same window as before:
    > pip install -r c:/msys64/TauonMusicBox/extra/requirements-windows.txt
-8. Download https://github.com/Taiko2k/TauonMusicBox/releases/download/v5.5.3/win-basslibs.zip and extract the `lib` folder to `c:\msys64\TauonMusicBox` so that it now looks like  `c:\msys64\TauonMusicBox\lib`
-9. Run using `python tauon.py` or create a desktop shortcut by right click on your desktop and create a new shortcut. Enter the target as:
+8. Run using `python tauon.py` or create a desktop shortcut by right click on your desktop and create a new shortcut. Enter the target as:
    >  C:\msys64\usr\bin\mintty.exe -w hide /bin/env MSYSTEM=MINGW64 /bin/bash -lc C:/msys64/TauonMusicBox/extra/win-run.sh
 
