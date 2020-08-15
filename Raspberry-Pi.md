@@ -19,8 +19,6 @@ Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`.
 
 > **Hint:** If install was successful, you should see Tauon Music box in your launcher. (You might need to log out and in again). 
 
-> **Hint:** You can optionally install BASS using the in-app install button. Then restart app to complete install. Turn off the visualiser to conserve CPU usage.
-
 > **Issue**: There may be issues outputting to ALSA on Flatpak. If you're getting bad audio quality with Pulseaudio, you might need to setup manually as below:
 
 ## Manual setup
@@ -37,16 +35,3 @@ Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`.
 
 1. Install `base-devel`
 2. Install `tauon-music-box` from AUR
-
-> **Hint:** You can optionally install BASS using the in-app install button. Then restart app to complete install. Turn off the visualiser to conserve CPU usage.
-
-## Troubleshooting:
-
- - It says the playback thread crashed.
-    - Try switch to the BASS backing in `MENU` > `Settings...` > `Audio`.
- - The program freezes when trying to switch to GStreamer.
-    - ?? Possible bug?
- - The audio is crackly/slow with BASS backend.
-    - ??. Try set output to an ALSA device instead of pulseaudio.
- - The output device is HDMI but I want headphones.
-    - Try change the output device in your system audio settings.
