@@ -1,3 +1,6 @@
+**Q: Are there downloads for Windows?**
+
+Windows is no longer supported. Mainly due do packaging and licensing issues, plus being time consuming, I'd rather give full priority to making the experience great on Linux.
 
 **Q: Can this application handle large music collections?**
 
@@ -11,10 +14,6 @@ There's no hard limit to the number of tracks you can import, but to give a ball
 Depends on what you mean by that. The design goal has been to provide a smooth user experience. In terms of optimization of resource usage, this has not been as much of a priority as you may find with other projects. You can expect system RAM usage to be around 300MB with a medium sized music library, and VRAM usage to around 150MB.
 
 Being on the slightly heavier side for CPU usage, this app may not be suitable for laptops where power saving is a concern. 
-
-**Q: Are there downloads for Windows?**
-
-Windows is no longer supported. Mainly due do packaging and licensing issues, plus being time consuming, I'd rather give full priority to making the experience great on Linux.
 
 **Q: Does Tauon Music Box respect my privacy?**
 
@@ -49,4 +48,8 @@ By default, Tauon will apply a UI scale based on your xft-dpi setting. You can m
 
 **Q: Can I run under Wayland?**
 
-Should run fine under xwayland. As for native Wayland, support is dependent on SDL2's Wayland support which is currently too broken for general use.
+It should run fine under xwayland. As for native Wayland, support is dependent on SDL2's Wayland support which is currently too broken for general use.
+
+**Q: What happened to the BASS backend?**
+
+It was removed in order to focus development toward a fully free out of box feature set.
