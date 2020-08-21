@@ -1,5 +1,6 @@
 Low Priority:
 
+- Some network track types cannot fast seek.
 - Hints don't update when keyboard shortcuts are remapped.
 - No keyboard support for menu navigation
 - Can't calculate length of older versions of APE files
@@ -8,14 +9,9 @@ Low Priority:
 - Scroll hold speed of main playlist is somewhat CPU speed bound (fixed with other scroll bars)
 - Coloured menu icons do not show with coloured background or UI scaling
 
-Unknown:
-
- - **[GStreamer]** Some network track types are unseekable.
- - **[GStreamer]** Slight crackle on volume change.
-
 Blocked:
 
- - **[GStreamer]** Application sometimes segfaults on startup.
+ - **[GStreamer]** Gapless playback doesn't work with MP3 (Looks like may be going to be fixed in a future GStreamer version https://gitlab.freedesktop.org/gstreamer/gst-plugins-good/-/merge_requests/344)
  - **[GDK]** Application always segfaults on startup on some environments (GDK bug, use flag `--nogdk` to bypass)
  - **[Wayland native]** Cursor set does not match environment (SDL bug)
  - **[Wayland native]** Cursor cannot be tracked when outside of window (SDL bug)
