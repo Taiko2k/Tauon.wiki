@@ -17,7 +17,6 @@ Blocked:
  - **[Wayland native]** Cursor cannot be tracked when outside of window (SDL bug)
  - **[Wayland native]** Holding down a key does not produce repeats (SDL bug)
  - **[Flatpak]** Drag and drop from outside music folder requires manual permission (Flatpak/XDG-Dekstop-Portal issue)
- - **[Flatpak]** Selecting output ALSA device for BASS fails, even with explicit permission (Flatpak bug? BASS bug?)
  - **[Flatpak]** Host font config is not imported into sandbox (Flatpak issue, partial workaround in place)
 
 
