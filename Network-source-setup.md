@@ -20,5 +20,3 @@ You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](htt
 ___
 
 > **AUR users:** For PLEX, install python-plexapi package from AUR.
-
-> **Tip:** For quick setup of a koel server, see [here](https://github.com/Taiko2k/TauonMusicBox/wiki/koel-Quick-Setup)
