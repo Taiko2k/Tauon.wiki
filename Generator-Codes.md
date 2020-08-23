@@ -1,4 +1,4 @@
-It's possible to set a playlist's contents to be determined by a ***generator***, that being, a set of ***codes*** you can use that represent functions that will be applied to the playlist. This is analogous to **smart playlist** features of other music players.
+It's possible to set a playlist's contents to be determined by a ***generator***, that being, a set of ***codes*** you can use that represent functions that will be applied to make a playlist. This is analogous to **smart playlist** features of other music players.
 
 You can create/edit a playlist generator code by *right clicking* a playlist tab, select `Rename`, then press <kbd>Tab</kbd>. 
 
