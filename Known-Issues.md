@@ -20,6 +20,7 @@
 
  - **[GStreamer]** Gapless playback doesn't work with MP3 (Looks like may be going to be fixed in a future GStreamer version https://gitlab.freedesktop.org/gstreamer/gst-plugins-good/-/merge_requests/344)
  - **[GDK]** Application always segfaults on startup on some environments (GDK bug, workaround in place)
+ - **[Wayland native]** Colour rendering is incorrect (SDL bug)
  - **[Wayland native]** Cursor set does not match environment (SDL bug)
  - **[Wayland native]** Cursor cannot be tracked when outside of window (SDL bug)
  - **[Wayland native]** Holding down a key does not produce repeats (SDL bug)
