@@ -1,4 +1,4 @@
-Known cause but low priority:
+#### Known cause but low priority:
 
 - Some network track types cannot fast seek.
 - Hints don't update when keyboard shortcuts are remapped.
@@ -11,15 +11,15 @@ Known cause but low priority:
 - UI staggers when switching between some layouts 
 - UI briefly glitches when background art changes on or off
 
-Root cause unknown:
+#### Root cause unknown:
 
  - Device selector randomly lists no devices
  - Device selection doesn't work on Flatpak?
 
-Known cause is (likely) 3rd party:
+#### Known cause is (likely) 3rd party:
 
  - **[GStreamer]** Gapless playback doesn't work with MP3 (Looks like may be going to be fixed in a future GStreamer version https://gitlab.freedesktop.org/gstreamer/gst-plugins-good/-/merge_requests/344)
- - **[GDK]** Application always segfaults on startup on some environments (GDK bug)
+ - **[GDK]** Application always segfaults on startup on some environments (GDK bug, workaround in place)
  - **[Wayland native]** Cursor set does not match environment (SDL bug)
  - **[Wayland native]** Cursor cannot be tracked when outside of window (SDL bug)
  - **[Wayland native]** Holding down a key does not produce repeats (SDL bug)
