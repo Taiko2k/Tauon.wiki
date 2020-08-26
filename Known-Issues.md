@@ -1,6 +1,6 @@
 #### Known cause but low priority:
 
-- Some network track types cannot fast seek.
+- Some network track types cannot fast seek. (Affects PLEX the worst)
 - Hints don't update when keyboard shortcuts are remapped.
 - No keyboard support for menu navigation
 - Can't calculate length of older versions of APE files
