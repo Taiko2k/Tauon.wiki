@@ -8,6 +8,13 @@ Low Priority:
 - Gapless playback with CUE files does not function when using the queue album function
 - Scroll hold speed of main playlist is somewhat CPU speed bound (fixed with other scroll bars)
 - Coloured menu icons do not show with coloured background or UI scaling
+- UI staggers when switching between some layouts 
+- UI briefly glitches when background art changes on or off
+
+Unknown:
+
+ - Device selector randomly lists no devices
+ - Device selection doesn't work on Flatpak?
 
 Blocked:
 
