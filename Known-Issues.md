@@ -1,4 +1,4 @@
-Low Priority:
+Known cause but low priority:
 
 - Some network track types cannot fast seek.
 - Hints don't update when keyboard shortcuts are remapped.
@@ -11,12 +11,12 @@ Low Priority:
 - UI staggers when switching between some layouts 
 - UI briefly glitches when background art changes on or off
 
-Unknown:
+Root cause unknown:
 
  - Device selector randomly lists no devices
  - Device selection doesn't work on Flatpak?
 
-Blocked:
+Known cause is (likely) 3rd party:
 
  - **[GStreamer]** Gapless playback doesn't work with MP3 (Looks like may be going to be fixed in a future GStreamer version https://gitlab.freedesktop.org/gstreamer/gst-plugins-good/-/merge_requests/344)
  - **[GDK]** Application always segfaults on startup on some environments (GDK bug)
