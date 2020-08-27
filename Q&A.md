@@ -50,4 +50,4 @@ It should run fine under xwayland. As for native Wayland, support is dependent o
 
 **Q: What happened to the BASS backend?**
 
-It was removed in order to focus development toward a fully free out of box feature set.
+It was removed in order to focus development toward a fully free out-of-box feature set.
