@@ -32,8 +32,6 @@ Maybe? Here are some reasons I can think of.
 
 GPLv3. 
 
-The BASS add-on is closed source / proprietary and cannot be freely distributed commercially. See http://www.un4seen.com/ for further details on BASS.
-
 **Q: What toolkit is this program using?**
 
 It's using a custom GPU accelerated UI written in Python built upon SDL2 with dependency on Cairo/GObject.
