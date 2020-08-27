@@ -5,7 +5,7 @@
 | **File access** | `~/Music` and `~/Downloads` by default. Others require [override](Flatpak-Permissions). | Home directories by default. External media access can be enabled from the **software center**.  |  |
 | **Launch external app** (e.g. Tag editor) | Unavailable by default. Any non-Flatpak app with [override](Flatpak-Permissions). | Unavailable. | 
 | **Open folder** |  | Asks for confirmation each time. |
-| **Audio output** | PulseAudio only. | PulseAudio only. BASS only working with Ubuntu.  |
+| **Audio output** | PulseAudio only. | PulseAudio only. |
 | **Discord RP** | Works with Flatpak Discord. With host Discord requires [command](Flatpak-Permissions). | Unavailable. | 
 | **Spotify control** | | Cannot automatically launch Spotify desktop client. |
 | **Other notes** | | **Warning:** Uninstalling the Snap will delete all related user data.
