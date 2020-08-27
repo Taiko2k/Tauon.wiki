@@ -30,7 +30,7 @@ Maybe? Here are some reasons I can think of.
 
 **Q: What is the license?**
 
-GPLv3. 
+GPLv3+. 
 
 **Q: What toolkit is this program using?**
 
