@@ -26,10 +26,11 @@
  - [PLEX | koel | Airsonic](https://github.com/Taiko2k/TauonMusicBox/wiki/Network-source-setup)
  - [Spotify](https://github.com/Taiko2k/TauonMusicBox/wiki/Spotify)
 
-#### Development Notes
+#### Development Related
 
  - [Known Issues](https://github.com/Taiko2k/tauonmb/wiki/Known-Issues)
  - [Manual Setup](https://github.com/Taiko2k/tauonmb/wiki/Manual-Setup)
+ - [Phazor Backend](https://github.com/Taiko2k/TauonMusicBox/wiki/Phazor-Backend)
 
 #### Other
 
