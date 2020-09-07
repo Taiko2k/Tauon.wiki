@@ -39,7 +39,7 @@ You will need the following packages installed to build Phazor (Here I've listed
 
  - libpulse
  - libvorbis
- - libopus
+ - libopusfile
  - mpg123
  - flac
  
