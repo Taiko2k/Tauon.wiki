@@ -15,12 +15,12 @@ Currently it only outputs to PulseAudio. No resampling is performed, instead the
 
  - Smooth volume control
  - Smooth vs fast seeking option
+ - Better buffering/seeking experience with some network sources
 
 #### The following features are currently *unavailable*:
  
   - Device selection
   - Internet radio
-  - Network sources
 
 #### The following codecs are (currently) unsupported
 
@@ -49,7 +49,5 @@ Feel free to report any issues.
 
 ## Known Issues
 
- - [Phazor] OGG codec is currently only determined by file extension.
- - [Phazor] Lack of error handling
- - [Tauon] Transition from standard file into CUE track issue.
+ - [Phazor] General lack of error handling
  
