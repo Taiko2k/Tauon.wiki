@@ -16,6 +16,7 @@ Currently it only outputs to PulseAudio. No resampling is performed, instead the
  - Smooth volume control
  - Smooth vs fast seeking option
  - Better buffering/seeking experience with some network sources
+ - Gapless MP3 playback
 
 #### The following features are currently *unavailable*:
  
