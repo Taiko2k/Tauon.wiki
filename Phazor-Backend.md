@@ -9,10 +9,9 @@ Phazor is in the alpha stage of development. It can currently play the following
 - OGG Vorbis
 - OGG Opus
 
-Currently it only outputs to PulseAudio. No resampling is performed with these codecs, instead the samplerate is passed on to the Pulseaudio server. Built in resampling may be added later.
-
 Other codecs are supported using FFMPEG. Seeking can be slower with this.
 
+Currently it only outputs to the default PulseAudio device.
 
 #### Phazor currently has the following advantages over the GStreamer based backend:
 
