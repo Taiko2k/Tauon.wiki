@@ -11,7 +11,7 @@ Phazor is in the alpha stage of development. It can currently play the following
 
 Currently it only outputs to PulseAudio. No resampling is performed with these codecs, instead the samplerate is passed on to the Pulseaudio server. Built in resampling may be added later.
 
-Other codecs are supported using FFMPEG, however seeking can be slower with this.
+Other codecs are supported using FFMPEG. Seeking can be slower with this.
 
 
 #### Phazor currently has the following advantages over the GStreamer based backend:
