@@ -9,28 +9,19 @@ Phazor is in the alpha stage of development. It can currently play the following
 - OGG Vorbis
 - OGG Opus
 
+Other codecs are supported using FFMPEG.
+
 Currently it only outputs to PulseAudio. No resampling is performed, instead the samplerate is passed on to the Pulseaudio server. Built in resampling may be added later.
 
 #### Phazor currently has the following advantages over the GStreamer based backend:
 
  - Smooth volume control
- - Smooth vs fast seeking option
- - Better buffering/seeking experience with some network sources
+ - Better buffering/seeking experience with some network sources (notably PLEX)
  - Gapless MP3 playback
 
 #### The following features are currently *unavailable*:
  
   - Device selection
-  - Internet radio
-
-#### The following codecs are (currently) unsupported
-
- - APE
- - TTA
- - M4A/AAC
- - M4A/ALAC
- - WMA
- - others...
 
 ## Trying it out
 
@@ -43,6 +34,7 @@ You will need the following packages installed to build Phazor (Here I've listed
  - libopusfile
  - mpg123
  - flac
+ - ffmpeg
  
 With those packages installed, you should be able to run `bash compile-phazor.sh`. If that worked, when you next run Tauon you should then see an option for PHAzOR in the audio tab of settings.
 
