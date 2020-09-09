@@ -15,7 +15,7 @@ Currently it only outputs to the default PulseAudio device.
 
 #### Phazor currently has the following advantages over the GStreamer based backend:
 
- - Smooth volume control
+ - Ramped volume control
  - Better buffering/seeking experience with some network sources (notably PLEX)
  - Gapless MP3 playback
 
@@ -44,3 +44,15 @@ Feel free to report any issues.
 
  - [Phazor] General lack of error handling
  
+## Which backend should I choose?
+
+Here's some guidelines to help you choose:
+
+- If you want replay-gain, choose GStreamer
+- If you have advanced output requirements, choose GStreamer
+- If you often play rare codecs, choose GStreamer
+- If you use KOEL as a network source, choose GStreamer
+- If you use PLEX as a network source, choose Phazor
+- If you play gapless MP3 albums, choose Phazor
+- If you prefer smoother sounding seeking/volume adjustments, choose Phazor
+- If one is not working for any reason, you can choose the other as a backup.
