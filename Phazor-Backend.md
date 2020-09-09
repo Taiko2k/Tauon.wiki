@@ -44,7 +44,7 @@ Feel free to report any issues.
 
  - [Phazor] General lack of error handling
  
-## Which backend should I choose?
+## So which backend should I choose?
 
 Here's some guidelines to help you choose:
 
