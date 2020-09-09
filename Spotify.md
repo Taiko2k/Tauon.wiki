@@ -26,7 +26,7 @@ You can **Search** for albums and artists. To do so, type your search query (thi
 
 You can *monitor* active playback from a remote Spotify device by clicking `MENU` > `Start Spotify Remote`.
 
-> **Tip**: If you want to **import** the remotely playing album, click the ***playback menu*** in the bottom panel and select `Copy Album URL`. Then right click in a playlist and click `Paste Spotify Album`.
+> **Tip**: If you want to **import** the remotely playing album, scroll to the end of a playlist, right click in the empty area at the bottom and click `Add Playing Spotify Album`.
 
 Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed guide.
 
