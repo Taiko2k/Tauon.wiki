@@ -8,8 +8,7 @@ Phazor is in the alpha stage of development. It can currently play the following
 - Common MP3s (By common I mean 16 bit of which the vast majority of MP3 are, but its not the only possible MP3 format)
 - OGG Vorbis
 - OGG Opus
-
-Other codecs are supported using FFMPEG. Seeking can be slower with this.
+- Other codecs using FFMPEG. Seeking can be slower with this.
 
 Currently it only outputs to the default PulseAudio device.
 
