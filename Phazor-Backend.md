@@ -51,7 +51,7 @@ Here's some guidelines to help you choose:
 - If you want replay-gain, choose GStreamer
 - If you have advanced output requirements, choose GStreamer
 - If you often play rare/non-free codecs such as APE, TTA, M4A; choose GStreamer
-- If you run into issues with seeking network tracks with Gstreamer, try Phazor
+- If you run into issues with seeking network tracks with GStreamer, try Phazor
 - If you have gapless MP3 albums you want to play gaplessly, choose Phazor
 - If you prefer smoother sounding seeking/volume adjustments, choose Phazor
 - If one is not working for any reason, you can choose the other as a backup.
