@@ -56,3 +56,8 @@ Here's some guidelines to help you choose:
 - If you play gapless MP3 albums, choose Phazor
 - If you prefer smoother sounding seeking/volume adjustments, choose Phazor
 - If one is not working for any reason, you can choose the other as a backup.
+
+## Work needed
+
+ - Using libav instead of FFMPEG would speed up seeking on codec types that need it.
+ - Streaming network HTTP files would conserve bandwidth instead of downloading the whole file immediately.
