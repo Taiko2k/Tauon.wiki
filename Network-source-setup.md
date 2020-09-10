@@ -1,8 +1,8 @@
-You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](https://koel.dev/) or [**Airsonic**](https://airsonic.github.io/) server.
+You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](https://koel.dev/) or **Airsonic** compatible server ([Airsonic](https://airsonic.github.io/), [Navidrome](https://github.com/deluan/navidrome)).
 
 > **GStreamer Bug**: Currently there are issues with instant seeking from some sources. In my testing:
 > - PLEX: No tracks can instant seek.
-> - Airconic: Only MP3 tracks can instant seek.
+> - Airconic: Depends on the server and codec.
 > - Koel: All tracks can instant seek.
 
 ## To connect Tauon to your server:
