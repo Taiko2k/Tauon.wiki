@@ -2,7 +2,7 @@
 
 | Feature | Flatpak | Snap |
 |--------|---|---------|
-| **File access** | `~/Music` and `~/Downloads` by default. Others require [override](Flatpak-Permissions). | Home directories by default. External media access can be enabled from the **software center**.  |  |
+| **File access** | `~/Music` and `~/Downloads` by default. Others require [override](Flatpak-Permissions). | Home directories by default. External media access can be [enabled](https://github.com/Taiko2k/TauonMusicBox/wiki/Snap-Permissions) from the **software center**.  |  |
 | **Launch external app** (e.g. Tag editor) | Unavailable by default. Any non-Flatpak app with [override](Flatpak-Permissions). | Unavailable. | 
 | **Open folder** |  | Asks for confirmation each time. |
 | **Discord RP** | Works with Flatpak Discord. With host Discord requires [command](Flatpak-Permissions). | Unavailable. | 
