@@ -10,6 +10,8 @@
 - Coloured menu icons do not show with coloured background or UI scaling
 - UI staggers when switching between some layouts 
 - UI briefly glitches when background art changes on or off
+- Bottom panel title hiding has inconsistent behaviour
+- UI presents track transitions a few seconds before actual end of track
 
 #### Root cause unknown:
 
