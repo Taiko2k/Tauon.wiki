@@ -1,6 +1,6 @@
 #### Known cause but low priority:
 
-- Some network track types cannot fast seek. (Affects PLEX the worst)
+- **[GStreamer]** Some network track types cannot seek. (Affects PLEX the worst)
 - Hints don't update when keyboard shortcuts are remapped.
 - No keyboard support for menu navigation
 - Can't calculate length of older versions of APE files
@@ -19,6 +19,8 @@
 #### Known cause is (likely) 3rd party:
 
  - **[GStreamer]** Gapless playback doesn't work with MP3 (Looks like may be going to be fixed in a future GStreamer version https://gitlab.freedesktop.org/gstreamer/gst-plugins-good/-/merge_requests/344)
+ - **[GStreamer]** WMA files stutter after seek
+ - **[GStreamer]** Audible pop after seek or volume change
  - **[GDK]** Application always segfaults on startup on some environments (GDK bug, workaround in place)
  - **[Wayland native]** Colour rendering is incorrect (SDL bug)
  - **[Wayland native]** Cursor set does not match environment (SDL bug)
