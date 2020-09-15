@@ -21,7 +21,6 @@
 
 ### 3rd party software used.
 
-- BASS http://www.un4seen.com/
 - hsaudiotag https://github.com/hsoft/hsaudiotag (Used for reading MP3 partly and WMA tag reading) 
 - Send2Trash https://github.com/hsoft/send2trash
 - Stagger https://github.com/lorentey/stagger (Used for reading MP3/ID3 tags)
