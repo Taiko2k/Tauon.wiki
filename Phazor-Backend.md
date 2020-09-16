@@ -14,48 +14,17 @@ Currently it only outputs to the default PulseAudio device.
 
 #### Phazor currently has the following advantages over the GStreamer based backend:
 
- - Ramped volume control
- - Better buffering/seeking experience with some network sources (notably PLEX)
+ - Ramped volume control and seeking
+ - Better buffering/seeking experience with *some* network sources (notably PLEX)
  - Gapless MP3 playback
 
 #### The following features are currently *unavailable*:
  
   - Device selection
+  - OGG internet radio metadata
 
-## Trying it out
+### The following features are unlikely to be added:
 
-Phazor is not currently built or packaged with any releases. To try it out, you will need to have a portable installation of Tauon based on the latest git master branch.
-
-You will need the following packages installed to build Phazor (Here I've listed the package names as they are in Arch Linux)
-
- - libpulse
- - libvorbis
- - libopusfile
- - mpg123
- - flac
- - ffmpeg
- 
-With those packages installed, you should be able to run `bash compile-phazor.sh`. If that worked, when you next run Tauon you should then see an option for PHAzOR in the audio tab of settings.
-
-Feel free to report any issues.
-
-## Known Issues
-
- - [Phazor] General lack of error handling
- 
-## Which backend should I choose?
-
-Here's some guidelines to help you choose:
-
-- If you want replay-gain, choose GStreamer
-- If you have advanced output requirements, choose GStreamer
-- If you often play rare/non-free codecs such as APE, TTA, M4A; choose GStreamer
-- If you run into issues with seeking network tracks with GStreamer, try Phazor
-- If you have gapless MP3 albums you want to play gaplessly, choose Phazor
-- If you prefer smoother sounding seeking/volume adjustments, choose Phazor
-- If one is not working for any reason, you can choose the other as a backup.
-
-## Work needed
-
- - Using libav instead of FFMPEG would speed up seeking on codec types that need it.
- - Streaming network HTTP files would conserve bandwidth instead of downloading the whole file immediately.
+ - ReplayGain
+ - EQ
+ - Built in decoders for *less-free* codecs
