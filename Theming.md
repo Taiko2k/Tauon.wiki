@@ -37,4 +37,4 @@ You can also specify the columns ***playing*** row colour by using a `+` like th
 
  - Some elements are hard-coded or are generated during runtime.
  - Add the line `light-mode` if your theme is intended to be light.
-
+ - Not all built in theme files are up to date with all possible fields. Consider referring to multiple themes when creating a new one.
