@@ -12,6 +12,6 @@ You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](htt
 
 > **PLEX / Transcode note**: The GStreamer backend works well with seeking *http* sources that have a "content-length" header, but if this isn't present such as in the case of a transcoded source (PLEX does this), then seeking directly is not possible. Tauon will work around this by downloading the whole file on seek, but if you find this inconvenient, consider switching to the Phazor backend. (You can switch by going `MENU` > `Setting...` > `Audio` and selecting `PHAzOR`) 
 
-> **Warning:** Multiple source servers of the same type are not supported. If you switch or reset your server, you **must** remove all existing network tracks before importing again. You can do this by going `MENU` > `Database...` > `Remove Network Tracks`.
+> **Warning:** Having multiple source servers of the same type is **not** supported. If you switch or reset your server, you **must** remove all existing network tracks before importing again. You can do this by going `MENU` > `Database...` > `Remove Network Tracks`.
 
 > **AUR users:** For PLEX, install python-plexapi package from AUR.
