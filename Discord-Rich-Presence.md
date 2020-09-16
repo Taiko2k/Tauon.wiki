@@ -1,4 +1,4 @@
-> **AUR users:** Install AUR dependency `python-pypresence`.
+> **AUR users:** Install AUR dependency `python-pypresence`. (Restart Tauon if running after installing)
 
 > **Snap users:** Sorry, this feature is not available with Snap.
 
