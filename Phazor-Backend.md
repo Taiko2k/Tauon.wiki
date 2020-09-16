@@ -23,7 +23,7 @@ Currently it only outputs to the default PulseAudio device.
   - Device selection
   - OGG internet radio metadata
 
-### The following features are unlikely to be added:
+#### The following features are unlikely to be added:
 
  - ReplayGain
  - EQ
