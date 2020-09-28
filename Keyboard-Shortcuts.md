@@ -1,5 +1,7 @@
 You can edit most of these by editing the `input.txt` file in the user data folder.
 
+Delete your user `input.txt` file to reset to defaults. You may want to do this as new defaults are added over time. 
+
 ### Important Shortcuts:
 
 
@@ -36,6 +38,7 @@ You can edit most of these by editing the `input.txt` file in the user data fold
 |***Rename current playlist***| <kbd>Ctrl</kbd> + <kbd>R</kbd>
 |***Add selected track to queue***| <kbd>Alt</kbd> + <kbd>Q</kbd>
 |***Love / Un-love selected track***| <kbd>Ctrl</kbd> + <kbd>L</kbd>
+|***Love / Un-love playing track***| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>L</kbd>
 |***Play*** | *Unbound* |
 |***Play/Pause***| <kbd>Space</kbd> |
 |***Stop*** | *Unbound* |
