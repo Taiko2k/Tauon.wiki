@@ -21,7 +21,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 
 ### Select source playlists
 
-| Function | Code | Notes |
+| Function | Code example | Notes |
 |----------|:-------------:|------:|
 | Add playlist to selection | s"Name of Playlist" | If no selection is made, all playlists will be selected |
 | Clear selection | clr | Selects all playlists as per above rule |
@@ -33,7 +33,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 
 >**Note**: Entries in **Bold** are additional codes not shown in the in-app legend.
 
-| Function | Code | Notes |
+| Function | Code example | Notes |
 |----------|:-------------:|------:|
 | Search artist | a"Artist Name" | This is a search term, so it can be fuzzy like: `a"arti"` |
 | Search genre | g"Rock" | You may want to combine multiple of these like `g"k-pop" g"j-pop"`  |
@@ -44,7 +44,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 
 ### Filters
 
-| Function | Code | Notes |
+| Function | Code example | Notes |
 |----------|:-------------:|------:|
 | Max number of tracks | n123 | In this case, limits playlist to 123 tracks |
 | Year greater than | y>2015 | This can also be inclusive by using `y>=2016` |
@@ -69,7 +69,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 
 ### Sorters
 
-| Function | Code | Notes |
+| Function | Code example | Notes |
 |----------|:-------------:|------:|
 | Shuffle tracks | st | |
 | Shuffle albums | sf | |
