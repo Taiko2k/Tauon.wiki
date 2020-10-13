@@ -6,7 +6,7 @@ Current feature status of backends:  (As of v6.3.4)
 |--------|---|---------|
 | **Gapless** | FLAC, ~~MP3~~, others? | FLAC, MP3, others? |
 | **Fade on pause** | Optional | Optional | 
-| **Fade on jump** | No | Optional |
+| **Fade on jump** | No | Optional (Same samplerate only) |
 | **Smooth seek** | No | Optional | 
 | **Smooth volume** | No | Yes |
 | **Replay gain** | Yes? | No |
