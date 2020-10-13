@@ -1,4 +1,4 @@
-Current feature status of backends:
+Current feature status of backends:  (As of v6.3.4)
 
 | Feature | GStreamer | Phazor |
 |--------|---|---------|
