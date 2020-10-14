@@ -11,7 +11,7 @@ Current feature status of backends:  (As of v6.3.4)
 | **Smooth volume** | No | Yes |
 | **Replay gain** | Yes? | No |
 | **Radio metadata** | ICY, OGG | ICY |
-| **Output selector** | Unreliable? | No |
+| **Output selector** | Yes (Unreliable?) | No |
 | **Seeking over network** | Yes (Except transcodes) | Partial (Must wait to buffer) | 
 | **EQ** | Yes | No (Feature not intended) |
 | **Codec compatibility** | Best | FLAC, MP3: Good<br>OGG, OPUS: Okay?<br> Others: Poor | 
