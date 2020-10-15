@@ -1,6 +1,6 @@
 Currently, Tauon gives you the option of choosing between two different audio backends. A **GStreamer** based backed, and a custom built-in backend named **Phazor**. Feature support and stability differ between the two, so the best to choose may be up to your use case.
 
-Current feature status of backends:  (As of v6.3.4)
+Current feature status of backends:  (As of v6.4.0)
 
 | Feature | GStreamer | Phazor |
 |--------|---|---------|
