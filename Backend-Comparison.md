@@ -10,7 +10,6 @@ Current feature status of backends:  (As of v6.4.0)
 | **Smooth seek** | No | Yes | 
 | **Smooth volume** | No | Yes |
 | **Replay gain** | Yes? | No |
-| **Radio metadata** | ICY, OGG | ICY |
 | **Output selector** | Yes* (Broken?) | Yes (PulseAudio only) |
 | **Seeking over network** | Yes (Except transcodes) | Partial (Must wait to buffer) | 
 | **EQ** | Yes | No |
