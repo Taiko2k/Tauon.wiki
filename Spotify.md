@@ -4,7 +4,7 @@ This feature allows for the importing, searching and playback control of Spotify
 
 > **Note:** Controlling playback of tracks will only work with a Spotify **premium account**.
 
-## Getting started tutorial
+## Setup tutorial
 
 In order for Spotify features to function, you will need to setup access to the Spotify API and authorise the application with your account.
 
