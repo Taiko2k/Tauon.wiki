@@ -9,7 +9,7 @@ Current feature status of backends:  (As of v6.4.0)
 | **Fade on jump** | No | Optional (Same samplerate only) |
 | **Smooth seek** | No | Yes | 
 | **Smooth volume** | No | Yes |
-| **Replay gain** | Yes? | No |
+| **Replay gain** | Yes (When tags present) | No |
 | **Output selector** | Yes* (Broken?) | Yes (PulseAudio only) |
 | **Seeking over network** | Yes (Except transcodes) | Partial (Must wait to buffer) | 
 | **EQ** | Yes | No |
