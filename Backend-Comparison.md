@@ -4,16 +4,18 @@ Current feature status of backends:  (As of v6.4.0)
 
 | Feature | GStreamer | Phazor |
 |--------|---|---------|
-| **Gapless** | FLAC, others? (Excludes MP3) | FLAC, MP3, others? |
+| **Gapless** | FLAC, OGG Vorbis | FLAC, MP3*, OGG Vorbis |
 | **Fade on pause** | Optional | Optional | 
 | **Fade on jump** | No | Optional (Same samplerate only) |
 | **Smooth seek** | No | Yes | 
 | **Smooth volume** | No | Yes |
 | **Replay gain** | Yes (When tags present) | No |
-| **Output selector** | Yes* (Broken?) | Yes (PulseAudio only) |
+| **Output selector** | Yes** (Broken?) | Yes (PulseAudio only) |
 | **Seeking over network** | Yes (Except transcodes) | Partial (Must wait to buffer) | 
 | **EQ** | Yes | No |
-| **Codec compatibility** | Best | FLAC, MP3: Good<br>OGG, OPUS: Okay?<br> Others: Poor | 
+| **Codec compatibility** | Best | FLAC, MP3, OGG, OPUS: Good<br> Others: Less good | 
+
+> **\*** MP3 can be gapless when encoded using LAME.
 
 > **\*** Can select PulseAudio devices. Can use custom output except on Flatpak.
 
