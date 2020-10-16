@@ -4,7 +4,7 @@ Current feature status of backends:  (As of v6.4.0)
 
 | Feature | GStreamer | Phazor |
 |--------|---|---------|
-| **Gapless** | FLAC, ~~MP3~~, others? | FLAC, MP3, others? |
+| **Gapless** | FLAC, others? (Excludes MP3) | FLAC, MP3, others? |
 | **Fade on pause** | Optional | Optional | 
 | **Fade on jump** | No | Optional (Same samplerate only) |
 | **Smooth seek** | No | Yes | 
