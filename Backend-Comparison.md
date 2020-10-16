@@ -17,6 +17,6 @@ Current feature status of backends:  (As of v6.4.0)
 
 > **\*** MP3 can be gapless when encoded using LAME.
 
-> **\*\*** Can select PulseAudio devices. Can use custom output except on Flatpak.
+> **\*\*** Can select PulseAudio devices. Can use custom GStreamer output.
 
 > **Note:** Specifically, GStreamer here refers to Tauons implementation of GStreamer, not necessarily what GStreamer itself is potentially capable of.
