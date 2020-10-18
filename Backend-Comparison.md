@@ -1,6 +1,6 @@
 Currently, Tauon gives you the option of choosing between two different audio backends. A **GStreamer** based backed, and a custom built-in backend named **Phazor**. Feature support and stability differ between the two, so the best to choose may be up to your use case.
 
-Current feature status of backends:  (As of v6.4.0)
+Current feature difference between backends:  (As of v6.4.0)
 
 | Feature | GStreamer | Phazor |
 |--------|---|---------|
@@ -12,7 +12,7 @@ Current feature status of backends:  (As of v6.4.0)
 | **Output selector** | Yes** (Broken?) | Yes (PulseAudio only) |
 | **Seeking over network** | Yes (Except transcodes) | Partial (Must wait to buffer) | 
 | **EQ** | Yes | No |
-| **Codec compatibility** | Best | FLAC, MP3, OGG, OPUS: Good<br> Others: Less good | 
+| **Codec compatibility** | Best | FLAC, MP3, OGG, OPUS: Good<br>Others: Issues when using CUE sheets | 
 
 > **\*** MP3 can be gapless when encoded using LAME.
 
