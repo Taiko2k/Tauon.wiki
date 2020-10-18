@@ -5,7 +5,6 @@ Current feature status of backends:  (As of v6.4.0)
 | Feature | GStreamer | Phazor |
 |--------|---|---------|
 | **Gapless** | FLAC, OGG Vorbis | FLAC, MP3*, OGG Vorbis |
-| **Fade on pause** | Optional | Optional | 
 | **Fade on jump** | No | Optional (Same samplerate only) |
 | **Smooth seek** | No | Yes | 
 | **Smooth volume** | No | Yes |
