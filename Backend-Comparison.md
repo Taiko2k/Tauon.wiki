@@ -13,6 +13,7 @@ Feature support and stability differ between the two, so the best to choose may 
  - GStreamer supports replay-gain and custom output configurations.
  - GStreamer may work better when using CUE sheets paired with less common formats. 
 
+___
 
 ### Detailed feature difference between backends:
 
