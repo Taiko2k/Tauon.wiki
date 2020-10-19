@@ -12,10 +12,12 @@ Current feature difference between backends:  (As of v6.4.0)
 | **Output selector** | Yes** (Broken?) | Yes (PulseAudio only) |
 | **Seeking over network** | Yes (Except transcodes) | Partial (Must wait to buffer) | 
 | **EQ** | Yes | No |
-| **Codec compatibility** | Best | FLAC, MP3, OGG, OPUS: Good.<br>M4A, APE, TTA, WMA, WAV:<br>Slow seeking causes<br>issues when using CUE sheets. | 
+| **Codec compatibility** | Best | Good: FLAC, MP3, OGG, OPUS<br>Okay: WMA, M4A, TTA, WAV, APE*** | 
 
 > **\*** MP3 can be gapless when encoded using LAME.
 
-> **\*\*** Can select PulseAudio devices. Can use custom GStreamer output.
+> **\*\*** Can select PulseAudio devices. Can also specify a custom GStreamer output.
+
+> **\*\*\*** An issue with slow seeking on APE files causes problems when using CUE sheets.
 
 > **Note:** Specifically, GStreamer here refers to Tauons implementation of GStreamer, not necessarily what GStreamer itself is potentially capable of.
