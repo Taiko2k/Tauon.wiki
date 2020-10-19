@@ -4,7 +4,17 @@ You can change the backend by going `MENU` > `Settings` > `Audio`. There you can
 
 Feature support and stability differ between the two, so the best to choose may be up to your use case. 
 
-### Current feature difference between backends
+### To summarise:
+
+ - Phazor has smoother sound transitions.
+ - Phazor works with gapless MP3 albums.
+ - Phazor may work better with network servers that use transcoding.
+ - GStreamer may work better with network servers that don't use transcoding.
+ - GStreamer supports replay-gain and custom output configurations.
+ - GStreamer may work better when using CUE sheets paired with less common formats. 
+
+
+### Detailed feature difference between backends:
 
 | Feature | GStreamer | Phazor |
 |--------|---|---------|
