@@ -4,6 +4,7 @@
  - [Translations](https://github.com/Taiko2k/tauonmb/wiki/Translations)
  - [Privacy](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
  - [Snap/Flatpak Notes](https://github.com/Taiko2k/TauonMusicBox/wiki/Sandboxing-Quirks)
+ - [Backend Comparison](https://github.com/Taiko2k/TauonMusicBox/wiki/Backend-Comparison)
  - [Credits](https://github.com/Taiko2k/TauonMusicBox/wiki/Credits)
 
 #### Advanced features
@@ -35,7 +36,6 @@
 #### Other
 
  - [Community Configs](https://github.com/Taiko2k/TauonMusicBox/wiki/Community-Configs)
- - [Backend Comparison](https://github.com/Taiko2k/TauonMusicBox/wiki/Backend-Comparison)
  - [Data Files](https://github.com/Taiko2k/tauonmb/wiki/User-Data-Files)
  - [Custom Themes](https://github.com/Taiko2k/TauonMusicBox/wiki/Theming)
  - [Keeping track of playcounts](https://github.com/Taiko2k/tauonmb/wiki/Keeping-track-of-playcounts)
