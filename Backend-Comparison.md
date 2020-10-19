@@ -12,7 +12,7 @@ Current feature difference between backends:  (As of v6.4.0)
 | **Output selector** | Yes** (Broken?) | Yes (PulseAudio only) |
 | **Seeking over network** | Yes (Except transcodes) | Partial (Must wait to buffer) | 
 | **EQ** | Yes | No |
-| **Codec compatibility** | Best | FLAC, MP3, OGG, OPUS: Good<br>Others: Issues when using CUE sheets | 
+| **Codec compatibility** | Best | FLAC, MP3, OGG, OPUS: Good.<br>M4A, APE, TAA, WMA, WAV:<br>Slow seeking causes<br>issues when using CUE sheets. | 
 
 > **\*** MP3 can be gapless when encoded using LAME.
 
