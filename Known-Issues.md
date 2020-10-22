@@ -16,7 +16,6 @@
 #### Root cause unknown:
 
  - Device selector randomly lists no devices
- - Device selection doesn't work on Flatpak?
 
 #### Known cause is (likely) 3rd party:
 
