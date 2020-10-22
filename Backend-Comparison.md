@@ -11,7 +11,7 @@ Feature support and stability differ between the two, so the best to choose may 
  - Phazor may work better with network servers that use transcoding.
  - GStreamer may work better with network servers that don't use transcoding.
  - GStreamer supports replay-gain and custom output configurations.
- - GStreamer may work better when using CUE sheets paired with less common formats. 
+ - GStreamer may work better when using CUE sheets that are paired with less common formats (E.g. APE). 
 
 ___
 
