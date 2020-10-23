@@ -2,7 +2,7 @@ The purpose of this feature is to copy transcoded music to your portable device.
 
 The way this is intended to work is you maintain a playlist of all the albums you want on your device. Then you can add and remove items and only the difference needs to be copied.
 
-> **Flatpak Note**: Refer to instructions for adding file permissions [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Snap-Permissions).
+> **Flatpak Note**: Refer to instructions for adding file permissions [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Flatpak-Permissions).
 
 > **Snap Note**: Refer to instructions for adding file permissions [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Snap-Permissions).
 
