@@ -17,7 +17,7 @@ This guide may be out of date and not list exact steps. You can reference the PK
 - Python plexapi
 - Python pysdl2
 - Python pylyrics
-- Noto Fonts (Including Noto Sans ExtraCondensed. Emoji and CJK recommended.)
+- Noto Fonts (Including Noto Sans ExtraCondensed, Noto Sans ExtraCondensed Bold)
 ```
 
 ## Development setup on Arch Linux
