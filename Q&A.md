@@ -53,6 +53,10 @@ By default, Tauon will apply a UI scale based on your xft-dpi setting. You can m
 
 It should run fine under xwayland. As for native Wayland, support is dependent on SDL2's Wayland support which is currently too broken for general use.
 
+**Q: What audio backend does this application use?**
+
+There are currently two maintained backends, a **GStreamer** based backend and a built in backend named **PHAzOR**.
+
 **Q: What happened to the BASS backend?**
 
 It was removed in order to focus development toward a fully free out-of-box feature set.
