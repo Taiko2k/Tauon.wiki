@@ -11,7 +11,6 @@ Feature support and stability differ between the two, so the best to choose may 
  - Phazor may work better with network servers that use transcoding.
  - GStreamer may work better with network servers that don't use transcoding.
  - GStreamer supports custom output configurations.
- - GStreamer may work better when using CUE sheets that are paired with less common formats (E.g. APE). 
 
 ___
 
@@ -27,12 +26,9 @@ ___
 | **Output selector** | Yes** (Broken?) | Yes (PulseAudio only) |
 | **Seeking over network** | Yes (Except transcodes) | Partial (Must wait to buffer) | 
 | **EQ** | Yes | No |
-| **Codec compatibility** | Best | Good: FLAC, MP3, OGG, OPUS<br>Okay: WMA, M4A, TTA, WAV, APE*** | 
 
 > **\*** MP3 can be gapless when encoded using LAME.
 
 > **\*\*** Can select PulseAudio devices. Can also specify a custom GStreamer output.
-
-> **\*\*\*** An issue with slow seeking on APE files causes problems when using CUE sheets.
 
 > **Note:** Specifically, GStreamer here refers to Tauons implementation of GStreamer, not necessarily what GStreamer itself is potentially capable of.
