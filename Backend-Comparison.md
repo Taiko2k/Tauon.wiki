@@ -22,7 +22,6 @@ ___
 | **Fade on jump** | No | Optional (Same samplerate only) |
 | **Smooth seek** | No | Yes | 
 | **Smooth volume** | No | Yes |
-| **Replay gain** | Yes | Yes (as of v6.4.1) |
 | **Output selector** | Yes** (Broken?) | Yes (PulseAudio only) |
 | **Seeking over network** | Yes (Except transcodes) | Partial (Must wait to buffer) | 
 | **EQ** | Yes | No |
