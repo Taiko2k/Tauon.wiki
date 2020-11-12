@@ -32,4 +32,5 @@ Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed gu
 
 ## Limitations
 
-Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client or the Spotify web player. 
+ - Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client or the Spotify web player. 
+ - Search is unreliable when searching using an album name. Try search for artist names only.
