@@ -1,4 +1,4 @@
-You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](https://koel.dev/) or **Airsonic** compatible server ([Airsonic](https://airsonic.github.io/), [Navidrome](https://github.com/deluan/navidrome)).
+You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](https://koel.dev/) or **Subsonic** compatible server such as [Airsonic](https://airsonic.github.io/) or [Navidrome](https://github.com/deluan/navidrome). (Funkwhale not supported).
 
 ## To connect Tauon to your server:
 
