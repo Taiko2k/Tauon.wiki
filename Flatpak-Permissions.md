@@ -6,7 +6,7 @@ By default, the Flatpak install will run in a restricted sandbox. However for so
 #### Provide access to all host files:  
 `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=host`
 
-#### Edit with Picard + Other functions:   
+#### Edit with Picard:   
 `sudo flatpak override com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
 
 > **Note**: This permission allows the running of commands in the host environment. 
