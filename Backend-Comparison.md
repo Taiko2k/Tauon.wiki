@@ -19,7 +19,7 @@ ___
 | Feature | GStreamer | Phazor |
 |--------|---|---------|
 | **Gapless** | FLAC, OGG Vorbis | FLAC, MP3*, OGG Vorbis |
-| **Fade on jump** | No | Optional (Same samplerate only) |
+| **Fade on jump** | No | Optional |
 | **Smooth seek** | No | Yes | 
 | **Smooth volume** | No | Yes |
 | **Output selector** | Yes** (Broken?) | Yes (PulseAudio only) |
