@@ -18,7 +18,7 @@ ___
 
 | Feature | GStreamer | Phazor |
 |--------|---|---------|
-| **Gapless** | FLAC, OGG Vorbis | FLAC, MP3*, OGG Vorbis |
+| **Gapless** | FLAC, Vorbis | FLAC, MP3*, Vorbis |
 | **Fade on jump** | No | Optional |
 | **Smooth seek** | No | Yes | 
 | **Smooth volume** | No | Yes |
