@@ -1,3 +1,10 @@
+#### Todo
+
+ - Internet radio is sometimes unreliable to start
+ - Internet radio sometimes takes a long time to buffer? (Phazor)
+ - Internet radio resumes momentarily after stopping (Phazor)
+
+
 #### Known cause but low priority:
 
 - **[GStreamer]** Some network track types cannot seek. (Affects PLEX the worst)
@@ -15,7 +22,7 @@
 
 #### Root cause unknown:
 
- - Device selector randomly lists no devices
+ - Device selector randomly lists no devices (GStreamer)
 
 #### Known cause is (likely) 3rd party:
 
