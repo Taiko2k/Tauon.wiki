@@ -1,8 +1,9 @@
 #### Todo
 
- - Internet radio is sometimes unreliable to start
+ - Internet radio is sometimes unreliable to start.
  - Internet radio sometimes takes a long time to buffer? (Phazor)
- - Internet radio resumes momentarily after stopping (Phazor)
+ - Internet radio resumes momentarily after stopping. (Phazor)
+ - "Open with" and launcher actions randomly don't work.
 
 
 #### Known cause but low priority:
