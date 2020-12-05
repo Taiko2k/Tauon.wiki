@@ -19,6 +19,7 @@
 - Bottom panel title hiding has inconsistent behaviour
 - UI presents track transitions a few seconds before actual end of track
 - Force closing can result in various changes not being saved
+- No support for RTL localisation
 
 #### Root cause unknown:
 
