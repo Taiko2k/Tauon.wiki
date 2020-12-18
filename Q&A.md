@@ -2,8 +2,6 @@
 
 Back when I was a Windows user, I had wanted to switch to GNU/Linux but there were no music players to my liking at the time, so I decided to make my own. It was a way to help me transition to Linux and also a project for fun where I could experiment with different ideas I had. Originally it was developed just for myself but eventually I considered it good enough I could share it with other people.
 
-Thanks to peoples feedback and support I've steadily continued development ever since. I think Tauon is now something really awesome. I couldn't have made it this far without you!
-
 **Q: Are there downloads for Windows?**
 
 Windows is no longer supported. Mainly due do packaging and licensing issues, plus being time consuming, I'd rather give full priority to making the experience great on Linux.
