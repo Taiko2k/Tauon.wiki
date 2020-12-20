@@ -18,10 +18,10 @@ Warning: There are currently no notifications of server side data changes. If pl
 
 ### Meta
 
- - `version`
+ - `version` This should increment on breaking changes
    Returns json:
 ```json
-{"version": 1}
+{"version": 1}  
 ```
 
 ### Playback control
