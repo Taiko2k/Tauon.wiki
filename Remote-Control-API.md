@@ -140,7 +140,9 @@ Returns json of base track data class:
  - `pic/small/<Track ID>`
  - `pic/medium/<Track ID>`
 
-Returns image file
+Returns image file as JPG. Small is max 75x75. Medium is max 1000x1000. Size and aspect ratio may vary.  
+
+
 
 
 ### Streaming
