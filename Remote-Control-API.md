@@ -18,7 +18,7 @@ Warning: There are currently no notifications of server side data changes. If pl
 
 ### Meta
 
- - `version` (not used)
+ - `version`
    Returns json:
 ```json
 {"version": 1}
