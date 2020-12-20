@@ -10,7 +10,7 @@ Warning: There are currently no notifications of server side data changes. If pl
 
  - **Playlist ID**: Identifies a unique playlist. (str)
  - **Track ID**: Identifies a unique track database entry. May appear multiple times in a playlist. (int)
- - **Album ID**: Identifies a block within a playlist. Only unique in the context of a single playlist. (int)
+ - **Album ID**: Identifies a block within a playlist. **Only unique in the context of a single playlist.** (int)
  - **Position**: An index position within a playlist. (int)
 
 ## API
