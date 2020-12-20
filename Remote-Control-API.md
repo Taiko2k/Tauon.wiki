@@ -18,7 +18,7 @@ Warning: There are currently no notifications of server side data changes. If pl
 
 ### Meta
 
- - `version` This should increment on breaking changes
+ - `version` This should increment on breaking changes.
    Returns json:
 ```json
 {"version": 1}  
