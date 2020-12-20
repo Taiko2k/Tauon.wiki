@@ -70,9 +70,15 @@ Returns json of base track data class:
   "id": 123,
   "position": 12,
   "album_id": 12,
-  "track_number": "5"
+  "track_number": "5",
+  "can_download": true
   }
 ```
+
+ - `id` is a **Track ID**
+ - `duration` is in ms
+ - `track_number` may be alphanumeric
+ - `can_download` is true if you can download using `file` point
 
 ### All tracks
 
@@ -139,5 +145,5 @@ Returns image file
 
 ### Streaming
 
-- `file/<Track ID>` Return raw audio file. Network tracks not supported. CUE sheets not supported.
+- `file/<Track ID>` Return raw audio file. Network tracks not supported. CUE sheets not supported. You can check the `can_download` track property.
 - `playinghit/<Track ID>` Causes play time to increment. Hit continuously while playing. Period must be less than 5 seconds.
