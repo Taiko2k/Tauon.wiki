@@ -52,8 +52,8 @@ Returns json:
   ]
 }
 ```
-
-`count` is number of tracks in the playlist
+ - `id` is a **Playlist ID**
+ - `count` is number of tracks in the playlist
 
 ### Track at position
 
