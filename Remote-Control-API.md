@@ -112,6 +112,7 @@ Returns json of base track data class:
 
 ```json
 { "status": "stopped",
+  "inc": 12345,
   "shuffle": false,
   "repeat": false,
   "progress": 0,
@@ -133,7 +134,7 @@ Returns json of base track data class:
  - `playlist` is a **Playlist ID**
  - `playlist_length` is a count of tracks in the playlist
  - `position` is index position of playing playlist
-
+ - `inc` is an integer that increases when server side playlist or track data is modified. Therefore if this variable changes then you should consider all existing client side data to be invalidated. 
 
 ### Image Thumbnails
 
