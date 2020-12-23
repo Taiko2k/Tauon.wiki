@@ -71,7 +71,8 @@ Returns json of base track data class:
   "position": 12,
   "album_id": 12,
   "track_number": "5",
-  "can_download": true
+  "can_download": true,
+  "has_lyrics": false
   }
 ```
 
@@ -143,7 +144,17 @@ Returns json of base track data class:
 
 Returns image file as JPG. Small is max 75x75. Medium is max 1000x1000. Size and aspect ratio may vary.  
 
+### Lyrics
 
+ - `lyrics/<Track ID>`
+
+Returns JSON
+
+```json
+{"track_id": 1234,
+ "lyrics_text": "Song lyrics go here, or empty string if none"
+}
+```
 
 
 ### Streaming
