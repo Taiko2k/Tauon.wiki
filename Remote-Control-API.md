@@ -30,7 +30,7 @@ Warning: There are currently no notifications of server side data changes. If pl
  - `pause`
  - `next`
  - `back`
- - `seek/<n>` where **\<n\>** is an int in range 0 to 1000.
+ - `seek1k/<n>` where **\<n\>** is an int in range 0 to 1000.
  - `start/<Playlist ID>/<Position>` Begins playback in playlist at track index position in playlist.
 
 ### Toggle modes
