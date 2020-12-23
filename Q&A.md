@@ -58,3 +58,7 @@ There are currently two maintained backends, a **GStreamer** based backend and a
 **Q: What happened to the BASS backend?**
 
 It was removed in order to focus development toward a fully free out-of-box feature set.
+
+**Q: Which installation method do you recommend?**
+
+If on an Arch based distro, either AUR or Flatpak. For other distros; Flatpak.
