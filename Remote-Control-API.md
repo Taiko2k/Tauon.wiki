@@ -124,6 +124,7 @@ Returns json of base track data class:
   "artist": "",
   "album": "",
   "progress": 120000,
+  "volume": 50,
   "position": 1,
   "album_id": 123,
   "track": {...}
@@ -132,6 +133,7 @@ Returns json of base track data class:
  - `status` can be `stopped`, `playing` or `paused`
  - `id` is a **Track ID** of currently playing track
  - `progress` is absolute time in ms
+ - `volume` is range 0–100
  - `playlist` is a **Playlist ID**
  - `playlist_length` is a count of tracks in the playlist
  - `position` is index position of playing playlist
