@@ -130,13 +130,13 @@ Returns json of base track data class:
   "track": {...}
 ```
 
- - `status` can be `stopped`, `playing` or `paused`
- - `id` is a **Track ID** of currently playing track
- - `progress` is absolute time in ms
- - `volume` is an int in range 0–100
- - `playlist` is a **Playlist ID**
- - `playlist_length` is a count of tracks in the playlist
- - `position` is index position of playing playlist
+ - `status` can be `stopped`, `playing` or `paused`.
+ - `id` is a **Track ID** of currently playing track.
+ - `progress` is absolute time in ms.
+ - `volume` is an int in range 0–100.
+ - `playlist` is a **Playlist ID**.
+ - `playlist_length` is a count of tracks in the playing playlist.
+ - `position` is index position in the playing playlist.
  - `inc` is an integer that increases when server side playlist or track data is modified. Therefore if this variable changes then you should consider any cached client side data to be invalidated. 
 
 ### Image Thumbnails
