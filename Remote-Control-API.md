@@ -31,6 +31,7 @@ Warning: There are currently no notifications of server side data changes. If pl
  - `next`
  - `back`
  - `seek1k/<n>` where **\<n\>** is an int in range 0 to 1000.
+ - `setvolume/<n>` where **\<n\>** is an int in range 0 to 100.
  - `start/<Playlist ID>/<Position>` Begins playback in playlist at track index position in playlist.
 
 ### Toggle modes
@@ -133,7 +134,7 @@ Returns json of base track data class:
  - `status` can be `stopped`, `playing` or `paused`
  - `id` is a **Track ID** of currently playing track
  - `progress` is absolute time in ms
- - `volume` is range 0–100
+ - `volume` is an int in range 0–100
  - `playlist` is a **Playlist ID**
  - `playlist_length` is a count of tracks in the playlist
  - `position` is index position of playing playlist
