@@ -117,7 +117,6 @@ Returns json of base track data class:
   "inc": 12345,
   "shuffle": false,
   "repeat": false,
-  "progress": 0,
   "playlist": "123",
   "playlist_length": 123,
   "id": 123,
