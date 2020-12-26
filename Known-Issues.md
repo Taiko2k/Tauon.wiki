@@ -2,7 +2,6 @@
 
  - Internet radio is sometimes unreliable to start?
  - Internet radio sometimes takes a long time to buffer? (Phazor)
- - Internet radio resumes momentarily after stopping. (Phazor)
  - Internet radio stops after song on some streams. (Phazor / FFmpeg)
 
 #### Known cause but low priority:
@@ -24,6 +23,7 @@
 #### Root cause unknown:
 
  - Device selector randomly lists no devices (GStreamer)
+ - Song skips through to end on resume (Phazor / Pipwire?)
 
 #### Known cause is (likely) 3rd party:
 
