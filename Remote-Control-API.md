@@ -4,8 +4,6 @@ API is not stable and subject to change.
 
 API point is `/api1/`. So for example full URL would be for example `http://localhost:7814/api1/play` (no trailing slash)
 
-Warning: There are currently no notifications of server side data changes. If playlist state changes, existing client playlist data will be invalidated.
-
 ## Identifiers used
 
  - **Playlist ID**: Identifies a unique playlist. (str)
