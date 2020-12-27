@@ -37,6 +37,6 @@ Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed gu
 
 ## Spotifyd notes
 
- - Make sure to setup a Spodifyd configuration so Tauon can connect directly without Spotifyd needing to be selecting as a "Spotify Connect device". See Spotifyd [readme](https://github.com/Spotifyd/spotifyd/blob/master/README.md) for details.
+ - If you setup a Spodifyd configuration you wont need to switch using official Client. See Spotifyd [readme](https://github.com/Spotifyd/spotifyd/blob/master/README.md) for details.
 
  > **Note:** In my testing, there was a bug with Spotifyd config loading in that strings must not be encased with quotes, contrary to TOML spec. This bug may be fixed by the time you read this. 
