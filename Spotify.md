@@ -35,7 +35,7 @@ Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed gu
  - Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client, the Spotify web player or a 3rd party client like [Spotifyd](https://github.com/Spotifyd/spotifyd).
  - Search is unreliable when searching using an album name. Try search for artist names only.
 
-## Spotifyd tips
+## Spotifyd notes
 
  - Make sure to setup a Spodifyd configuration so Tauon can connect directly without Spotifyd needing to be selecting as a "Spotify Connect device". See Spotifyd [readme](https://github.com/Spotifyd/spotifyd/blob/master/README.md) for details.
 
