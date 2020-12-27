@@ -95,7 +95,7 @@ Returns json of base track data class:
 
 ### Albums
 
-  - `albums` Same format as "All tracks", except only the first track of every album block is included.
+  - `albums/<Playlist ID>` Same format as "All tracks", except only the first track of every album block is included.
 
 ```json
 {"albums": 
