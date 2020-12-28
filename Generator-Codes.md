@@ -89,7 +89,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Recently modified files | m> | | 
 | Oldest modified files | m< | | 
 | Track numbers per album | tn | |
-| Year per artist | ypa | Use this if you want discographies in order for each artist. (Artists albums must already be groups together in the playlist). |
+| Year per artist | ypa | Use this if you want discographies in order for each artist. (Artists albums must already be grouped together in the playlist). |
 | Sort tracks by filepath | path | This may not be the same order as was originally imported |
 | Column sort | "bitrate"> | Sort by any column. Name must be the exact title of a column as shown in the columns view. Can also use < to sort in reverse |
 
