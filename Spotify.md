@@ -50,7 +50,7 @@ Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed gu
 
 ### Example config
 
-> **Note:** The the time of this writing, the current release version does not yet use TOML formatting, but the master branch does. Therefore 
+> **Note:** The the time of this writing, the current release version does not yet use TOML formatting but the master branch does. Therefore 
 if using Spotifyd <= v0.2.24, omit the quotes around strings.
 
 ```TOML
