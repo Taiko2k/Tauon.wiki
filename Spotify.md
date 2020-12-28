@@ -39,7 +39,7 @@ ___
 
 ## Spotifyd notes
 
- > **Tip:** If you setup a Spodifyd configuration you wont need to switch manually using official Client.
+ > **Tip:** If you setup a Spodifyd configuration you wont need to switch manually using official client.
 
 ### Arch Linux quick start guide:
 
