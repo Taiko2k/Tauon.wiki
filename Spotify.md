@@ -39,4 +39,4 @@ Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed gu
 
  - If you setup a Spodifyd configuration you wont need to switch using official Client. See Spotifyd [readme](https://github.com/Spotifyd/spotifyd/blob/master/README.md) for details.
 
- > **Note:** In my testing, there was a bug with Spotifyd config loading in that strings must not be encased with quotes, contrary to TOML spec. This bug may be fixed by the time you read this. 
+ > **Note:** As of this writing, the master branch uses TOML formatting in the config file (uses " quotes around strings), but the current release version does not yet (don't use quotes around strings).
