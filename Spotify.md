@@ -48,7 +48,7 @@ ___
   3. `cd ~/.config/spotifyd`
   4. Create a config file `gedit spotifyd.conf`. See example config file below, and/or refer to the [official readme](https://github.com/Spotifyd/spotifyd/blob/master/README.md).
   5. Enable the Spotifyd service: `systemctl enable --user spotifyd.service`
-  6. Finally, start the service: `systemctl start --user spotifyd.service`
+  6. Start the service: `systemctl start --user spotifyd.service`
 
 ### Example config
 
