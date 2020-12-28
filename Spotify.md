@@ -37,11 +37,11 @@ Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed gu
 
 ___
 
-## Spotifyd notes
+## Spotifyd
 
- > **Tip:** If you setup a Spodifyd configuration you wont need to switch manually using official client.
+ > **Tip:** If you setup Spodifyd with a configuration then you won't need to use the official Spotify client.
 
-### Arch Linux quick start guide:
+### Quick start guide for Arch Linux:
 
   1. Install Spotifyd package `sudo pacman -S spotifyd`
   2. Create a config directory `mkdir ~/.config/spotifyd`
