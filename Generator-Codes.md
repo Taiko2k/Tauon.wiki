@@ -108,6 +108,6 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Take 10 random tracks from the playlist Default | `s"Default" a st n10` |
 | Show loved tracks of artists Coldplay and Red Hot Chili Peppers in order of playcount from playlists Default and Downloads. <br> **Tip:** You can shorten the names and it will (probably) still return what you want. | `s"De" s"Do" a"Col" a"Red H" pt> l` &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |
 
-> **Note:** If you rename a targeted playlist, you will need to update any strings manually
+> **Note:** If you rename a targeted playlist, you will need to update any strings manually.
 
-> **Note:** If multiple playlists have the same name, just the first one will be selected
+> **Note:** If multiple playlists have the same name, just the first one will be selected.
