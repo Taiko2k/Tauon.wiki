@@ -15,7 +15,6 @@
 - Scroll hold speed of main playlist is somewhat CPU speed bound (fixed with other scroll bars)
 - Coloured menu icons do not show with coloured background or UI scaling
 - UI briefly glitches when background art changes on or off
-- Bottom panel title hiding has inconsistent behaviour
 - UI presents track transitions a few seconds before actual end of track
 - Force closing can result in various changes not being saved
 - No support for RTL localisation
