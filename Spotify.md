@@ -35,9 +35,11 @@ Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed gu
  - Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client, the Spotify web player or a 3rd party client like [Spotifyd](https://github.com/Spotifyd/spotifyd).
  - Search is unreliable when searching using an album name. Try search for artist names only.
 
+___
+
 ## Spotifyd notes
 
- - If you setup a Spodifyd configuration you wont need to switch using official Client.
+ > **Tip:** If you setup a Spodifyd configuration you wont need to switch manually using official Client.
 
 ### Arch Linux quick start guide:
 
