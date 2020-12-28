@@ -37,6 +37,27 @@ Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed gu
 
 ## Spotifyd notes
 
- - If you setup a Spodifyd configuration you wont need to switch using official Client. See Spotifyd [readme](https://github.com/Spotifyd/spotifyd/blob/master/README.md) for details.
+ - If you setup a Spodifyd configuration you wont need to switch using official Client.
 
- > **Note:** As of this writing, the master Spotifyd branch uses TOML formatting in the config file (uses " quotes around strings), but the current release version (v0.2.24) does not yet (don't use quotes around strings).
+### Arch Linux quick start guide:
+
+  1. Install Spotifyd package `sudo pacman -S spotifyd`
+  2. Create a config directory `mkdir ~/.config/spotifyd`
+  3. `cd ~/.config/spotifyd`
+  4. Create a config file `gedit spotifyd.conf`. See example config file below, and/or refer to the [official readme](https://github.com/Spotifyd/spotifyd/blob/master/README.md).
+  5. Enable the Spotifyd service: `systemctl enable --user spotifyd.service`
+  6. Finally, start the service: `systemctl start --user spotifyd.service`
+
+### Example config
+
+> **Note:** The the time of this writing, the current release version does not yet use TOML formatting, but the master branch does. Therefore 
+if using Spotifyd <= v0.2.24, omit the quotes around strings.
+
+```TOML
+[global]
+username = "yourusername"
+password = "yourpassword"
+backend = "pulseaudio"
+bitrate = 160
+device_type = "computer"
+```
