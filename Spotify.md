@@ -55,8 +55,8 @@ if using Spotifyd <= v0.2.24, omit the quotes around strings.
 
 ```TOML
 [global]
-username = "yourusername"
-password = "yourpassword"
+username = "yourspotifyusername"
+password = "yourspotifypassword"
 backend = "pulseaudio"
 bitrate = 160
 device_type = "computer"
