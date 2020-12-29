@@ -6,7 +6,7 @@ You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](htt
 2. In Tauon, to go `MENU` > `Settings` > `Accounts` and click the tab button for your server type.
 3. Fill the relevant fields with your account information. Then click the `Import music to playlist` button.
 
-> **Note:** This playlist will **not** auto synchronize. To update, simply the playlist tab and click `Regenerate`.
+> **Note:** This playlist will **not** auto synchronize. To update, right click the playlist tab and click `Regenerate`.
 
 > **Note:** Server side playlists are currently not supported.
 
