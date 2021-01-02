@@ -9,7 +9,7 @@ API point is `/api1/`. So for example full URL would be for example `http://loca
  - **Playlist ID**: Identifies a unique playlist. (str)
  - **Track ID**: Identifies a unique track database entry. May appear multiple times in a playlist. (int)
  - **Album ID**: Identifies a block within a playlist. **Only unique in the context of a single playlist.** (int)
- - **Position**: An index position within a playlist. (int)
+ - **Position**: An index position within a playlist. (int) (Album ID is the position of the first track of the album in the playlist)
 
 ## API
 
