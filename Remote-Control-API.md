@@ -160,4 +160,4 @@ Returns JSON
 ### Streaming
 
 - `file/<Track ID>` Return raw audio file. Network tracks not supported. CUE sheets not supported. You can check the `can_download` track property.
-- `playinghit/<Track ID>` Causes play time to increment. Hit continuously while playing. Period must be less than 5 seconds.
+- `playinghit/<Track ID>` Causes play time to increment. Hit continuously while playing. Period must be less than 5 seconds. A period of 3 seconds is suggested.
