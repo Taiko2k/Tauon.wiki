@@ -3,7 +3,7 @@ By default, the Flatpak install will run in a restricted sandbox. However for so
 #### Provide access to all host files:  
 `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=host`
 
-> **Important:** If the flatpak is installed as ***user*** instead of ***system***, run any override commands without `sudo` and include the `--user` flag. So, grant access to all host files becomes `flatpak override --user com.github.taiko2k.tauonmb --filesystem=host`
+> **Important:** If the flatpak is installed as ***user*** instead of ***system***, run any override commands without `sudo` and include the `--user` flag. So, the above command becomes `flatpak override --user com.github.taiko2k.tauonmb --filesystem=host`
 
 #### Allow file access to a specific path:  
 `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=/mnt/example/mymusic/`
