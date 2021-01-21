@@ -2,8 +2,8 @@ To enable support for these in desktop Tauon Music Box, go to MENU > Settings > 
 
 ## Known remote apps
 
-| App        | Actively developed? | Quality | Supports lyrics? | Supports streaming? |
+| App        | Actively developed? | Supports lyrics? | Supports streaming? |
 | ------------- |:-------------:| :-----:| ---- | ---- |
-| [Tauon Music Remote by Taiko2k](https://github.com/Taiko2k/TauonMusicRemote) | No | Beta | No | Yes |
-| [Tauon Remote by sultannaja](https://github.com/sultannamja/tauonremote_android) | Yes | Alpha | Yes | No |
+| [Tauon Music Remote by Taiko2k](https://github.com/Taiko2k/TauonMusicRemote) | No | No | Yes |
+| [Tauon Remote by sultannaja](https://github.com/sultannamja/tauonremote_android) | Yes | Yes | No |
 
