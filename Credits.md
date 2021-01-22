@@ -7,6 +7,7 @@
  - gSilas (Sorting bug fix)
  - RomanHargrave (GStreamer pipeline)
  - krateng (Maloja native support)
+ - ritlew (Jellyfin support)
 
 #### Translation contributions
 
