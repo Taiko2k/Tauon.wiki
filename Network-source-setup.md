@@ -10,7 +10,7 @@ You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](htt
 
 > **Note:** Server side playlists are currently not supported.
 
-> **PLEX / Transcode note**: The GStreamer backend works well with seeking *http* sources that have a "content-length" header, but if this isn't present such as in the case of a live transcoded source (PLEX always does this), then seeking directly is not possible. Tauon will work around this by downloading the whole file on seek, but if you find this inconvenient, consider switching to the Phazor backend which can seek without needing to re-download content in this case. (You can switch by going `MENU` > `Setting...` > `Audio` and selecting `PHAzOR`) 
+> **Audio note**: The different audio backends in Tauon may perform better or worse depending on the particular server and configuration. If you encounter issues with audio, such as not being able to seek, try switch the backend to the other one (You can switch by going `MENU` > `Setting...` > `Audio` and choosing `PHAzOR` or `GStreamer`) 
 
 > **Warning:** Having multiple source servers of the same type is **not** supported. If you switch or reset your server, you **must** remove all existing network tracks before importing again. You can do this by going `MENU` > `Database...` > `Remove Network Tracks`.
 
