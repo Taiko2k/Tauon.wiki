@@ -12,6 +12,7 @@ Delete your user `input.txt` file to reset to defaults. You may want to do this 
 |***Go to playing***                   | <kbd>"</kbd> |
 |***Go to last playing***                   | <kbd>Ctrl</kbd> + <kbd>"</kbd> |
 |***Random Track***                   | <kbd>;</kbd> 
+|***Random Album*** | <kbd>Alt</kbd> + <kbd>;</kbd> |
 |***Random Track Random Start***                   | <kbd>/</kbd>
 |***Revert to previous track***                   | <kbd>Shift</kbd> + <kbd>/</kbd>
 |***Cycle playlists***        | <kbd>Left</kbd> and <kbd>Right</kbd>
