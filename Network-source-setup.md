@@ -10,7 +10,9 @@ You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](htt
 
 > **Note:** Server side playlists are currently not supported.
 
-> **Audio note**: The different audio backends in Tauon may perform better or worse depending on the particular server and configuration. If you encounter issues with audio, such as not being able to seek, try switch the backend to the other one (You can switch by going `MENU` > `Setting...` > `Audio` and choosing `PHAzOR` or `GStreamer`) 
+> **Airsonic + Last.fm Note:** If last.fm is enabled on both the Airsonic server and Tauon, you'll get double scrobbles. In this scenario, make sure to disable one or the other's last.fm scrobbling. [Applies since v6.4.10]
+
+> **Audio note**: The different audio backends in Tauon may perform better or worse depending on the particular server and configuration. If you encounter issues with audio, such as not being able to seek, try switching the backend to see if the other behaves better. (You can switch by going `MENU` > `Setting...` > `Audio` and choosing `PHAzOR` or `GStreamer`) 
 
 > **Warning:** Having multiple source servers of the same type is **not** supported. If you switch or reset your server, you **must** remove all existing network tracks before importing again. You can do this by going `MENU` > `Database...` > `Remove Network Tracks`.
 
