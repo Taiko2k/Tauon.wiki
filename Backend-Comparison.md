@@ -25,6 +25,7 @@ ___
 | **Output selector** | Yes** (Broken?) | Yes (PulseAudio only) |
 | **Seeking over network** | Yes (Except transcodes) | Partial (Must wait to buffer) | 
 | **EQ** | Yes | No |
+| **Tracker support** | | Yes (added v6.5.0) |
 
 > **\*** MP3 can be gapless when encoded using LAME.
 
