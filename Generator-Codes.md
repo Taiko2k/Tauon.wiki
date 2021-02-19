@@ -1,10 +1,10 @@
 It's possible to set a playlist's contents to be determined by a ***generator***, that being, a set of ***codes*** you can use that represent functions that will be applied to make a playlist. This is analogous to **smart playlist** features of other music players.
 
-You can create/edit a playlist generator code by *right clicking* a playlist tab, select `Rename`, then press <kbd>Tab</kbd>. 
+ - You can create/edit a playlist's generator code by using the shortcut <kbd>Ctrl</kbd> + <kbd>E</kbd>. 
 
-If you create a new playlist by selecting `Generate...` or from the **global search**, the new playlist will have an applicable code already applied. 
+ - If you create a new playlist by selecting `Generate...` or from the **global search**, the new playlist will have an applicable code already applied. 
 
-A generator can triggered either manually by right clicking a playlist tab and clicking `Regenerate` ***or*** be triggered automatically by including generator code `auto`.
+ - A generator can triggered either manually by right clicking a playlist tab and clicking `Regenerate` ***or*** be triggered automatically by including generator code `auto`.
 
 
 # Code Format
