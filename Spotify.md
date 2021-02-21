@@ -4,19 +4,11 @@ This feature allows for the importing, searching and playback control of Spotify
 
 > **Note:** Controlling playback of tracks will only work with a Spotify **premium account**.
 
-## Setup tutorial
-
-In order for Spotify features to function, you will need to setup access to the Spotify API and authorise the application with your account.
-
-> **:warning: Update:** As of v6.5.1 only steps **1**, **6** and **7** are required.
+## Setup
 
 1. In Tauon Music Box, open the account settings under `MENU` > `Settings` > `Accounts` > `Spotify`.
-2. In your web browser navigate to the [Spotify developer dashboard](https://developer.spotify.com/dashboard/applications) and log in.
-3. Click `Create an App` and fill in the fields to proceed.
-4. Go to `Edit Settings`, and under `Redirect URIs` add the following: `http://localhost:7811/spotredir`. Then click `Save`.
-5. Back in the dashboard page, copy the **Client ID** and **Client Secret** keys into the corresponding fields in Tauon Music Box.
-6. Click the `Authorise` button. You will be redirected to Spotify to log in.
-7. Finally, click the **`Enable`** toggle next to the Spotify tab to toggle on the Spotify specific features.
+2. Click the `Authorise` button. You will be redirected to Spotify to log in.
+3. Then click the **`Enable`** toggle next to the Spotify tab to toggle on the Spotify specific features.
 
 ## What you can do
 
