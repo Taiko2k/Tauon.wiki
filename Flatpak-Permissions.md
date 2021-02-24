@@ -22,7 +22,7 @@ Restart the app if open for changes to take effect.
 #### Flatpak Tauon to non-Flatpack Discord:  
 `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
 
-> **Note**: From then on, you will need to have Discord running before starting Tauon for RP to work.
+> **Note**: You may need to have Tauon running *before* Discord for RP to work, or vice-versa.
 
 #### Non-Flatpak Tauon to Flatpak Discord:
 
