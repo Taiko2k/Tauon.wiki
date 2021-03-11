@@ -1,7 +1,3 @@
-### Browsing existing custom themes
-
-You can find a list of known community made themes on the main Tauon Music Box site [here](https://tauonmusicbox.rocks/#themes).
-
 ### Installing a custom theme
 
 To install a custom theme (`.ttheme` file), place it in the `theme` folder inside Tauon's **user data folder**.
