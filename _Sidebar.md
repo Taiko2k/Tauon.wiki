@@ -42,3 +42,4 @@
  - [Flatpak Permissions](https://github.com/Taiko2k/TauonMusicBox/wiki/Flatpak-Permissions)
  - [Snap Permissions](https://github.com/Taiko2k/TauonMusicBox/wiki/Snap-Permissions)
  - [ARM / Raspberry Pi](https://github.com/Taiko2k/TauonMusicBox/wiki/Raspberry-Pi)
+ - [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI)
