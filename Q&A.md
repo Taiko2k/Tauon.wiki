@@ -20,7 +20,7 @@ Being on the slightly heavier side for CPU usage, this app may not be suitable f
 
 **Q: Does Tauon Music Box respect my privacy?**
 
-User privacy has been a design priority. See [Privacy and Network Access](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
+User privacy has been a design priority. See [Privacy and Network Access](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access).
 
 
 **Q: Amazing. Are there any reasons I wouldn't want to use this player?**
@@ -41,11 +41,7 @@ It's using a custom GPU accelerated UI written in Python built upon SDL2 with de
 
 **Q: Are HiDPI displays supported?**
 
-By default, Tauon will apply a UI scale based on your xft-dpi setting. You can manually adjust the scale Tauon uses by going `MENU` > `Settings...` > `Window` and adjusting the slider. There may be various issues that need work.
-
-> **Tip:** If album art tends to look too small, consider enabling the setting `Zoom album art to fit` under `Settings...` > `View`.
-
-> **Tip:** If text in the tracklist seems vertically off-centre, consider tweaking the setting `Baseline offset` under `Settings...` > `Tracklist` to whatever looks visually best to you.
+Yes there has been work done toward this. See [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI).
 
 **Q: Can I run under Wayland?**
 
