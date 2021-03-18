@@ -8,6 +8,11 @@ Then, make sure the setting "*Read/write files on removable storage devices*" is
 
 ![Screenshot from 2020-05-11 22-30-37-cropped-cropped](https://user-images.githubusercontent.com/17271572/81552341-734e8980-93d7-11ea-9abb-0ea3c034dada.jpg)
 
+This can also be accomplished on the terminal with the following.
+
+`sudo snap connect tauon:removable-media :removable-media`
+
+
 ____
 
 > **Details:** This setting extends access to `/media`, `/run/media` and `/mnt`.
