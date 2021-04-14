@@ -22,7 +22,6 @@
 #### Root cause unknown:
 
  - Device selector randomly lists no devices (GStreamer)
- - Song skips through to end on resume (Phazor / Pipewire?)
 
 #### Known cause is (likely) 3rd party:
 
