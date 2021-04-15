@@ -30,6 +30,7 @@ API point is `/api1/`. So for example full URL would be for example `http://loca
  - `back`
  - `seek1k/<n>` where **\<n\>** is an int in range 0 to 1000.
  - `setvolume/<n>` where **\<n\>** is an int in range 0 to 100.
+ - `setvolumerel/<n>` Relative adjustment where **\<n\>** is an int in range -100 to 100. [Added in v6.6.0]
  - `start/<Playlist ID>/<Position>` Begins playback in playlist at track index position in playlist.
 
 ### Toggle modes
