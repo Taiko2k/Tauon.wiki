@@ -4,6 +4,7 @@
  - [Translations](https://github.com/Taiko2k/tauonmb/wiki/Translations)
  - [Privacy](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
  - [Snap/Flatpak Notes](https://github.com/Taiko2k/TauonMusicBox/wiki/Sandboxing-Quirks)
+ - [Discord Rich Presence](https://github.com/Taiko2k/TauonMusicBox/wiki/Discord-RP)
  - [Audio Backend Comparison](https://github.com/Taiko2k/TauonMusicBox/wiki/Backend-Comparison)
  - [Credits](https://github.com/Taiko2k/TauonMusicBox/wiki/Credits)
 
