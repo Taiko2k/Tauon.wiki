@@ -2,6 +2,8 @@ Discord Rich Presence allows you to show your currently playing track in your Di
 
 To enable this functionality in Tauon, go MENU > Settings... > Function > (Page 2), and toggle on the setting "Enable Discord Rich Presence". 
 
+> **Note:** This function is not supported with Snap installations.
+
 ## Flatpak note
 
 Flatpak Tauon to Flatpak Discord should work as expected, however if you're using a host installed Discord (such as the `.deb` version) with Flatpak Tauon, you'll need to grant an extra permission:
