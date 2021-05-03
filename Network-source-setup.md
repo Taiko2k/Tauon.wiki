@@ -17,3 +17,6 @@ You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](htt
 > **Warning:** Having multiple source servers of the same type is **not** supported. If you switch or reset your server, you **must** remove all existing playlists containing tracks from that server type. To be sure all network type tracks have been removed, you can go `MENU` > `Database...` > `Remove Network Tracks`.
 
 > **AUR users:** For PLEX, install python-plexapi package from AUR.
+
+
+> **Tip:** You can connect to your **Nextcloud** using the Subsonic API via [Nextcloud Music](https://github.com/owncloud/music).
