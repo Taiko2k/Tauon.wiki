@@ -33,4 +33,4 @@ You can also specify the columns ***playing*** row colour by using a `+` like th
 
  - Some elements are hard-coded or are generated during runtime, so are not directly changeable from a custom theme.
  - Add the line `light-mode` if your theme is intended to be light. (Though light themes are not recommended)
- - Not all built in theme files are up to date with all possible fields. Consider referring to multiple themes when creating a new one, or just use an existing theme that is most close to your intended style as a template. In particular "Love light" and "Sunken" have additional complexity for defining colours of settings and dialogue boxes.
+ - Not all built in theme files are up to date with all possible fields. Consider referring to multiple themes when creating a new one, or just use an existing theme that is most close to your intended style as a template. In particular "Neon Love" and "Sunken" have additional complexity for defining colours of settings and dialogue boxes.
