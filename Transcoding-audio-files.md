@@ -9,9 +9,9 @@ The intended purpose is for easy compression and copying of music to a PMP/DAP o
 ## How to:
 
 1. Set **codec** and **bitrate** settings in `MENU` > `Settings...` > `Transcode`
-     - 64Kbps OPUS provides decent sound quality with small file size, but not many players are compatible with it.
+     - OPUS provides the best sound quality / size ratio, but not many players are compatible with it.
           > **Tip:** Enabling the **'write as .ogg extension'** setting will improve compatibility on Android
-     - 96kbps OGG, or 128kbs MP3 provide comparable quality and are more widely compatible.
+     - OGG and MP3 are more widely compatible.
 
      - The FLAC option should only be used to convert from other lossless audio files. Note that the generated picture will still be a lossy thumbnail, so you should delete it manually copy any original image to maintain quality.
 
