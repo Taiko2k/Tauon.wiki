@@ -1,4 +1,4 @@
-To enable support for these in desktop Tauon Music Box, go to MENU > Settings > Function > (Page 4) > Enable Server for Remote App.
+To enable support for these in desktop Tauon Music Box, go to MENU > Settings > Function > (Page 4) > Enable Remote Control.
 
 ## Known remote apps
 
