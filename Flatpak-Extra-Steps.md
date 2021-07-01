@@ -1,3 +1,5 @@
+> This page will be valid as of **v6.6.1**
+
 This page provides extra configuration steps to help you get the most out of a Flatpak install of Tauon. This page will assume you already have the Tauon Flatpak installed.
 
 Topics covered:
