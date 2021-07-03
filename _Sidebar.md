@@ -1,12 +1,11 @@
 #### Main
 
  - [Q&A](https://github.com/Taiko2k/tauonmb/wiki/Q&A)
- - [Translations](https://github.com/Taiko2k/tauonmb/wiki/Translations)
- - [Privacy](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
- - [Flatpak Extra Steps](https://github.com/Taiko2k/TauonMusicBox/wiki/Flatpak-Extra-Steps)
+ - [**Flatpak Extra Steps**](https://github.com/Taiko2k/TauonMusicBox/wiki/Flatpak-Extra-Steps)
  - [Snap Sandbox Notes](https://github.com/Taiko2k/TauonMusicBox/wiki/Sandboxing-Quirks)
  - [Discord Rich Presence](https://github.com/Taiko2k/TauonMusicBox/wiki/Discord-RP)
  - [Audio Backend Comparison](https://github.com/Taiko2k/TauonMusicBox/wiki/Backend-Comparison)
+ - [Privacy](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
  - [Credits](https://github.com/Taiko2k/TauonMusicBox/wiki/Credits)
 
 #### Advanced features
@@ -32,6 +31,7 @@
 
 #### Development Related
 
+ - [Translations](https://github.com/Taiko2k/tauonmb/wiki/Translations)
  - [Known Issues](https://github.com/Taiko2k/tauonmb/wiki/Known-Issues)
  - [Manual Setup](https://github.com/Taiko2k/tauonmb/wiki/Manual-Setup)
 
