@@ -6,6 +6,6 @@ Therefore in order to keep track of these, you must not change the filename outs
 
 ## Recovering playcounts of an album
 
-If you *do* lose the playtimes of an album, you can try getting them back by using the `Vacuum Playtimes` feature available from the *folder title context menu* while holding <kbd>Shift</kbd>. This function will take playtimes of any matching track in the database while ignoring the filename.
+If you *do* lose the playtimes of an album, you can try getting them back by using the `Vacuum Playtimes` feature available from the *folder title context menu* while holding <kbd>Shift</kbd>. This function will take playtimes of any matching track in the database while **ignoring** the filename.
 
 
