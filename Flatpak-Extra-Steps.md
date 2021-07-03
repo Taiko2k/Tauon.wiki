@@ -1,11 +1,8 @@
-> This page will be valid as of **v6.6.1**
-
 This page provides extra configuration steps to help you get the most out of a Flatpak install of Tauon. This page will assume you already have the Tauon Flatpak installed.
 
 Topics covered:
 
  - [Granting file access](#granting-file-access)
- - [Additional Codecs](#additional-codecs)
  - [Edit with Picard](#edit-with-picard)
  - [CJK Fonts](#CJK-Fonts)
  - [Discord Rich Presence](#discord-rich-presence)
@@ -21,12 +18,6 @@ To check, run `flatpak list`, then check the **Installation** column for Tauon M
 By default, file access is only granted for *xdg-music* and *xdg-downloads*, for any other location such as music from another drive mounted elsewhere, you'll need to grant explicit permission:
 
 Run: `flatpak override --user com.github.taiko2k.tauonmb --filesystem=/mnt/mymusic/` where */mnt/mymusic/* is the path to your music collection. 
-
-## Additional Codecs
-
-Some *less free* codecs are excluded from a default install. For maximum codec support (such as `.wma` and `.ape`), you can manually install an extension:
-
-`flatpak install --user flathub org.freedesktop.Platform.ffmpeg-full//20.08`
 
 ## Edit with Picard
 
