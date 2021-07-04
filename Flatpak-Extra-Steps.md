@@ -4,7 +4,6 @@ Topics covered:
 
  - [Granting file access](#granting-file-access)
  - [Edit with Picard](#edit-with-picard)
- - [CJK Fonts](#CJK-Fonts)
  - [Discord Rich Presence](#discord-rich-presence)
 
 ## Before running flatpak commands: Determine if installed as USER or SYSTEM
@@ -26,15 +25,6 @@ In order to be able to use the *Edit with Picard* feature, Tauon needs to be abl
 `flatpak override --user com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
 
 Note that only ***host*** installed Picard will work. Picard installed using Flatpak will not be detected.
-
-## CJK Fonts
-
-If you commonly use metadata tagged with CJK characters and you want intended look of CJK characters in Tauon, you should install the Noto Sans CJK font onto your host system. Common names for this package:
-
- - Arch Linux: `noto-fonts-cjk`
- - Ubuntu/Debain: `fonts-noto-cjk fonts-noto-cjk-extra`
-
-By default Tauon will select the font style as Japanese
 
 ## Discord Rich Presence
 
