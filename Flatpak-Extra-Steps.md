@@ -18,6 +18,8 @@ By default, file access is only granted for *xdg-music* and *xdg-downloads*, for
 
 Run: `flatpak override --user com.github.taiko2k.tauonmb --filesystem=/mnt/mymusic/` where */mnt/mymusic/* is the path to your music collection. 
 
+If Tauon is running, close and re-open to apply the change.
+
 ## Edit with Picard
 
 In order to be able to use the *Edit with Picard* feature, Tauon needs to be able to run commands on your host system, for this you'll need to grant ***full sandbox escape***. To do so, run:
