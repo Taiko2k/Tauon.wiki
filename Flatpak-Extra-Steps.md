@@ -50,4 +50,4 @@ No special configuration should be necessary.
 
 If you later want to revert to the default permissions, run:
 
-`flatpak override -user com.github.taiko2k.tauonmb --reset`
+`flatpak override --user com.github.taiko2k.tauonmb --reset`
