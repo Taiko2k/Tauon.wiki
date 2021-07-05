@@ -4,9 +4,11 @@ It is possible to install Tauon on ARM. (Tested on a Raspberry Pi 4. It runs jus
 
 First, you will need Flatpak installed.
 
-#### Installing Flatpak on Raspbian // :warning: Raspbian is no longer supported since 32bit ARM support has been dropped by the runtime. 
+#### Installing Flatpak on Raspberry Pi OS  (Raspbian)
  1. `apt install flatpak`
  2. `flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo`
+
+> **Note**: Flathub has phased out support for 32bit ARM, so you will need 64bit version of Raspberry Pi OS to use this.
 
 #### Installing Flatpak on Manjaro:
  1. `sudo pacman -S flatpak`
