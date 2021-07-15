@@ -112,4 +112,4 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 
 > **Note:** If multiple playlists have the same name, just the first one will be selected.
 
-> **Important:** Its best to keep your source playlists as the top/leftmost playlists in the panel/top-tab-bar, appearing before the generator. If you have a main library playlist, keep it as the first playlist.
+> **Important:** Its best to keep your source playlists as the top/leftmost playlists in the panel/top-tab-bar, appearing before any generator playlists. If you have a main library playlist, keep it as the first playlist.
