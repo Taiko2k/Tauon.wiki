@@ -6,7 +6,7 @@ This guide may be out of date and not list exact steps. You can reference the PK
 - Python 3 >= 3.5
 - SDL >= **2.0.5**
 - SDL_Image
-- Python Pillow
+- Python PillowIt's mentioned in the Q&A section of the Wiki
 - Python Stagger https://github.com/lorentey/stagger
 - Python hsaudiotag https://github.com/hsoft/hsaudiotag
 - Python pylast >= **3.1.0**
@@ -37,7 +37,7 @@ Something like this:
  4. `pip3 install --user -r requirements.txt` (or install these in a virtual env)
  5. Run using `python3 tauon.py`
 
-## Development setup in Windows
+## Development setup in Windows (out of date)
 
 > **Note:** Windows may not be fully supported in any given version. Instructions may be out of date
 
