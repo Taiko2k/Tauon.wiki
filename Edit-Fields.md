@@ -4,7 +4,7 @@ This feature allows you to edit field metadata in Tauons **local database**. Imp
 
 Changes made using this function can be reverted by using the *Reload Metadata* function.
 
-> **Tip**: If you wish to permanently edit metadata it is recommended ***not*** to use this feature, but instead use an external tag editor to edit files tags, then in Tauon use the *Reload Metadata* function. See also the *Edit With Picard* function.
+> **Tip**: If you wish to permanently edit metadata, it is recommended ***not*** to use this feature, but instead use an external tag editor to edit files tags, then in Tauon use the *Reload Metadata* function. See also the *Edit With Picard* function.
 
 > **Note**: Using this feature may reduce the effectiveness of playlist exports and subsequent re-imports into different players.
 
