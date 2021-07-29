@@ -1,3 +1,5 @@
+> Added in v6.6.2
+
 This feature allows you to edit field metadata in Tauons **local database**. Importantly, this does not write data back to tags in audio files.
 
 Changes made using this function can be reverted by using the *Reload Metadata* function.
