@@ -13,5 +13,3 @@ This feature allows you to edit field metadata in Tauons local database, with op
 2. Make changes to a field, then press ***Enter*** to apply the change to that field.
 
 3. (Optional) Press the "WRITE TAGS" button to save changes to physical audio files. Otherwise changes will be in local database only.
-
-> **Tip**: If editing single tracks at a time, you can press **Up** and **Down** keys to move selection to next and previous tracks. Remember to press **Enter** in any field you want changes made to. 
