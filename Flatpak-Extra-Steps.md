@@ -49,6 +49,8 @@ In order to be able to use the *Edit with Picard* feature, Tauon needs to be abl
 
 `flatpak override --user com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
 
+> **Note**: Omit `--user` and run as sudo if Tauon was installed to system rather than user
+
 Note that only ***host*** installed Picard will work. Picard installed using Flatpak will not be detected.
 
 ## Discord Rich Presence
@@ -57,11 +59,15 @@ Note that only ***host*** installed Picard will work. Picard installed using Fla
 
 `flatpak override --user com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
 
+> **Note**: Omit `--user` and run as sudo if Tauon was installed to system rather than user
+
 > **Note**: You may need to have Tauon running *before* Discord for RP to work, or vice-versa.
 
 #### Non-Flatpak Tauon to Flatpak Discord:
 
  `ln -sf {app/com.discordapp.Discord,$XDG_RUNTIME_DIR}/discord-ipc-0`
+
+> **Note**: Omit `--user` and run as sudo if Tauon was installed to system rather than user
 
 > **Note**: Effect may be lost on system reboot. Run before starting Tauon.
 
@@ -74,3 +80,5 @@ No special configuration should be necessary.
 If you later want to revert to the default permissions, run:
 
 `flatpak override --user com.github.taiko2k.tauonmb --reset`
+
+> **Note**: Omit `--user` and run as sudo if Tauon was installed to system rather than user
