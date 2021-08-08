@@ -2,11 +2,32 @@ This page provides extra configuration steps to help you get the most out of a F
 
 Topics covered:
 
- - [Granting file access](#granting-file-access)
+ - [Granting file access](#gui-way-using-flatseal) (GUI Way)
+ - [Granting file access](#granting-file-access) (Terminal way)
  - [Edit with Picard](#edit-with-picard)
  - [Discord Rich Presence](#discord-rich-presence)
 
-## Before running flatpak commands: Determine if installed as USER or SYSTEM
+## GUI Way using Flatseal.
+
+You can apply file permission easily using Flatseal
+
+ 1. Install Flatseal (e.g. using your system store app)
+    
+    ![Screenshot from 2021-08-09 01-25-30](https://user-images.githubusercontent.com/17271572/128633615-8a20307a-1628-41fd-94aa-e1ee1e24df8f.png)
+
+ 2. Open Flatseal, Select Tauon in the left panel, then in the right panel scroll down to the **Filesystem** section.
+
+    ![Screenshot from 2021-08-09 01-29-14](https://user-images.githubusercontent.com/17271572/128633614-d630b827-6570-42d9-bfe4-33adeb8fe763.png)
+
+ 3. There you can check either:
+    - All system files
+    - All user files
+    - Add a custom filepath to ***Other Files*** (Recommended for the security concious)  
+
+ 4. Done! You can now close Flatseal and re-open Tauon Music Box.
+___
+
+# Terminal way: Before running flatpak commands, determine if installed as USER or SYSTEM
 
 Okay before we run any commands we need to check if the app was installed as USER or SYSTEM since commands on this page are for a USER type installation. If yours is SYSTEM, then omit the `--user` flag and run as `sudo`.
 
