@@ -2,7 +2,7 @@ This page provides extra configuration steps to help you get the most out of a F
 
 Topics covered:
 
- - [Granting file access](#gui-way-using-flatseal) (GUI Way)
+ - [Granting file access](#gui-way-using-flatseal) (GUI way)
  - [Granting file access](#granting-file-access) (Terminal way)
  - [Edit with Picard](#edit-with-picard)
  - [Discord Rich Presence](#discord-rich-presence)
