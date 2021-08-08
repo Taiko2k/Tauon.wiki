@@ -19,10 +19,10 @@ You can apply file permission easily using Flatseal.
 
     ![Screenshot from 2021-08-09 01-29-14](https://user-images.githubusercontent.com/17271572/128633614-d630b827-6570-42d9-bfe4-33adeb8fe763.png)
 
- 3. There you can check either:
+ 3. There you can check any of the following, its up to you:
     - All system files
     - All user files
-    - Add a custom filepath to ***Other Files*** (Recommended for the security concious)  
+    - Add a custom filepath to ***Other Files***
 
  4. Done! You can now close Flatseal and re-open Tauon Music Box.
 ___
