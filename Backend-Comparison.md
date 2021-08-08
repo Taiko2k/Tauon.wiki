@@ -28,5 +28,3 @@ ___
 | **Tracker support** | Partial | Yes |
 
 > **\*** MP3 can be gapless when encoded using LAME.
-
-> **Note:** Specifically, GStreamer here refers to Tauons implementation of GStreamer, not necessarily what GStreamer itself is potentially capable of.
