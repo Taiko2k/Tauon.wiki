@@ -1,6 +1,6 @@
 Tauon gives you the option of choosing between two different audio backends. A **GStreamer** based backed, and a custom built-in backend named **Phazor**.
 
-You can change the backend by going `MENU` > `Settings` > `Audio`. There you can select either `GStreamer` or `PHAzOR`. This change takes effect immediately.
+You can change the backend by going `MENU` > `Settings` > `Audio`. There you can select either **GStreamer** or **PHAzOR**. This change takes effect immediately.
 
 Feature support and stability differ between the two, so the best to choose may be up to your use case. 
 
