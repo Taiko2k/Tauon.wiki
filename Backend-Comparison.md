@@ -29,6 +29,4 @@ ___
 
 > **\*** MP3 can be gapless when encoded using LAME.
 
-> **\*\*** Can select PulseAudio devices. Can also specify a custom GStreamer output.
-
 > **Note:** Specifically, GStreamer here refers to Tauons implementation of GStreamer, not necessarily what GStreamer itself is potentially capable of.
