@@ -22,7 +22,7 @@ ___
 | **Fade on jump** | No | Optional |
 | **Smooth seek** | No | Yes | 
 | **Smooth volume** | No | Yes |
-| **Output selector** | Yes** (Broken?) | Yes (PulseAudio only) |
+| **Output selector** | Yes | Yes (PulseAudio only) |
 | **Seeking over network** | Yes (Except transcodes) | Partial (Must wait to buffer) | 
 | **EQ** | Yes | No |
 | **Tracker support** | Partial | Yes |
