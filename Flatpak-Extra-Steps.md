@@ -9,7 +9,7 @@ Topics covered:
 
 ## GUI Way using Flatseal.
 
-You can apply file permission easily using Flatseal
+You can apply file permission easily using Flatseal.
 
  1. Install Flatseal (e.g. using your system store app)
     
