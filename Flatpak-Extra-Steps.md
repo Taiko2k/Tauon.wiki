@@ -27,7 +27,9 @@ You can apply file permission easily using Flatseal.
  4. Done! You can now close Flatseal and re-open Tauon Music Box.
 ___
 
-# Terminal way: Before running flatpak commands, determine if installed as USER or SYSTEM
+# Terminal way
+
+## Before running flatpak commands, determine if installed as USER or SYSTEM
 
 Okay before we run any commands we need to check if the app was installed as USER or SYSTEM since commands on this page are for a USER type installation. If yours is SYSTEM, then omit the `--user` flag and run as `sudo`.
 
