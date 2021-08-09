@@ -2,7 +2,6 @@
 
  - [Q&A](https://github.com/Taiko2k/tauonmb/wiki/Q&A)
  - [Flatpak Extra Steps](https://github.com/Taiko2k/TauonMusicBox/wiki/Flatpak-Extra-Steps)
- - [Snap Sandbox Notes](https://github.com/Taiko2k/TauonMusicBox/wiki/Sandboxing-Quirks)
  - [Discord Rich Presence](https://github.com/Taiko2k/TauonMusicBox/wiki/Discord-RP)
  - [Audio Backend Comparison](https://github.com/Taiko2k/TauonMusicBox/wiki/Backend-Comparison)
  - [Privacy](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access)
