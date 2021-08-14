@@ -8,9 +8,9 @@ This feature allows for the importing, searching and playback control of Spotify
 
 1. Create an app in the [Spotify developer dashboard](https://developer.spotify.com/dashboard/applications).
 2. Edit the app settings adding the following **Redirect URL**: `http://localhost:7811/spotredir`. Make sure to scroll to the bottom and click **save**.
-3. Copy the **Client ID** and paste it in Tauon Music Box under `MENU` > `Settings` > `Accounts` > `Spotify`.
-2. Click the `Authorise` button. You will be redirected to Spotify to log in.
-3. Then click the **`Enable`** toggle next to the Spotify tab to toggle on the Spotify specific features.
+3. Copy the **Client ID**, then in Tauon Music Box, paste it under `MENU` > `Settings` > `Accounts` > `Spotify`.
+2. In that same settings section of Tauon Music Box, click the `Authorise` button. You will be redirected to Spotify to log in.
+3. Back in Tauon Music Box, click the **`Enable`** toggle next to the Spotify tab to toggle on the Spotify specific features.
 
 ## What you can do
 
