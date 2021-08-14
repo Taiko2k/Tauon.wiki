@@ -24,7 +24,7 @@ You can apply file permission easily using Flatseal.
     - All user files
     - Add a custom filepath to ***Other Files***
 
- 4. Done! You can now close Flatseal and re-open Tauon Music Box.
+ 4. Done! You can now close Flatseal and re-start Tauon Music Box.
 ___
 
 # Terminal way
