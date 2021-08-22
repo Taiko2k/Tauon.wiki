@@ -1,5 +1,3 @@
-> Added in v6.6.2
-
 This feature allows you to edit field metadata in Tauons local database, with optionally writing changes back to tags in files. 
 
 > **Warning**: If changes are not written to tags, there is risk of losing associated playcount, rating and love status, in the following conditions: (unless the same change is repeated)
