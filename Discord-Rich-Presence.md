@@ -4,6 +4,10 @@
 
 > **Flatpak users:** If you mix Flatpak and non-Flatpak versions of Tauon and Discord, see details [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Flatpak-Permissions#discord-rp).
 
+> **Nixpkgs users:** [Override](https://nixos.org/guides/nix-pills/nixpkgs-overriding-packages.html) the tauon package like this
+```nix
+tauon.override { withDiscordRPC = true; }
+```
 This feature allows you to show your playing track info as your discord game status. You will need a running discord desktop client.
 
 To enable:
