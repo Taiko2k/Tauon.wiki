@@ -4,7 +4,11 @@ Back when I was a Windows user, I had wanted to switch to GNU/Linux but there we
 
 **Q: Are there downloads for Windows?**
 
-Windows is no longer supported. Mainly due do packaging and licensing issues, plus being time consuming, I'd rather give full priority to making the experience great on Linux.
+No.
+
+**Q: Are there downloads for macOS?**
+
+No prebuilt binaries, but you can build from source on mac. See instructions [here](https://github.com/Taiko2k/TauonMusicBox/issues/577).
 
 **Q: Can this application handle large music collections?**
 
@@ -15,8 +19,6 @@ There's no hard limit to the number of tracks you can import, but to give a ball
 **Q: Is this application lightweight?**
 
 Depends on what you mean by that. The design goal has been to provide a smooth user experience. In terms of optimization of resource usage, this has not been as much of a priority as you may find with other projects. You can expect system RAM usage to be around 300MB with a medium sized music library, and VRAM usage to around 150MB.
-
-Being on the slightly heavier side for CPU usage, this app may not be suitable for laptops where power saving is a concern. 
 
 **Q: Does Tauon Music Box respect my privacy?**
 
