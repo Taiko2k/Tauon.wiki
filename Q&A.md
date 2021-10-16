@@ -8,7 +8,7 @@ No.
 
 **Q: Are there downloads for macOS?**
 
-No prebuilt binaries, but you can build from source on mac. See instructions [here](https://github.com/Taiko2k/TauonMusicBox/issues/577).
+No prebuilt binaries. Support for macOS in Tauon currently exists but is experimental and you will need to build from source. See instructions [here](https://github.com/Taiko2k/TauonMusicBox/issues/577).
 
 **Q: Can this application handle large music collections?**
 
