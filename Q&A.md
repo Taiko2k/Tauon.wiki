@@ -39,7 +39,7 @@ GPLv3+.
 
 **Q: What toolkit is this program using?**
 
-It's using a custom GPU accelerated UI written in Python built upon SDL2 with dependency on Cairo/GObject.
+It's using a custom GPU accelerated UI written in Python built upon SDL2 with dependency on Cairo/GTK.
 
 **Q: Are HiDPI displays supported?**
 
