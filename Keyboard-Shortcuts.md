@@ -16,7 +16,7 @@ Delete your user `input.txt` file to reset to defaults. You may want to do this 
 |***Random Track Random Start***                   | <kbd>/</kbd>
 |***Revert to previous track***                   | <kbd>Shift</kbd> + <kbd>/</kbd>
 |***Cycle playlists***        | <kbd>Left</kbd> and <kbd>Right</kbd>
-|***Volume UP/DOWN***         | <kbd>Shift</kbd> + <kbd>Up</kbd> / <kbd>Down</kbd>
+|***Volume UP/DOWN***         | <kbd>Ctrl</kbd> + <kbd>Up</kbd> / <kbd>Down</kbd>
 |***Undo delete***   | <kbd>Ctrl</kbd> + <kbd>Z</kbd>
 |***Back and Advance***       | <kbd>Shift</kbd> + <kbd>Left</kbd> / <kbd>Right</kbd>
 |***Toggle gallery keyboard mode***| <kbd>Tab</kbd> 
