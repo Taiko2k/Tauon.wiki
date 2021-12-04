@@ -39,6 +39,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Search genre | g"Rock" | You may want to combine multiple of these like `g"k-pop" g"j-pop"`  |
 | Search folder | p"downloads" | This can be a partial stem like `p"ingles/cold"`, a folder name, or a full folder path e.g. `p"/mnt/mymusic"`. <br>**Note:** Tracks must already be imported. |
 | Find in all | f"artist" | This produces the same results as the *find box*. Includes searching the filename and comment, but not lyrics or genre. |
+| **Find string in all** | fs"artist" | Same as above but for matching an exact sequence (Useful for searches where spaces are important) |
 | **Add by file type** | ext"flac" | You could also do `f".flac"` which will probably give you what you want since that includes searching the file name, but you would need this function to include, say, your Airsonic collection by doing `ext"sub"` | 
 | Add all tracks from selection | a | You will need this if you didn't perform any of the above searches |
 
