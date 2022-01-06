@@ -1,5 +1,7 @@
 Discord Rich Presence allows you to show your currently playing track as your Discord game status.
 
+### :warning: 2022/1 UPDATE: DISCORD RP POSSIBLY CURRENTLY BROKEN ON FLATPAK VERSION :warning:  
+
 To enable this functionality in Tauon, go MENU > Settings... > Function > (Page 2), and toggle on the setting "Enable Discord Rich Presence". 
 
 > **Note:** This function is not supported with Snap installations.
