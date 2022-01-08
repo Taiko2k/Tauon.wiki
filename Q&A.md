@@ -1,14 +1,22 @@
-**Q: Why did you create Tauon Music Box?**
-
-Back when I was a Windows user, I had wanted to switch to GNU/Linux but there were no music players to my liking at the time, so I decided to make my own. It was a way to help me transition to Linux and also a project for fun where I could experiment with different ideas I had. Originally it was developed just for myself but eventually I considered it good enough I could share it with other people.
-
 **Q: Are there downloads for Windows?**
 
 No.
 
+**Q: Why did you create Tauon Music Box?**
+
+Back when I was a Windows user, I had wanted to switch to GNU/Linux but there were no music players to my liking at the time, so I decided to make my own. It was a way to help me transition to Linux and also a project for fun where I could experiment with different ideas I had. Originally it was developed just for myself but eventually I considered it good enough I could share it with other people.
+
+**Q: I added new items to my home music folder, but they didn't then immediately show up in Tauon, why?**
+
+Tauon doesn't have background scanning. You need to either manually import items, or use the "Rescan Folders" function from a playlist tab context menu.
+
+
+**Q: Some of my albums don't have album art!**
+It's up to you to manage your library and provide them. For convenience, in Tauon, while playing a particular album, you can right click the album art viewport in the right side panel and select "Quick fetch cover art".
+
 **Q: Are there downloads for macOS?**
 
-No prebuilt binaries. Support for macOS in Tauon currently exists but is experimental and you will need to build from source. See instructions [here](https://github.com/Taiko2k/TauonMusicBox/issues/577).
+No prebuilt binaries. Support for macOS in Tauon currently *exists* but is experimental and you will need to build from source. See instructions [here](https://github.com/Taiko2k/TauonMusicBox/issues/577).
 
 **Q: Can this application handle large music collections?**
 
