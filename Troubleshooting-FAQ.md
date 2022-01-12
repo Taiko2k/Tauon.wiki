@@ -4,7 +4,7 @@ Try run `flatpak update`.
 
 **Q: I'm using an AUR installation and it broke after a big system update**
 
-In the event of a major `python` update, all python AUR packages need to be rebuilt. You can see which packages need to be rebuild by, as guide, using a command like this `pacman -Qoq /usr/lib/python3.9`.
+In the event of a major `python` update, all python AUR packages need to be rebuilt. You can see which packages need to be rebuild by, as guide, using a command like this `pacman -Qoq /usr/lib/python3.9` (replace 3.9 with the last version that was upgraded from).
 
 **Q: I added new items to my home music folder, but they didn't then immediately show up in Tauon, why?**
 
