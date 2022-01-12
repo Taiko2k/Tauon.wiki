@@ -1,18 +1,10 @@
-**Q: Are there downloads for Windows?**
-
-No.
-
 **Q: Why did you create Tauon Music Box?**
 
 Back when I was a Windows user, I had wanted to switch to GNU/Linux but there were no music players to my liking at the time, so I decided to make my own. It was a way to help me transition to Linux and also a project for fun where I could experiment with different ideas I had. Originally it was developed just for myself but eventually I considered it good enough I could share it with other people.
 
-**Q: I added new items to my home music folder, but they didn't then immediately show up in Tauon, why?**
+**Q: Are there downloads for Windows?**
 
-Tauon doesn't have background scanning. You need to either manually import items, or use the "Rescan Folders" function from a playlist tab context menu.
-
-**Q: Some of my albums don't have album art!**
-
-It's up to you to manage your library and provide them. For convenience, in Tauon, while playing a particular album, you can right click the album art viewport in the right side panel and select "Quick fetch cover art".
+No.
 
 **Q: Are there downloads for macOS?**
 
@@ -69,6 +61,7 @@ It was removed in order to focus development toward a fully free out-of-box feat
 
 If on an Arch based distro, either AUR or Flatpak. For other distros; Flatpak.
 
-**Q: Some of the thumbnails in the gallery aren't showing the right cover image, how to I change it?**
+**Q: How to I pronounce the name Tauon?**
 
-For every album, while playing, switch the image in the right side panel by left clicking on the image.
+Its intended to be pronounced *taw-on*. Not *2on* or *toron*. 
+
