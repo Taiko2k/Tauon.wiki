@@ -1,0 +1,20 @@
+**Q: I'm using Flatpak with NVIDIA and the window doesn't show on launch**
+
+Try run `flatpak update`.
+
+**Q: I'm using an AUR installation and it broke after a big system update**
+
+In the event of a major `python` update, all python AUR packages need to be rebuilt. You can see which packages need to be rebuild by, as guide, using a command like this `pacman -Qoq /usr/lib/python3.9`.
+
+**Q: I added new items to my home music folder, but they didn't then immediately show up in Tauon, why?**
+
+Tauon doesn't have background scanning. You need to either manually import items, or use the "Rescan Folders" function from a playlist tab context menu.
+
+
+**Q: Some of my albums don't have album art!**
+
+It's up to you to manage your library and provide them. For convenience, in Tauon, while playing a particular album, you can right click the album art viewport in the right side panel and select "Quick fetch cover art".
+
+**Q: Some of the thumbnails in the gallery aren't showing the right cover image, how to I change it?**
+
+For every album, while playing, switch the image in the right side panel by left clicking on the image.
