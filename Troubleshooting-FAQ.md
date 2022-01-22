@@ -1,6 +1,10 @@
-**Q: I'm using Flatpak with NVIDIA and the window doesn't show on launch**
+**Q: I'm using Flatpak with NVIDIA and the window just shows an empty border on launch**
 
 Try run `flatpak update`.
+
+**Q: I tried installing/updating the Flatpak but it gives error "Aborted due to failure..."**
+
+Try run: `sudo flatpak repair && flatpak repair --user && flatpak update`
 
 **Q: I'm using an AUR installation and it broke after a big system update**
 
