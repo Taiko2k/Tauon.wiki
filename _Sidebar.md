@@ -21,7 +21,6 @@
  - [Sync](https://github.com/Taiko2k/TauonMusicBox/wiki/Transcode-and-Sync)
  - [Lyrics](https://github.com/Taiko2k/TauonMusicBox/wiki/Lyrics)
  - [Guitar Chord Lyrics](https://github.com/Taiko2k/tauonmb/wiki/Guitar-Chord-Lyrics)
- - [Discord Rich Presence](https://github.com/Taiko2k/TauonMusicBox/wiki/Discord-Rich-Presence)
  - [Chromecast](https://github.com/Taiko2k/TauonMusicBox/wiki/Chromecast)
  - [Generators (Smart Playlists)](https://github.com/Taiko2k/TauonMusicBox/wiki/Generator-Codes)
 
