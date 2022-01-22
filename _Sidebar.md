@@ -1,6 +1,6 @@
 #### Main
 
- - [Q&A](https://github.com/Taiko2k/tauonmb/wiki/Q&A)
+ - [Project Q&A](https://github.com/Taiko2k/tauonmb/wiki/Q&A)
  - [Troubleshooting FAQ](https://github.com/Taiko2k/TauonMusicBox/wiki/Troubleshooting-FAQ)
  - [Flatpak Extra Steps](https://github.com/Taiko2k/TauonMusicBox/wiki/Flatpak-Extra-Steps)
  - [Discord Rich Presence](https://github.com/Taiko2k/TauonMusicBox/wiki/Discord-RP)
