@@ -46,7 +46,6 @@
 | Export Playlist Stats | Creates a text file with various statistics such as play time per artist. |
 | Transcode All | Applies the transcode function to all folders in playlist. [Transcoding](https://github.com/Taiko2k/tauonmb/wiki/Transcoding-for-PMP-DAP-Smartphone). |
 | Rescan Tags | Reload metadata from files for all tracks in playlist. |
-| Export XSFP | See [Export and Import Playlists](https://github.com/Taiko2k/tauonmb/wiki/Export-and-Import-Playlists)
 | Toggle Breaks | Toggle whether to show folder titles for this playlist. The keyboard shortcut for this is <kbd>F1</kbd>. |
 
 ### Track Menu
