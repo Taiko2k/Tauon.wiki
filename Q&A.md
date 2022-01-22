@@ -2,13 +2,17 @@
 
 Back when I was a Windows user, I had wanted to switch to GNU/Linux but there were no music players to my liking at the time, so I decided to make my own. It was a way to help me transition to Linux and also a project for fun where I could experiment with different ideas I had. Originally it was developed just for myself but eventually I considered it good enough I could share it with other people.
 
+**Q: Is this app free?**
+
+No. I mean yes it absolutely is! (Its GPLv3 licensed). But it would be great if you could consider becoming a supporter/sponsor while you find the app useful to you!
+
 **Q: Are there downloads for Windows?**
 
 No.
 
 **Q: Are there downloads for macOS?**
 
-No prebuilt binaries. Support for macOS in Tauon currently *exists* but is experimental and you will need to build from source. See instructions [here](https://github.com/Taiko2k/TauonMusicBox/issues/577).
+No prebuilt binaries. Support for macOS in Tauon currently *exists* but is experimental and you will need to build from source. See instructions [here](https://github.com/Taiko2k/TauonMusicBox/issues/577). Your luck may vary.
 
 **Q: Can this application handle large music collections?**
 
@@ -43,7 +47,7 @@ It's using a custom GPU accelerated UI written in Python built upon SDL2 with de
 
 **Q: Are HiDPI displays supported?**
 
-Yes there has been work done toward this. See [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI).
+Yes. See [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI).
 
 **Q: Can I run under Wayland?**
 
@@ -51,7 +55,7 @@ It should run fine under xwayland. As for native Wayland, support is dependent o
 
 **Q: What audio backend does this application use?**
 
-There are currently two maintained backends, a **GStreamer** based backend and a built in backend named **PHAzOR**.
+There are currently two maintained backends; a **GStreamer** based backend and a built in backend named **PHAzOR**.
 
 **Q: What happened to the BASS backend?**
 
