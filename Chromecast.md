@@ -7,7 +7,7 @@ This feature currently has some limitations as it leverages the existing **Radio
 Prerequisite:
 
  - Have an active Chromecast on the same network.
- - **[Non Flatpak users]** Have installed the optional package AUR: `python-pychromecast`
+ - **[Non Flatpak users]** Have installed the optional package AUR: `python-pychromecast` PIP: `pychromecast`.
 
 How to use:
    1. Go to MENU > Settings > Function (page 1) and enable the setting "Ready Broadcaster"
