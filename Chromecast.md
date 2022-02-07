@@ -6,7 +6,7 @@ This feature currently has some limitations as it leverages the existing **Radio
 
 Prerequisite:
 
- - Have a active Chromecast on the same network
+ - Have an active Chromecast on the same network.
  - **[Non Flatpak users]** Have installed the optional package AUR: `python-pychromecast`
 
 How to use:
