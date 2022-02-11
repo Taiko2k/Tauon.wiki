@@ -1,7 +1,5 @@
 Discord Rich Presence allows you to show your currently playing track as your Discord game status.
 
-### :warning: 2022/1 UPDATE: DISCORD RP POSSIBLY CURRENTLY BROKEN ON FLATPAK VERSION :warning:  
-
 > **AUR users:** Install AUR dependency `python-pypresence`. (Restart Tauon if running after installing)
 
 > **Flatpak users:** If you mix Flatpak and non-Flatpak versions of Tauon and Discord, see details [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Flatpak-Permissions#discord-rp).
