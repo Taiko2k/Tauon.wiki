@@ -2,28 +2,47 @@ Discord Rich Presence allows you to show your currently playing track as your Di
 
 > **AUR users:** Install AUR dependency `python-pypresence`. (Restart Tauon if running after installing)
 
-> **Flatpak users:** If you mix Flatpak and non-Flatpak versions of Tauon and Discord, see details [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Flatpak-Permissions#discord-rp).
-
-
-This feature allows you to show your playing track info as your discord game status. You will need a running discord desktop client.
-
 To enable:
 
  - Go to `MENU` > `Settings...` > `Function` > Page `4` > and tick `Enable Discord Rich Presence`.
 
 > **Note:** Status will only be displayed while a track is playing
 
-## Flatpak note
+# Flatpak
 
-Flatpak Tauon to Flatpak Discord should work as expected, however if you're using a host installed Discord with Flatpak Tauon, you'll need to grant an extra permission:
+Ahh okay this can be a little bit of a pain to get working. There are three main scenarios depending on how we are mixing Flatpak and host apps.
 
-1. First, run `flatpak list` and check if Tauon is installed as "System" or "User".
-2. Enable permission:
-    1. If it is "System", run command: `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
-    1. If it is "User", run command: `flatpak override --user com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
-3. When staring, one or the other of Discord or Tauon may need to be started *before* the other. Try fully exit both apps and test which order of starting allows RP to work.
+## Flatpak-Tauon to Host-Discord
 
-## Nix note
+Grant needed permission using the following: 
+
+ - `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
+ - `flatpak override --user com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
+
+(You can just run the one for the install type you're using if you know what you're doing)
+
+## Host-Tauon to Flatpak-Discord
+
+You need to create a certain link. This link will be lost on reboot, but you can set up a service to make it permanent. See [Discord/Unsandboxed Applications](https://github.com/flathub/com.discordapp.Discord/wiki/Rich-Precense-(discord-rpc)#unsandboxed-applications)
+
+## Flatpak-Tauon to Flatpak-Discord
+
+This *should* just work. If not see troubleshooting below:
+
+## Host-Tauon to Host-Discord
+
+Flatpak isn't involved, should just work.
+
+## Troubleshooting
+
+Make sure Discord is running first, then open Tauon after.
+
+If its still not working, try exit both apps, go to `/run/user` in your file browser. Do a search there for "discord" and delete anything with that in the name. Then start Discord, then start Tauon.
+
+If its still not working, then who knows :shrug: 
+
+
+# NixPkg
 
 **Nixpkgs users:** [Override](https://nixos.org/guides/nix-pills/nixpkgs-overriding-packages.html) the tauon package like this
 ```nix
