@@ -23,11 +23,11 @@ Grant needed permission using the following:
 
 ## Host-Tauon to Flatpak-Discord
 
-You need to create a certain link. This link will be lost on reboot, but you can set up a service to make it permanent. See [Discord/Unsandboxed Applications](https://github.com/flathub/com.discordapp.Discord/wiki/Rich-Precense-(discord-rpc)#unsandboxed-applications)
+You need to create a certain link. This link will be lost on reboot, but you can set up a service to make it permanent. See [Discord/Unsandboxed Applications](https://github.com/flathub/com.discordapp.Discord/wiki/Rich-Precense-(discord-rpc)#unsandboxed-applications) for details.
 
 ## Flatpak-Tauon to Flatpak-Discord
 
-This *should* just work. If not see troubleshooting below:
+This *should* just work. If not see troubleshooting below
 
 ## Host-Tauon to Host-Discord
 
