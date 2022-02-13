@@ -19,6 +19,8 @@ Grant needed permission using the following:
  - `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
  - `flatpak override --user com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
 
+Then restart Tauon.
+
 (You can just run the one for the install type you're using if you know what you're doing)
 
 ## Host-Tauon to Flatpak-Discord
