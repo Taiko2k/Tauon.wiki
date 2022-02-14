@@ -1,7 +1,5 @@
 Standard use of the application should not produce any network activity unless required by user action, settings or functioning of specific features.
 
-By **default** while either of the UI elements **Artist info panel** or **Artist list panel** are open, Tauon will gather artist data from available sources in the background. To disable this behaviour, uncheck the setting `Auto fetch artist data` under `MENU` > `Settings...` > `Function`.
-
 User data stored locally may be sent out as required such as in the following cases:
 
 - Opening the **'Artist info panel'** UI panel sends the artist name of the currently playing track to last.fm, fanart.tv, discogs.com* unless disabled.
