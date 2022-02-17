@@ -10,10 +10,6 @@ No. I mean yes it absolutely is! (Its GPLv3 licensed). But it would be great if 
 
 No.
 
-**Q: Are there downloads for macOS?**
-
-No prebuilt binaries. Support for macOS in Tauon currently *exists* but is experimental and you will need to build from source. See instructions [here](https://github.com/Taiko2k/TauonMusicBox/issues/577). Your luck may vary.
-
 **Q: Can this application handle large music collections?**
 
 Tauon Music Box is intended to work well with ***medium*** to large music libraries. However, if you have a *huge* number of tracks, you may notice longer load times and degraded UI performance in some elements such as search.
