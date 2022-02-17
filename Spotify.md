@@ -1,3 +1,5 @@
+> ⚠️ This feature has been deprecated and may be removed in a future version
+
 ## Overview
 
 This feature allows for the importing, searching and playback control of Spotify music.
