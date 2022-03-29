@@ -29,9 +29,9 @@ User privacy has been a design priority. See [Privacy and Network Access](https:
 
 Maybe? Here are some reasons I can think of.
 
- - You want minimal CPU and RAM usage. Tauon Music Box is a little on the high side and intended for desktop use.
  - You want a player that organises your music primarily on a library based paradigm. Tauon Music Box is playlist based.
  - You want an app that matches the visual style of your desktop environment. Tauon Music Box uses a custom user interface.
+ - You want a player that handles importing millions of tracks.
 
 **Q: What is the license?**
 
@@ -56,6 +56,10 @@ There are currently two maintained backends; a **GStreamer** based backend and a
 **Q: What happened to the BASS backend?**
 
 It was removed in order to focus development toward a fully free out-of-box feature set.
+
+**Q: What happened to Spotify support?**
+
+It was removed. It kind of sucked, especially with the limited search functionality provided by the Spotify API.
 
 **Q: Which installation method do you recommend?**
 
