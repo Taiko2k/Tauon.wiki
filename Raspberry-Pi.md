@@ -1,4 +1,4 @@
-It is possible to install Tauon on ARM. (Tested on a Raspberry Pi 4. It runs just about as badly as everything else :laughing:. But usable!)
+It is possible to install Tauon on 64bit ARM. (Tested on a Raspberry Pi 4)
 
 ## Installing using Flatpak
 
@@ -35,3 +35,7 @@ Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`.
 
 1. Install `base-devel`
 2. Install `tauon-music-box` from AUR
+
+# Troubleshooting
+
+If you get crackling audio on Raspberry Pi OS (Raspbian), try set the setting `always-ffmpeg` to `true` in Tauons config file. 
