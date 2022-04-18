@@ -65,8 +65,9 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | **Has cue sheet** | cue | Only keeps tracks that are part of a larger file | |
 | **Today's day of the year** | today | Includes release dates that match today's month and day. Tracks will need to have full date in date field | 
 | **Comment match** | com"bandcamp" | The `f""` code already includes searching the comment, but you can use this code to only search the comment. (Also this must be an exact match of a string segment and isn't fuzzy like `f"text"`) |  
-| Find and keep | ff"text" | Same as `f"text"` but for tracks already included. |
-| Find and exclude | fx"text" | Same as `ff"text"` but removes the matching tracks instead. |
+| Find and keep | ff"text" | Same as `f"text"` but only for tracks already included, discarding non-matches. |
+| Find and exclude | fx"text" | Same as `ff"text"` but removes matching tracks. |
+| Exclude playlist | px"playlistname" | Exclude tracks that appear in a particular playlist. (Added in v7.2.0) |
 
 ### Sorters
 
