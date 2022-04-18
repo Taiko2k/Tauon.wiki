@@ -67,7 +67,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | **Comment match** | com"bandcamp" | The `f""` code already includes searching the comment, but you can use this code to only search the comment. (Also this must be an exact match of a string segment and isn't fuzzy like `f"text"`) |  
 | Find and keep | ff"text" | Same as `f"text"` but only for tracks already included, discarding non-matches. |
 | Find and exclude | fx"text" | Same as `ff"text"` but removes matching tracks. |
-| Exclude playlist | px"playlistname" | Exclude tracks that appear in a particular playlist. (Added in v7.2.0) |
+| **Exclude playlist** | px"playlistname" | Exclude tracks that appear in a particular playlist. (Added in v7.2.0) |
 
 ### Sorters
 
