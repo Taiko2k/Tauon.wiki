@@ -47,15 +47,11 @@ Yes. See [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI).
 
 **Q: Can I run under Wayland?**
 
-It should run fine under xwayland. As for native Wayland, support is dependent on SDL2's Wayland support which is currently too broken for general use.
+It should run fine under xwayland. As for native Wayland, support is dependent on SDL2's Wayland support which isn't yet enabled by default yet.
 
-**Q: What audio backend does this application use?**
+**Q: What audio backend does this application use? Does it use GStreamer?**
 
-There are currently two maintained backends; a **GStreamer** based backend and a built in backend named **PHAzOR**.
-
-**Q: What happened to the BASS backend?**
-
-It was removed in order to focus development toward a fully free out-of-box feature set.
+It uses its own built in custom audio processing solution.
 
 **Q: How to I pronounce the name Tauon?**
 
