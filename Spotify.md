@@ -28,31 +28,6 @@ Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed gu
 
 ## Limitations
 
- - Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client, the Spotify web player or a 3rd party client like [Spotifyd](https://github.com/Spotifyd/spotifyd).
- - Search is unreliable when searching using an album name. Try search for artist names only.
+ - Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client, the Spotify web player or a 3rd party client like [Spotifyd](https://github.com/Spotifyd/spotifyd) (Though the official client gives more reliable performance with this feature).
+ - Search doesn't generate particularly useful results, especially when searching using an album name. Try search for artist names only.
 
-___
-
-## Spotifyd
-
- > **Tip:** If you setup Spodifyd with a configuration then you won't need to use the official Spotify client.
-
-### Quick start guide for Arch Linux:
-
-  1. Install Spotifyd package `sudo pacman -S spotifyd`
-  2. Create a config directory `mkdir ~/.config/spotifyd`
-  3. `cd ~/.config/spotifyd`
-  4. Create a config file `gedit spotifyd.conf`. See example config file below, and/or refer to the [official readme](https://github.com/Spotifyd/spotifyd/blob/master/README.md).
-  5. Enable the Spotifyd service: `systemctl enable --user spotifyd.service`
-  6. Start the service: `systemctl start --user spotifyd.service`
-
-### Example config
-
-```TOML
-[global]
-username = "yourspotifyusername"
-password = "yourspotifypassword"
-backend = "pulseaudio"
-bitrate = 160
-device_type = "computer"
-```
