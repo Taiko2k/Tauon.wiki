@@ -1,4 +1,4 @@
-> ⚠️ This feature has been deprecated and may be removed in a future version. Hold Shift in settings to reveal (under accounts)
+> ⚠️ This feature was hidden in v7.1.3. Hold Shift in settings to reveal (under accounts)
 
 ## Overview
 
