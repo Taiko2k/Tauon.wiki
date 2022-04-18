@@ -9,12 +9,12 @@ It's possible to set a playlist's contents to be determined by a ***generator***
 
 # Code Format
 
-The codes make up 4 step process: **Select** > **Search** > **Filter** > **Sort**. Only one *search* code is required at minimum.
+There are 4 types of codes: **Selectors**, **Searchers**, **Filters** and **Sorters**. Only one *search* code is required at minimum.
 
-In other words, the order to enter codes is:
+The order is important. Typically you:
 
  1. Select any particular playlists to restrict search scope to (optional)
- 2. Perform a search **or** simply add all tracks using `a`
+ 2. Perform a search **or** simply add all tracks using the `a` code
  3. Add any filters or sorters (optional)
 
 For example, if you wanted a playlist of all your loved tracks you could use: `a l`. If you wanted all loved tracks from only a specific playlist, you could use: `s"MyPlaylist" a l`
