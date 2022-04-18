@@ -24,7 +24,6 @@ Depends on what you mean by that. The design goal has been to provide a smooth u
 
 User privacy has been a design priority. See [Privacy and Network Access](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access).
 
-
 **Q: Amazing. Are there any reasons I wouldn't want to use this player?**
 
 Maybe? Here are some reasons I can think of.
