@@ -9,10 +9,12 @@ It's possible to set a playlist's contents to be determined by a ***generator***
 
 # Code Format
 
-The sequence to enter the codes is as follows:
+The codes make up 4 step process: **Select** > **Search** > **Filter** > **Sort**. Only one *search* code is required at minimum.
+
+In other words, the order to enter codes is:
 
  1. Select any particular playlists to restrict search scope to (optional)
- 2. Perform a search **or** add all tracks using `a`
+ 2. Perform a search **or** simply add all tracks using `a`
  3. Add any filters or sorters (optional)
 
 For example, if you wanted a playlist of all your loved tracks you could use: `a l`. If you wanted all loved tracks from only a specific playlist, you could use: `s"MyPlaylist" a l`
@@ -25,8 +27,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 |----------|:-------------:|------:|
 | Add playlist to selection | s"Name of Playlist" | If no selection is made, all playlists will be selected |
 | Clear selection | clr | Selects all playlists as per above rule |
-| Select current playlist | self | Makes the selection the playlist itself. Useful when combined with `auto` and any sorters to re-sort tracks on import | 
-
+| Select current playlist | self | This is a special code that makes the selection the playlist itself. Useful when combined with `auto` and any sorters to re-sort tracks on import. Using any filter codes with this will be destructive. | 
 
 
 ### Search from selected playlists
@@ -36,11 +37,11 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Function | Code example | Notes |
 |----------|:-------------:|------:|
 | Search artist | a"Artist Name" | This is a search term, so it can be fuzzy like: `a"arti"` |
-| Search genre | g"Rock" | You may want to combine multiple of these like `g"k-pop" g"j-pop"`  |
+| Search genre | g"Rock" | You can combine multiple of these like `g"k-pop" g"j-pop"`  |
 | Search folder | p"downloads" | This can be a partial stem like `p"ingles/cold"`, a folder name, or a full folder path e.g. `p"/mnt/mymusic"`. <br>**Note:** Tracks must already be imported. |
 | Find in all | f"artist" | This produces the same results as the *find box*. Includes searching the filename and comment, but not lyrics or genre. |
 | **Find string in all** | fs"artist" | Same as above but for matching an exact sequence (Useful for searches where spaces are important) |
-| **Add by file type** | ext"flac" | You could also do `f".flac"` which will probably give you what you want since that includes searching the file name, but you would need this function to include, say, your Airsonic collection by doing `ext"sub"` | 
+| **Add by file type** | ext"flac" | You could also do `f".flac"` which will probably give you what you want since that includes searching the filename, but you would need this function to include; say; your Airsonic collection by doing `ext"sub"` | 
 | Add all tracks from selection | a | You will need this if you didn't perform any of the above searches |
 
 ### Filters
