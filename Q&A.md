@@ -57,14 +57,6 @@ There are currently two maintained backends; a **GStreamer** based backend and a
 
 It was removed in order to focus development toward a fully free out-of-box feature set.
 
-**Q: What happened to Spotify support?**
-
-It was removed. It kind of sucked, especially with the limited search functionality provided by the Spotify API.
-
-**Q: Which installation method do you recommend?**
-
-If on an Arch based distro, either AUR or Flatpak. For other distros; Flatpak.
-
 **Q: How to I pronounce the name Tauon?**
 
 Its intended to be pronounced *taw-on*. Not *2on* or *toron*. 
