@@ -17,7 +17,7 @@ Tauon doesn't have background scanning. You need to either manually import items
 
 **Q: Some of my albums don't have album art!**
 
-It's up to you to manage your library and provide them. For convenience, in Tauon, while playing a particular album, you can right click the album art viewport in the right side panel and select "Quick fetch cover art".
+It *should* be detected if you have them. It's up to you to manage your library and provide them. For convenience, while playing a particular album you can right click the album art viewport in the right side panel and select "Quick fetch cover art".
 
 **Q: Some of the thumbnails in the gallery aren't showing the right cover image, how to I change it?**
 
