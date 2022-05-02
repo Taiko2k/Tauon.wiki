@@ -1,4 +1,5 @@
 > ⚠️ This feature was hidden in v7.1.3. Hold Shift in settings to reveal (under accounts)
+> Will be restored in upcoming v7.2.0.
 
 ## Overview
 
