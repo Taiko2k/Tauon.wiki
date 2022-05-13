@@ -4,7 +4,7 @@ Back when I was a Windows user, I had wanted to switch to GNU/Linux but there we
 
 **Q: Is this app free?**
 
-No. I mean yes it absolutely is! (Its GPLv3 licensed). But it would be great if you could consider becoming a supporter/sponsor while you find the app useful to you!
+Yes it is! (Its GPLv3 licensed). But it would be great if you could consider becoming a supporter/sponsor if you find the app useful to you!
 
 **Q: Are there downloads for Windows?**
 
@@ -50,7 +50,11 @@ It should run fine under xwayland. As for native Wayland, support is dependent o
 
 **Q: What audio backend does this application use? Does it use GStreamer?**
 
-It uses its own built in custom audio processing solution.
+No. It uses its own built-in audio processing solution.
+
+**Q: What audio outputs does it support?**
+
+Only PulseAudio compatible sound servers are supported (inc PipeWire). By default, audio output is resampled to 48000hz 32bit.
 
 **Q: How to I pronounce the name Tauon?**
 
