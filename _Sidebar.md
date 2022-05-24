@@ -27,7 +27,7 @@
  
  - [PLEX | koel | Jellyfin | Airsonic](https://github.com/Taiko2k/TauonMusicBox/wiki/Network-source-setup)
  - [Spotify](https://github.com/Taiko2k/TauonMusicBox/wiki/Spotify)
- - [Tauon](https://github.com/Taiko2k/TauonMusicBox/wiki/Satellite)
+ - [Tauon](https://github.com/Taiko2k/TauonMusicBox/wiki/Tauon-Satellite)
 
 #### Development Related
 
