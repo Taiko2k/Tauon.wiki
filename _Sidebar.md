@@ -33,7 +33,6 @@
 #### Development Related
 
  - [Translations](https://github.com/Taiko2k/tauonmb/wiki/Translations)
- - [Manual Setup](https://github.com/Taiko2k/tauonmb/wiki/Manual-Setup)
 
 #### Other
 
