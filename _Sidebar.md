@@ -12,7 +12,7 @@
  - [Controller Mapping](https://github.com/Taiko2k/TauonMusicBox/wiki/Controller-Mapping)
  - [Context Menu Functions](https://github.com/Taiko2k/TauonMusicBox/wiki/Context-Menu-Details)
  - [Delete and Rename Folders](https://github.com/Taiko2k/tauonmb/wiki/Delete-and-Rename-Physical-Folders)
- - [Exporting Playlists](https://github.com/Taiko2k/tauonmb/wiki/Export-and-Import-Playlists)
+ - [Export and Import Playlists](https://github.com/Taiko2k/tauonmb/wiki/Export-and-Import-Playlists)
  - [Artist List](https://github.com/Taiko2k/tauonmb/wiki/Artist-list)
  - [Folder Relocate](https://github.com/Taiko2k/tauonmb/wiki/Folder-Relocate)
  - [Fix Japanese Mojibake](https://github.com/Taiko2k/tauonmb/wiki/Japanese-Mojibake)
