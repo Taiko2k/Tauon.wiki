@@ -1,4 +1,6 @@
-By default, Tauon will apply a UI scale based on your xft-dpi setting. You can manually adjust the scale Tauon uses by going `MENU` > `Settings...` > `Window` and adjusting the slider. There may be various issues that need work.
+By default, Tauon will try detect an appropriate UI scale automatically. 
+
+You can manually set the scaling Tauon uses by going `MENU` > `Settings...` > `Window` and adjusting the slider.
 
 > **Tip:** If album art tends to look too small, consider enabling the setting `Zoom album art to fit` under `Settings...` > `View`.
 
