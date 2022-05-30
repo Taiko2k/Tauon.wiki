@@ -1,6 +1,6 @@
 This feature allows you to edit field metadata in Tauons local database, with optionally writing changes back to tags in files. 
 
-> **Warning**: If changes are not written to tags, there is risk of losing associated playcount, rating and love status, in the following conditions: (unless the same change is repeated)
+> **Warning**: If changes are not written to disk, there is risk of losing associated playcount, rating and love status, in the following conditions: (unless the same change is repeated)
 > - You move the files then re-import.
 > - You reset the player by deleting `state.p`, then re-import.
 > - You migrate to a new installation by only moving `star.p`.
