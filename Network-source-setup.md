@@ -12,11 +12,10 @@ You can import tracks from your [**PLEX**](https://www.plex.tv/), [**koel**](htt
 
 > **Airsonic + Last.fm Note:** If last.fm is enabled on both the Airsonic server and Tauon, you'll get double scrobbles. In this scenario, make sure to disable one or the other's last.fm scrobbling.
 
-> **Audio note**: The different audio backends in Tauon may perform better or worse depending on the particular server and configuration. If you encounter issues with audio, such as not being able to seek, try switching the backend to see if the other behaves better. (You can switch by going `MENU` > `Setting...` > `Audio` and choosing `PHAzOR` or `GStreamer`) 
+> **Warning:** Having multiple source servers of the same type is **not** supported. 
 
-> **Warning:** Having multiple source servers of the same type is **not** supported. If you switch or reset your server, you **must** remove all existing playlists containing tracks from that server type. To be sure all network type tracks have been removed, you can go `MENU` > `Database...` > `Remove Network Tracks`.
+> **Warning:** If you switch or reset your server, you **must** remove all existing playlists containing tracks from that server type. To be sure all network type tracks have been removed, you can go `MENU` > `Database...` > `Remove Network Tracks`.
 
 > **AUR users:** For PLEX, install python-plexapi package from AUR.
-
 
 > **Tip:** You can connect to your **Nextcloud** using the Subsonic API via [Nextcloud Music](https://github.com/owncloud/music).
