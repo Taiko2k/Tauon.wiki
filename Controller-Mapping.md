@@ -1,4 +1,6 @@
-Controller button mappings:
+A gamepad can be used as a form of (limited) UI control.
+
+Controller mappings:
 
 | Button                    | Action         |
 | -------------               |:-------------:|
