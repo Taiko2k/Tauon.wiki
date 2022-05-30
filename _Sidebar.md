@@ -21,7 +21,7 @@
  - [Lyrics](https://github.com/Taiko2k/TauonMusicBox/wiki/Lyrics)
  - [Guitar Chord Lyrics](https://github.com/Taiko2k/tauonmb/wiki/Guitar-Chord-Lyrics)
  - [Chromecast](https://github.com/Taiko2k/TauonMusicBox/wiki/Chromecast)
- - [Tag Editing](https://github.com/Taiko2k/TauonMusicBox/wiki/Edit-Fields)
+ - [Field Editing](https://github.com/Taiko2k/TauonMusicBox/wiki/Edit-Fields)
  - [Generators (Smart Playlists)](https://github.com/Taiko2k/TauonMusicBox/wiki/Generator-Codes)
 
 #### Network Sources
