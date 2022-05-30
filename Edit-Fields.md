@@ -1,4 +1,4 @@
-This feature allows you to edit field metadata in Tauons local database, with optionally writing changes back to tags in files. 
+This feature allows you to edit field metadata in Tauons local database, with optionally writing changes back to tags in files on disk. 
 
 > **Warning**: If changes are not written to disk, there is risk of losing associated playcount, rating and love status, in the following conditions: (unless the same change is repeated)
 > - You move the files then re-import.
