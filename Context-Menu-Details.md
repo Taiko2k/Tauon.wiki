@@ -4,7 +4,6 @@
 | Entry | Details |
 |--------------|---------|
 | New&nbsp;Playlist       | Makes a new playlist. Will be given the title `New Playlist (n)`. You can change the name and it doesn't have to be unique.</li></ul> |
-| Open&nbsp;Stream  | See [Inbound Streaming](https://github.com/Taiko2k/tauonmb/wiki/Inbound-Streaming). | 
 | Export as CSV | Exports details from database to a CSV file in the data directory. Please note that this function is not regularly maintained and may not produce a valid CSV file.|
 | Play&nbsp;History&nbsp;to&nbsp;New&nbsp;Playlist       | Creates a playlist of the playback history at the time of activation. Note that playback history is limited to 100 tracks.          |
 | Reset Image Cache       | Will reset all cached thumbnails. Useful if you want updated artwork to show in the gallery.         |
@@ -15,8 +14,6 @@
 | Reset User Ratings | Deletes all ratings in the local database |
 | Find Incomplete Albums | Creates a new playlist of imported albums that logically have missing tracks based on track numbers present |
 | Start Broadcast | See [Outbound Broadcasting](https://github.com/Taiko2k/tauonmb/wiki/Outbound-Broadcasting) |
-| Scrobbling is Paused/Active | Use to temporarily stop scrobbling (This only shows if a scrobbler is enabled in settings) |
-| Show Playing in Discord | Use Discord Rich Presence to show your Discord friends what you're listening to. This option is shown when enabled in settings. |
 | Exit | Closes the application. Same as pressing the X button. |
 
 ### Bottom Panel Menu
