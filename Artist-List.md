@@ -21,9 +21,9 @@ Artists are looked up automatically. If an image was not loaded, a matching arti
 
 Ways of getting artist thumbnails:
 
-### ~~Last.fm~~
+### Last.fm
 
-Previously, thumbnails were sourced from last.fm. They provided good range of coverage for artists, but unfortunately they have since declared this against their terms of service and have stopped providing this service.
+Via ***Artist info panel*** only.
 
 ### Fanart.tv
 
