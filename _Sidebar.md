@@ -36,7 +36,6 @@
 
 #### Other
 
- - [Community Content](https://github.com/Taiko2k/TauonMusicBox/wiki/Community-Content)
  - [Data Files](https://github.com/Taiko2k/tauonmb/wiki/User-Data-Files)
  - [Custom Themes](https://github.com/Taiko2k/TauonMusicBox/wiki/Theming)
  - [Keeping track of playcounts](https://github.com/Taiko2k/tauonmb/wiki/Keeping-track-of-playcounts)
