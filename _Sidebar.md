@@ -41,3 +41,4 @@
  - [Keeping track of playcounts](https://github.com/Taiko2k/tauonmb/wiki/Keeping-track-of-playcounts)
  - [Raspberry Pi](https://github.com/Taiko2k/TauonMusicBox/wiki/Raspberry-Pi)
  - [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI)
+ - [Community Submissions](https://github.com/Taiko2k/TauonMusicBox/discussions/categories/show-and-tell)
