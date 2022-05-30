@@ -39,6 +39,4 @@ This provides a slightly wider range of artist images, but not as much as last.f
 
 You can manually place artist images in the user data older, inside a folder named `artist-pictures`. The name of the picture needs to match the artist name exactly, e.g. `Coldplay.jpg`, or `The Killers.png`.
 
-> **Tip:** You may wish to center and crop the images as squares
-
 > **Tip:** You can locate the data folder by going `MENU` > `Settings` > `Function` > `Open data folder`
