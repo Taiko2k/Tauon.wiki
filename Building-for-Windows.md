@@ -1,6 +1,6 @@
 Tauon for Windows can be built using MSYS2
 
-1. Follow instructions on setting up PyGObject and MSYS2 for Windows as shown in the [PyGObject docs](https://pygobject.readthedocs.io/en/latest/getting_started.html#windows-getting-started). Make sure to install it to the default location.
+1. Follow instructions on setting up PyGObject and MSYS2 for Windows as shown in the [PyGObject docs](https://pygobject.readthedocs.io/en/latest/getting_started.html#windows-getting-started). Steps 1 to 5. Make sure to install it to the default location.
 2. Using MINGW64 that is inside the installed msys64 folder, run the following to install main Tauon and build dependencies:
     > pacman -S mingw-w64-x86_64-SDL2 mingw-w64-x86_64-SDL2_image mingw-w64-x86_64-flac mingw-w64-x86_64-gcc mingw-w64-x86_64-gtk3 mingw-w64-x86_64-libao mingw-w64-x86_64-libopenmpt mingw-w64-x86_64-libsamplerate mingw-w64-x86_64-opusfile mingw-w64-x86_64-pkgconf mingw-w64-x86_64-python mingw-w64-x86_64-python-gobject mingw-w64-x86_64-python-pillow mingw-w64-x86_64-python-pip mingw-w64-x86_64-wavpack
 3. Install python dependencies:
