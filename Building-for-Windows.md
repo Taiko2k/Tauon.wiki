@@ -8,7 +8,7 @@ Tauon for Windows can be built using MSYS2
 4. Download Tauon source code to a location and cd to that directory (still in MINGW64).
 5. Run:
     > bash compile-phazor.sh
-6. To package:
+6. You should now be able to run using `python tauon.py`. To package into an exe:
     > cp extra/win-build.sh .  
     > bash win-build.sh  
 7. The resulting build will be in the `dist` directory.
