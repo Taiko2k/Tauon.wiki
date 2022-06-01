@@ -1,4 +1,4 @@
-Tauon for Windows is build using MSYS2
+Tauon for Windows can be built using MSYS2
 
 1. Follow instructions on setting up PyGObject and MSYS2 for Windows as shown in the [PyGObject docs](https://pygobject.readthedocs.io/en/latest/getting_started.html#windows-getting-started). Make sure to install it to the default location.
 2. Using MINGW64, run the following to install main Tauon and build dependencies:
