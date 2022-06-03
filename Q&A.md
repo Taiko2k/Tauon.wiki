@@ -54,7 +54,9 @@ No. It uses its own built-in audio processing solution.
 
 **Q: What audio outputs does it support?**
 
-Only PulseAudio compatible sound servers are supported (inc PipeWire). By default, audio output is resampled to 48000hz 32bit.
+Linux: Only PulseAudio compatible sound servers are supported (inc PipeWire). 
+
+By default, audio output is resampled to 48000hz 32bit.
 
 **Q: How to I pronounce the name Tauon?**
 
