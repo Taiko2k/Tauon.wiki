@@ -8,7 +8,7 @@ Yes it is! (Its GPLv3 licensed). But it would be great if you could consider bec
 
 **Q: Are there downloads for Windows?**
 
-There is a current BETA build. Check the discord server for details.
+There is a current BETA build for Windows. Check the discord server for details.
 
 **Q: Can this application handle large music collections?**
 
