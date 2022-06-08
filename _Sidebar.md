@@ -34,6 +34,7 @@
 #### Development Related
 
  - [Translations](https://github.com/Taiko2k/tauonmb/wiki/Translations)
+ - [Building for Windows](https://github.com/Taiko2k/TauonMusicBox/wiki/Building-for-Windows)
 
 #### Other
 
