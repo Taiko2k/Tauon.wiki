@@ -9,7 +9,6 @@ Tauon for Windows can be built using MSYS2
 5. Run:
     > bash compile-phazor.sh
 6. (optional) In source directory, create a directory named `fonts`, and place Noto Sans font files in there.
-6. You should now be able to run using `python tauon.py`. To package into an exe:
-    > cp extra/win-build-exe.sh .  
-    > bash win-build-exe.sh  
+6. You should now be able to run using `python tauon.py`. To package into an exe: 
+    > bash win-build.sh  
 7. The resulting build will be in the `dist` directory.
