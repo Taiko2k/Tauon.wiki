@@ -39,7 +39,7 @@ Flatpak isn't involved, should just work.
 
 Make sure Discord is running first, then open Tauon after.
 
-If its still not working, try exit both apps, go to `/run/user` in your file browser. Do a search there for "discord" and delete anything with that in the name. Then start Discord, then start Tauon.
+If its still not working, try exit both apps, go to `/run/user` in your file browser. Do a search (include sub-folders) there for "discord" and delete anything with that in the name. Then start Discord, then start Tauon.
 
 If its still not working, then who knows :shrug: 
 
