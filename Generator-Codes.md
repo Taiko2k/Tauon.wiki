@@ -89,7 +89,7 @@ If you wanted all loved tracks from a specific artist, you could use: `a"Artistn
 | Highest track ratings | rat> | If you would like to exclude tracks that don't have a rating, use `rat rat>` |
 | Lowest track ratings | rat< | If you would like to exclude tracks that don't have a rating, use `rat rat<` |
 | Highest album ratings | rata> | |
-| Recently modified files | m> | | 
+| Recently modified files | m> | This is read from the modification date of the file at the time it was imported. Won't work with network tracks. | 
 | Oldest modified files | m< | | 
 | Track numbers per album | tn | |
 | Year per artist | ypa | Use this if you want discographies in order for each artist. (Artists albums must already be grouped together in the playlist). |
