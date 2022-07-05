@@ -8,7 +8,7 @@ Yes it is! (Its GPLv3 licensed). But it would be great if you could consider bec
 
 **Q: Are there downloads for Windows?**
 
-There is a current BETA build for Windows. Check the discord server for details.
+Yes.
 
 **Q: Can this application handle large music collections?**
 
@@ -50,13 +50,13 @@ It should run fine under xwayland. As for native Wayland, support is dependent o
 
 **Q: What audio backend does this application use? Does it use GStreamer?**
 
-No. It uses its own built-in audio processing solution.
+No. It uses its own built-in audio processing solution, with miniaudio for output.
 
 **Q: What audio outputs does it support?**
 
-Linux: Only PulseAudio compatible sound servers are supported (inc PipeWire). 
+Linux: PulseAudio compatible
 
-By default, audio output is resampled to 48000hz 32bit.
+Windows: WASAPI
 
 **Q: How to I pronounce the name Tauon?**
 
