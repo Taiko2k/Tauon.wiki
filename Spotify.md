@@ -18,6 +18,8 @@ You can **paste** Spotify **album**, **artist** or **playlist** URL's by pressin
 
 You can **Search** for albums and artists. To do so, type your search query (this will trigger the standard global search). Then, press <kbd>Tab</kbd> to switch from local search to Spotify search.
 
+ > **Note:** The search this uses provided by Spotify is kind of crap. You're better off searching using the official client/website.
+
 You can *monitor* active playback from a remote Spotify device by clicking `MENU` > `Start Spotify Remote`.
 
 > **Tip**: If you want to **import** the remotely playing album, scroll to the end of a playlist, right click in the empty area at the bottom and click `Add Playing Spotify Album`.
