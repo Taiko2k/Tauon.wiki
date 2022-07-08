@@ -1,10 +1,6 @@
-**Q: Why did you create Tauon Music Box?**
-
-Back when I was a Windows user, I had wanted to switch to GNU/Linux but there were no music players to my liking at the time, so I decided to make my own. It was a way to help me transition to Linux and also a project for fun where I could experiment with different ideas I had. Originally it was developed just for myself but eventually I considered it good enough I could share it with other people.
-
 **Q: Is this app free?**
 
-Yes it is! (Its GPLv3 licensed). But it would be great if you could consider becoming a supporter/sponsor if you find the app useful to you!
+Yes it is! (Its GPLv3 licensed). It would be great if you could consider becoming a supporter/sponsor if you find the app useful to you!
 
 **Q: Are there downloads for Windows?**
 
