@@ -4,7 +4,7 @@ In this scenario we have:
 
  - A Windows drive with an install of Tauon.
  - A Linux drive with an install of Tauon.
- - A 3rd shared drive that contains your music collection. (i.e NTFS formatted)
+ - A 3rd drive that contains your music collection. (i.e NTFS formatted)
 
 > ⚠️ This is experimental and not guaranteed not to blow up.
 
