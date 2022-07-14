@@ -14,6 +14,8 @@ In this scenario we have:
 
 The gist of it is we move Tauon's data directory to the shared drive and create appropriate links to it so that both installs are using a single data directory.
 
+Here ill assume your music collection is on `E:\music` under Windows, corresponding to `\mnt\mydrive\music` under Linux.
+
  1. Under **Linux**, find your Tauon data dir. (You can find the data folder in Tauon by going "MENU" > "Settings..." > "Function" > "Open data folder"). Here ill assume its `/home/me/.local/share/TauonMusicBox`.
  2. Backup that folder to a safe location in case something goes wrong.
  3. **Move** that folder to somewhere on your shared drive, say `/mnt/mydrive/TauonMusicBox/`.
