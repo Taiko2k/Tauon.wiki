@@ -16,6 +16,8 @@ The gist of it is we move Tauon's user data directory to the 3rd drive and creat
 
 Here ill assume your music collection is on `E:\music` under Windows, corresponding to `/mnt/mydrive/music` under Linux.
 
+Ill also assume your username is `me`, change where appropriate.
+
  1. Under **Linux**, find your Tauon user data directory. (You can find it in Tauon by going "MENU" > "Settings..." > "Function" > "Open data folder"). Here ill assume its `/home/me/.local/share/TauonMusicBox`.
  2. Backup that folder to a safe location in case something goes wrong.
  3. **Move** that folder to somewhere on your 3rd drive, say `/mnt/mydrive/TauonMusicBox/`.
