@@ -20,7 +20,7 @@ The gist of it is we move Tauon's data directory to the shared drive and create 
  4. Create link `ln -s /mnt/mydrive/TauonMusicBox/ /home/me/.local/share/`.
  5. Under **Windows**, delete existing data dir `C:\Users\me\AppData\Local\TauonMusicBox`.
  6. Open elevated CMD (not powershell)...
- 7. Create link `mklink /D C:\Users\me\AppData\Local\TauonMusicBox D:\TauonMusicBox`.
+ 7. Create link `mklink /D C:\Users\me\AppData\Local\TauonMusicBox E:\TauonMusicBox`.
  8. Recreate the path to your music library how it looks in Linux but under `C:\` as if it were root, so for example make folders `C:\mnt\mydrive\music`
- 9. Create link `mklink /D C:\mnt\mydrive\music D:\music`.
+ 9. Create link `mklink /D C:\mnt\mydrive\music E:\music`.
  10. Done!
