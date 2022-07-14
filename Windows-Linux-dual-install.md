@@ -25,6 +25,6 @@ Ill also assume your username is `me`, change where appropriate.
  5. Under **Windows**, delete existing data dir `C:\Users\me\AppData\Local\TauonMusicBox`.
  6. Open elevated CMD (not powershell)...
  7. Create link `mklink /D C:\Users\me\AppData\Local\TauonMusicBox E:\TauonMusicBox`.
- 8. Recreate the path to your music library how it looks in Linux but under `C:\` as if it were root, so for example make folders `C:\mnt\mydrive\music`
+ 8. Now we need to get your music working. Recreate the path to your music library how it looks in Linux but under `C:\` as if it were root, so for example make folders `C:\mnt\mydrive\music`
  9. Create link `mklink /D C:\mnt\mydrive\music E:\music`.
  10. Done!
