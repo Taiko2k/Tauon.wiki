@@ -12,7 +12,7 @@ In this scenario we have:
 
 > This uses Linux as your *main* Tauon install, mirrored to Windows. Recommend only importing tracks under Linux. 
 
-The gist of it is we move Tauon's data directory to the shared drive and create appropriate links to it so that both installs are using a single data directory.
+The gist of it is we move Tauon's data directory to the 3rd drive and create appropriate links to it so that both installs are using a single data directory.
 
 Here ill assume your music collection is on `E:\music` under Windows, corresponding to `/mnt/mydrive/music` under Linux.
 
