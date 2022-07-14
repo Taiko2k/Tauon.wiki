@@ -39,7 +39,7 @@
 #### Other
 
  - [Data Files](https://github.com/Taiko2k/tauonmb/wiki/User-Data-Files)
- - [Windows-Linux-dual-install](https://github.com/Taiko2k/TauonMusicBox/wiki/Windows-Linux-dual-install)
+ - [Windows-Linux dual install](https://github.com/Taiko2k/TauonMusicBox/wiki/Windows-Linux-dual-install)
  - [Creating Custom Themes](https://github.com/Taiko2k/TauonMusicBox/wiki/Theming)
  - [Keeping track of playcounts](https://github.com/Taiko2k/tauonmb/wiki/Keeping-track-of-playcounts)
  - [Raspberry Pi](https://github.com/Taiko2k/TauonMusicBox/wiki/Raspberry-Pi)
