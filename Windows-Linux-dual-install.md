@@ -1,0 +1,24 @@
+If you dual boot Windows and Linux, its possible to share application data across the two installs using symlinks.
+
+In this scenario we have:
+
+ - A Windows drive with an install of Tauon.
+ - A Linux drive with an install of Tauon.
+ - A 3rd shared drive that contains your music collection. (i.e NTFS formatted)
+
+> ⚠️ This is experimental and not guaranteed not to blow up.
+
+### How to set up
+
+> This uses Linux as your *main* Tauon install, mirrored to Windows. Recommend only importing tracks under Linux. 
+
+ 1. Under **Linux**, find your Tauon data dir. (You can find the data folder in Tauon by going "MENU" > "Settings..." > "Function" > "Open data folder"). Here ill assume its `/home/me/.local/share/TauonMusicBox`.
+ 2. Backup that folder to a safe location in case something goes wrong.
+ 3. **Move** that folder to somewhere on your shared drive, say `/mnt/mydrive/TauonMusicBox/`.
+ 4. Create link `ln -s /mnt/mydrive/TauonMusicBox/ /home/me/.local/share/`.
+ 5. Under **Windows**, delete existing data dir `C:\Users\me\AppData\Local\TauonMusicBox`.
+ 6. Open elevated CMD (not powershell)...
+ 7. Create link `mklink /D C:\Users\me\AppData\Local\TauonMusicBox D:\TauonMusicBox`.
+ 8. Recreate the path to your music library how it looks in Linux but under `C:\` as if it were root, so for example make folders `C:\mnt\mydrive\music`
+ 9. Create link `mklink /D C:\mnt\mydrive\music D:\music`.
+ 10. Done!
