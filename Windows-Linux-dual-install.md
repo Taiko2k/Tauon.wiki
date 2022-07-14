@@ -18,7 +18,7 @@ Here ill assume your music collection is on `E:\music` under Windows, correspond
 
  1. Under **Linux**, find your Tauon data dir. (You can find the data folder in Tauon by going "MENU" > "Settings..." > "Function" > "Open data folder"). Here ill assume its `/home/me/.local/share/TauonMusicBox`.
  2. Backup that folder to a safe location in case something goes wrong.
- 3. **Move** that folder to somewhere on your shared drive, say `/mnt/mydrive/TauonMusicBox/`.
+ 3. **Move** that folder to somewhere on your 3rd drive, say `/mnt/mydrive/TauonMusicBox/`.
  4. Create link `ln -s /mnt/mydrive/TauonMusicBox/ /home/me/.local/share/`.
  5. Under **Windows**, delete existing data dir `C:\Users\me\AppData\Local\TauonMusicBox`.
  6. Open elevated CMD (not powershell)...
