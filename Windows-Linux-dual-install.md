@@ -28,3 +28,5 @@ Ill also assume your username is `me`, change where appropriate.
  8. Now we need to get your music working. Recreate the path to your music library how it looks in Linux but under `C:\` as if it were root, so for example make folders `C:\mnt\mydrive\music`
  9. Create link `mklink /D C:\mnt\mydrive\music E:\music`.
  10. Done!
+
+>Flatpak permission issue? Ref https://github.com/Taiko2k/TauonMusicBox/issues/792#issuecomment-1184727479
