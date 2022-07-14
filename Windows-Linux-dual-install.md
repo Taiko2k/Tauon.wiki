@@ -6,7 +6,7 @@ In this scenario we have:
  - A Linux drive with an install of Tauon.
  - A 3rd drive that contains your music collection, mountable by both systems. (i.e NTFS formatted)
 
-> ⚠️ This is experimental and not guaranteed not to blow up. There may other be unforeseen consequences of doing this.
+> ⚠️ This is experimental and not guaranteed not to blow up. There may be unforeseen consequences of doing this.
 
 ### How to set up
 
