@@ -38,10 +38,10 @@
 
 #### Other
 
- - [Data Files](https://github.com/Taiko2k/tauonmb/wiki/User-Data-Files)
+ - [Data files](https://github.com/Taiko2k/tauonmb/wiki/User-Data-Files)
  - [Windows-Linux dual install](https://github.com/Taiko2k/TauonMusicBox/wiki/Windows-Linux-dual-install)
- - [Creating Custom Themes](https://github.com/Taiko2k/TauonMusicBox/wiki/Theming)
+ - [Creating custom themes](https://github.com/Taiko2k/TauonMusicBox/wiki/Theming)
  - [Keeping track of playcounts](https://github.com/Taiko2k/tauonmb/wiki/Keeping-track-of-playcounts)
  - [Raspberry Pi](https://github.com/Taiko2k/TauonMusicBox/wiki/Raspberry-Pi)
  - [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI)
- - [Community Submissions](https://github.com/Taiko2k/TauonMusicBox/discussions/categories/show-and-tell)
+ - [Community submissions](https://github.com/Taiko2k/TauonMusicBox/discussions/categories/show-and-tell)
