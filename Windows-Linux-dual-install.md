@@ -1,4 +1,4 @@
-> ⚠️ This is experimental and not guaranteed not to blow up. There may be unforeseen consequences of doing this.
+> ⚠️ This is experimental. There may be unforeseen consequences of doing this.
 
 If you dual boot Windows and Linux, its possible to share application data across the two installs using symlinks.
 
