@@ -10,7 +10,7 @@ In this scenario we have:
 
 ### How to set up
 
-> This uses Linux as your *main* Tauon install, mirrored to Windows. Recommend only importing tracks under Linux. 
+> This uses Linux as your *main* Tauon install, mirrored to Windows. Recommend only importing tracks under Linux. The gist of it is we move Tauon's data directory to the shared drive and create appropriate links to it so that both installs use a single data directory.
 
  1. Under **Linux**, find your Tauon data dir. (You can find the data folder in Tauon by going "MENU" > "Settings..." > "Function" > "Open data folder"). Here ill assume its `/home/me/.local/share/TauonMusicBox`.
  2. Backup that folder to a safe location in case something goes wrong.
