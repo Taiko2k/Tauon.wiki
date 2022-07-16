@@ -29,4 +29,4 @@ Ill also assume your username is `me`, change where appropriate.
  9. Create link `mklink /D C:\mnt\mydrive\music E:\music`.
  10. Done!
 
->Flatpak permission issue? Ref https://github.com/Taiko2k/TauonMusicBox/issues/792#issuecomment-1184727479
+> Note: Flatpak may require explicit permission on the data dir `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=/home/me/.var/app/com.github.taiko2k.tauonmb/data/TauonMusicBox`
