@@ -10,7 +10,9 @@ In this scenario we have:
 
 ### How to set up
 
-> This uses Linux Tauon as your existing main Tauon install. **Recommend only importing tracks under Linux.** We will delete any existing Tauon user data in Windows. (If you're coming from a main Windows install, get in touch.)
+> This uses Linux Tauon as your existing main Tauon install. We will delete any existing Tauon user data in Windows. (If you're coming from a main Windows install, get in touch.)
+
+> **Recommend only importing tracks under Linux!** Tracks imported while in Windows using this method won't be available back in Linux.
 
 The gist of it is we move Tauon's user data directory to the 3rd drive and create appropriate links to it so that both installs are sharing a single user data directory.
 
