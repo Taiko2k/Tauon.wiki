@@ -2,10 +2,19 @@ This page provides extra configuration steps to help you get the most out of a F
 
 Topics covered:
 
+ - [Additional codecs](#extra-codecs)
  - [Granting file access](#gui-way-using-flatseal) (GUI way)
  - [Granting file access](#granting-file-access) (Terminal way)
  - [Edit with Picard](#edit-with-picard)
  - [Discord Rich Presence](#discord-rich-presence)
+
+# Extra codecs
+
+To get codec support for WMA and APE, install this extension:
+
+`flatpak install org.freedesktop.Platform.ffmpeg-full//21.08`
+
+# File permission
 
 ## GUI Way using Flatseal.
 
