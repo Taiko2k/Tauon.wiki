@@ -16,7 +16,7 @@ ____
 
 # Old version
 
-:information_source: Added in v7.1.0
+:information_source: Used in v7.1.0 to v7.3.2
 
 This feature allows you to stream music to a Chromecast.
 
