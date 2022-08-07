@@ -37,7 +37,3 @@ Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`.
 
 1. Install `base-devel`
 2. Install `tauon-music-box` from AUR
-
-# Troubleshooting
-
-If you get crackling audio on Raspberry Pi OS (Raspbian), try set the setting `always-ffmpeg` to `true` in Tauons config file. 
