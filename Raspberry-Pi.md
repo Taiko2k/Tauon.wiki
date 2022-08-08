@@ -23,17 +23,4 @@ Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`.
 
 ## Manual setup
 
-### Raspbian
-
-> :information_source: Instructions here are out of date / incomplete.
-
-1. `git clone https://github.com/Taiko2k/TauonMusicBox.git`
-2. `cd TauonMusicBox`
-3. `sudo apt-get install libsdl2-2.0-0 libsdl2-image-2.0-0 fonts-noto python3-gi python3-cairo gir1.2-notify python3-gi-cairo`
-4. `pip3 install --user -r requirements.txt`
-5. Run using `python3 tauon.py`
-
-### Manjaro ARM
-
-1. Install `base-devel`
-2. Install `tauon-music-box` from AUR
+See [Building for Linux](https://github.com/Taiko2k/TauonMusicBox/wiki/Building)
