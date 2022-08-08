@@ -1,6 +1,4 @@
-You can refer to the AUR PKGBUILD for an up to date reference.
-
-These are the general steps to building development Tauon
+These are the general steps to building development Tauon:
 
  1. Clone Tauon repo `git clone https://github.com/Taiko2k/TauonMusicBox.git` then `cd TauonMusicBox`.
  2. Init submodules using `git submodule update --init --recursive`.
@@ -23,6 +21,8 @@ These are the general steps to building development Tauon
  5. Run `bash compile-phazor.sh`.
  6. Run `python compile-translations.py` (optional).
  7. To start Tauon, run `python3 tauon.py`.
+
+You can refer to the AUR PKGBUILD for an up to date reference.
 
 ### Debian/Ubuntu
 
