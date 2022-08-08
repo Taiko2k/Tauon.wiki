@@ -22,7 +22,7 @@ These are the general steps to building development Tauon:
  6. Run `python compile-translations.py` (optional).
  7. To start Tauon, run `python3 tauon.py`.
 
-You can refer to the AUR PKGBUILD for an up to date reference.
+You can refer to the AUR PKGBUILD for a more up to date reference.
 
 ### Debian/Ubuntu
 
