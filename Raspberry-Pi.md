@@ -23,4 +23,4 @@ Install Tauon Music Box using `flatpak install com.github.taiko2k.tauonmb`.
 
 ## Manual setup
 
-See [Building for Linux](https://github.com/Taiko2k/TauonMusicBox/wiki/Building)
+See [Building for Linux](https://github.com/Taiko2k/TauonMusicBox/wiki/Building).
