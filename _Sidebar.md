@@ -43,6 +43,5 @@
  - [Windows-Linux dual install](https://github.com/Taiko2k/TauonMusicBox/wiki/Windows-Linux-dual-install)
  - [Creating custom themes](https://github.com/Taiko2k/TauonMusicBox/wiki/Theming)
  - [Keeping track of playcounts](https://github.com/Taiko2k/tauonmb/wiki/Keeping-track-of-playcounts)
- - [Raspberry Pi](https://github.com/Taiko2k/TauonMusicBox/wiki/Raspberry-Pi)
  - [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI)
  - [Community submissions](https://github.com/Taiko2k/TauonMusicBox/discussions/categories/show-and-tell)
