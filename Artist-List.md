@@ -17,7 +17,7 @@ To switch, **click the top corner panel button** open the panel, then **right cl
 
 ## Artist thumbnails 
 
-Artists are looked up automatically. If an image was not loaded, a matching artist was likely not found. If an image was not successfully found, that artist will be blacklisted from further download attempts. You can reset this by selecting `MENU` > `Database....` > `Reset Image Cache`. 
+If an image was not loaded, a matching artist was likely not found. If an image was not successfully found, that artist will be blacklisted from further download attempts. You can reset this by selecting `MENU` > `Database....` > `Reset Image Cache`. 
 
 Ways of getting artist thumbnails:
 
