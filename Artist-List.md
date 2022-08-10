@@ -29,7 +29,7 @@ Via ***Artist info panel*** only.
 
 This is enabled by default, however doesn't a large range of images.
 
-### Discogs
+### ~~Discogs~~ (feature deprecated)
 
 This is not enabled by default. You will need a discogs ***Personal access token*** from the [discogs website](https://www.discogs.com/settings/developers), then enter this token into Tauon Music Box from clipboard by going `MENU` > `Settings` > `Accounts` > `Discogs` > `Paste token`. 
 
