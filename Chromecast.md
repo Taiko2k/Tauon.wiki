@@ -9,8 +9,8 @@
 
 ### Current Limitations
 
- - CUE sheet tracks don't work correctly
- - Network tracks not supported
+ - CUE sheet tracks don't work correctly (wip)
+ - Network tracks may not work? (wip)
 
 ____
 
