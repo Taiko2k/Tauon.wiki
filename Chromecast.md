@@ -5,7 +5,7 @@
  1. Go "MENU" > "Chromecast..." and select your device from the submenu. 
     > If you turned on your Chromecast after starting Tauon and its not appearing, restart Tauon.
  2. The text "Chromecast mode" should appear in the top panel. Use player controls as normal. Playback should now be directed to your TV.
- 3. When done, go back to "MENU" > "Chromecast..." and select "End cast". Playback should now be local again.
+ 3. To stop casting, go back to "MENU" > "Chromecast..." and select "End cast". Playback should now be local again.
 
 ### Current Limitations
 
