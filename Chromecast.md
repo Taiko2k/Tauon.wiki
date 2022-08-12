@@ -7,10 +7,12 @@
  2. The text "Chromecast mode" should appear in the top panel. Use player controls as normal. Playback should now be directed to your TV.
  3. To stop casting, go back to "MENU" > "Chromecast..." and select "End cast". Playback should now be local again.
 
-### Current Limitations
+### Limitations
 
- - CUE sheet tracks don't work correctly (wip)
- - Network tracks may not work? (wip)
+ - Doesn't work with Plex tracks
+ - Doesn't work with Spotify
+
+
 
 ____
 
