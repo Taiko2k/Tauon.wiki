@@ -12,7 +12,7 @@ You can manually send dbus commands. For example:
 
 Instead of `dbus-send` you can also use `playerctl` which offers a more user friendly CLI for controlling MPRIS2 players.
 
-Alternatively you can use `tauon --no-start --next`
+Alternatively you can use `tauon --no-start --next` (note this interface may be changed in the future).
 
 *todo list commands*
 
