@@ -15,3 +15,11 @@ Instead of `dbus-send` you can also use `playerctl` which offers a more user fri
 Alternatively you can use `tauon --no-start --next`
 
 *todo list commands*
+
+# Windows
+
+Basic play/pause, stop, next, previous keyboard keys should work
+
+# macOS
+
+Not currently supported
