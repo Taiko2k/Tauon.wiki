@@ -2,7 +2,7 @@
 
 Media keys should be automatically handled by your DE and forwarded to media players using MPRIS2 via dbus. For GNOME and KDE no extra configuration should be needed.
 
-# Manual commands
+### Manual commands
 
 You can manually send dbus commands. For example:
 
