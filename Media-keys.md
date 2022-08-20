@@ -22,4 +22,4 @@ Basic play/pause, stop, next, previous keyboard keys should work
 
 # macOS
 
-Media key not currently supported on macOS.
+Media keys not currently supported on macOS.
