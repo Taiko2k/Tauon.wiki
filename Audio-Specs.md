@@ -11,7 +11,7 @@ High resolution playback is supported but only with FLAC.
 |------------|-------------------------|---------------------------|--------------------------------|
 | Category 1 | FLAC                    | Yes, 24bit supported      | Yes with "Avoid Resampling" on* | 
 | Category 2 | MP3, OGG, OPUS          | Only 16bit applicable             | Yes with "Avoid Resampling" on* | 
-| Category 3 | WAV, M4A, ALAC, APE, TTA, WMA | Downscaled to 16bit   | No, uses resampling            | 
+| Category 3 | WAV, M4A, ALAC, APE, TTA, WMA | Downscaled to 16bit   | No, may use resampling            | 
 
 *To get samplerates forwarded to your DAC, enable setting "Avoid Resampling" in Tauon under MENU > Settings > Audio. You will also need to enable dynamic samlperates in Pipewire, see [here](https://wiki.archlinux.org/title/PipeWire#Changing_the_allowed_sample_rate(s)) on how to configure that.
 
