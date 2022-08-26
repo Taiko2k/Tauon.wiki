@@ -9,8 +9,9 @@
 
 ### Limitations
 
- - Doesn't work with Plex tracks
- - Doesn't work with Spotify
+ - Doesn't work with Plex tracks.
+ - Doesn't work with Spotify.
+ - Doesn't work with some codecs. (Transcoding not implemented.) Common codecs like MP3, FLAC and OGG should work.
 
 
 
