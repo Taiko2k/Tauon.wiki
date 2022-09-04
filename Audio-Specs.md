@@ -1,5 +1,3 @@
-> :warning: This page applies from v7.4.0
-
 DSD files are not supported.
 
 High resolution playback is supported but only with FLAC.
