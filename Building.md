@@ -31,3 +31,7 @@ To install system deps on Debian/Ubuntu, you can use `sudo apt install libsdl2-2
 ### Arch Linux
 
 Installing the AUR package will provide the needed dependencies.
+
+# Fedora
+
+To install system deps on Fedora, you can use `sudo dnf install pygobject2-devel ffmpeg-devel libnotify-devel SDL2-devel SDL2_image-devel wavpack-devel flac-devel libvorbis-devel opusfile-devel libopenmpt-devel libsamplerate-devel libmpg123-devel`
