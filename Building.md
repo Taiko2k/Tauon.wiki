@@ -26,7 +26,7 @@ You can refer to the AUR PKGBUILD for a more up to date reference.
 
 ### Debian/Ubuntu
 
-To install system deps on Debian/Ubuntu, you can use `sudo apt install libsdl2-2.0-0 libsdl2-image-2.0-0 fonts-noto python3-gi python3-cairo gir1.2-notify python3-gi-cairo libwavpack-dev libsamplerate0-dev libopenmpt-dev libvorbis-dev libopusfile-dev libflac-dev libmpg123-dev`
+To install system deps on Debian/Ubuntu, you can use `sudo apt install libsdl2-2.0-0 libsdl2-image-2.0-0 fonts-noto python3-gi python3-cairo gir1.2-notify-0.7 python3-gi-cairo libwavpack-dev libsamplerate0-dev libopenmpt-dev libvorbis-dev libopusfile-dev libflac-dev libmpg123-dev`
 
 ### Arch Linux
 
