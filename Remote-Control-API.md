@@ -124,6 +124,7 @@ Returns json of base track data class:
   "artist": "",
   "album": "",
   "progress": 120000,
+  "auto_stop": false,
   "volume": 50,
   "position": 1,
   "album_id": 123,
