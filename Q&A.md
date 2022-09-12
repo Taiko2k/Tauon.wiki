@@ -58,3 +58,7 @@ Windows: WASAPI
 
 Its intended to be pronounced *taw-on*. Not *2on* or *toron*. 
 
+**Q: I'm thinking of setting up a music server, which one is best, Plex? Airsonic? Jellyfin?
+
+Tauon has most feature completeness with Jellyfin.
+
