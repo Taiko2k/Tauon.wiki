@@ -41,4 +41,4 @@ To import a single playlist:
 You need to do syncing manually.
 
  - If changes were made on the server, you need to right click the playlist tab in Tauon and select "Regenerate".
- - If changes were made in Tauon, you to right click the playlist and select "Upload".
+ - If changes were made in Tauon, right click the playlist and select "Upload".
