@@ -26,7 +26,8 @@
 
 #### Network Sources
  
- - [PLEX | Koel | Jellyfin | Airsonic](https://github.com/Taiko2k/TauonMusicBox/wiki/Network-source-setup)
+ - [PLEX | Koel | Airsonic](https://github.com/Taiko2k/TauonMusicBox/wiki/Network-source-setup)
+ - [Jellyfin](https://github.com/Taiko2k/TauonMusicBox/wiki/Jellyfin)
  - [Tauon](https://github.com/Taiko2k/TauonMusicBox/wiki/Tauon-Satellite)
  - [Offline caching](https://github.com/Taiko2k/TauonMusicBox/wiki/Offline-Caching)
  - [Spotify](https://github.com/Taiko2k/TauonMusicBox/wiki/Spotify)
