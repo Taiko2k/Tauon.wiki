@@ -42,3 +42,4 @@ You need to do syncing manually.
 
  - If changes were made on the server, you need to right click the playlist tab in Tauon and select "Regenerate".
  - If changes were made in Tauon, right click the playlist and select "Upload".
+    > **Note:** When pressing "Upload", make sure the playlist only contains Jellyfin tracks. Any local track entries in the playlist will be lost.
