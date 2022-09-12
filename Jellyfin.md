@@ -17,7 +17,7 @@ If new music is added to your Jellyfin server, for those to show in Tauon you wi
 
 ## Favorites
 
-If you ***love*** a track in Tauon, is favorite status in Jellyfin will be immediately updated. If an items status changes server side, it won't show in Tauon until you update the library playlist, see above.
+If you ***love*** a track in Tauon, it's favorite status in Jellyfin will be immediately updated. If an items status changes server side, it won't show in Tauon until you update the library playlist, see above.
 
 ## Playlist import
 
