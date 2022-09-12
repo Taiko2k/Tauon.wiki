@@ -34,6 +34,7 @@ To import a single playlist:
  - Create a new playlist (Ctrl+t)
  - Edit its generator (Ctrl+e)
  - Type `jelly""` and paste the ID between the quotes.
+ - Right click the playlist tab and select "Regenerate".
 
 ### Playlist syncing
 
