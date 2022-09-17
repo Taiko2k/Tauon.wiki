@@ -1,6 +1,6 @@
 Tauon for Windows can be built using MSYS2
 
-1. Go to [http://www.msys2.org/](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip) and download the x86_64 installer.
+1. Go to http://www.msys2.org/ and download the x86_64 installer.
 2. Follow the instructions on the page for setting up the basic environment.
 3. Run `C:\msys64\mingw64.exe` - a terminal window should pop up.
 4. Execute `pacman -Syu`.
