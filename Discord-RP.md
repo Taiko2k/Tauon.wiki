@@ -10,32 +10,23 @@ To enable:
 
 # Flatpak
 
-Ahh okay this can be a little bit of a pain to get working. There are three main scenarios depending on how we are mixing Flatpak and host apps.
-
 ## Flatpak-Tauon to Host-Discord
 
-Grant needed permission using the following: 
+Make sure Discord is started before Tauon
 
- - `sudo flatpak override com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
- - `flatpak override --user com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
-
-(You can just run the one for the install type you're using if you know what you're doing)
-
-Then restart Tauon.
-
-## Host-Tauon to Flatpak-Discord
+### Host-Tauon to Flatpak-Discord
 
 You need to create a certain link. This link will be lost on reboot, but you can set up a service to make it permanent. See [Discord/Unsandboxed Applications](https://github.com/flathub/com.discordapp.Discord/wiki/Rich-Precense-(discord-rpc)#unsandboxed-applications) for details.
 
-## Flatpak-Tauon to Flatpak-Discord
+### Flatpak-Tauon to Flatpak-Discord
 
 This *should* just work. If not see troubleshooting below
 
-## Host-Tauon to Host-Discord
+### Host-Tauon to Host-Discord
 
 Flatpak isn't involved, should just work.
 
-## Troubleshooting
+### Troubleshooting
 
 Make sure Discord is running first, then open Tauon after.
 
