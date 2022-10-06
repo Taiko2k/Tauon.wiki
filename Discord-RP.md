@@ -12,27 +12,20 @@ To enable:
 
 ### Flatpak-Tauon to Host-Discord
 
-Make sure Discord is started before Tauon
+Make sure Discord is started before Tauon.
+
+### Flatpak-Tauon to Flatpak-Discord
+
+Make sure Discord is started before Tauon.
 
 ### Host-Tauon to Flatpak-Discord
 
 You need to create a certain link. This link will be lost on reboot, but you can set up a service to make it permanent. See [Discord/Unsandboxed Applications](https://github.com/flathub/com.discordapp.Discord/wiki/Rich-Precense-(discord-rpc)#unsandboxed-applications) for details.
 
-### Flatpak-Tauon to Flatpak-Discord
-
-This *should* just work. If not see troubleshooting below
 
 ### Host-Tauon to Host-Discord
 
 Flatpak isn't involved, should just work.
-
-### Troubleshooting
-
-Make sure Discord is running first, then open Tauon after.
-
-If its still not working, try exit both apps, go to `/run/user` in your file browser. Do a search (include sub-folders) there for "discord" and delete anything with that in the name. Then start Discord, then start Tauon.
-
-If its still not working, then who knows :shrug: 
 
 
 # NixPkg
