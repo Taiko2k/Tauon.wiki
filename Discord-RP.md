@@ -10,7 +10,7 @@ To enable:
 
 # Flatpak
 
-## Flatpak-Tauon to Host-Discord
+### Flatpak-Tauon to Host-Discord
 
 Make sure Discord is started before Tauon
 
