@@ -8,14 +8,17 @@ flatpak install flathub-beta com.github.taiko2k.tauonmb
 flatpak make-current com.github.taiko2k.tauonmb beta
 ```
 
-___
+Again, once you finished testing, you should switch back to stable because beta may not always be up to date with stable.
 
-To switch back to stable:
+
+### To switch back to stable
 
 ```
 flatpak make-current com.github.taiko2k.tauonmb stable
 ```
-To remove beta remote:
+
+
+To remove the beta remote:
 ```
 flatpak remote-delete flathub-beta
 ```
