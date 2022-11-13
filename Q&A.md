@@ -1,10 +1,10 @@
 **Q: Is this app free?**
 
-Yes it is! (Its GPLv3 licensed). It would be great if you could consider becoming a supporter/sponsor if you find the app useful to you!
+Yes it is! (Its GPLv3 licensed). If you like it make sure to give it a star here on Github.
 
 **Q: Are there downloads for Windows?**
 
-Yes.
+Yes. See the [Releases](https://github.com/Taiko2k/TauonMusicBox/releases) page.
 
 **Q: Can this application handle large music collections?**
 
@@ -27,6 +27,7 @@ Maybe? Here are some reasons I can think of.
  - You want a player that organises your music primarily on a library based paradigm. Tauon Music Box is playlist based.
  - You want an app that matches the visual style of your desktop environment. Tauon Music Box uses a custom user interface.
  - You want a player that handles importing millions of tracks.
+ - You want a player that's ultra stable. Tauon can crash, maybe.
 
 **Q: What is the license?**
 
@@ -36,21 +37,23 @@ GPLv3+.
 
 It's using a custom GPU accelerated UI written in Python built upon SDL2 with dependency on Cairo/GTK.
 
-**Q: Are HiDPI displays supported?**
-
-Yes. See [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI).
-
-**Q: Can I run under Wayland?**
-
-It should run fine under xwayland. As for native Wayland, support is dependent on SDL2's Wayland support which isn't yet enabled by default yet.
-
-**Q: What audio backend does this application use? Does it use GStreamer?**
+**Q: What audio framework does this application use? Does it use GStreamer?**
 
 No. It uses its own built-in audio processing solution, with miniaudio for output.
 
-**Q: What audio outputs does it support?**
+**Q: Are HiDPI displays supported?**
 
-Linux: PulseAudio compatible
+Yes. The entire UI is capable of fractional scaling. See [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI).
+
+**Q: Can I run under Wayland?**
+
+Yes, Wayland support is enabled by default.
+
+**Q: What audio output servers does it support?**
+
+Linux: PulseAudio compatible (PipeWire). 
+
+> **Note:** PipeWire is much preferred over native PulsuAudio. 
 
 Windows: WASAPI
 
@@ -61,4 +64,5 @@ Its intended to be pronounced *taw-on*. Not *2on* or *toron*.
 **Q: I'm thinking of setting up a music server, which one is best, Plex? Airsonic? Jellyfin?**
 
 Tauon has most feature completeness with Jellyfin.
+
 
