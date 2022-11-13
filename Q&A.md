@@ -1,6 +1,6 @@
 **Q: Is this app free?**
 
-Yes it is! (Its GPLv3 licensed). If you like it make sure to give it a star here on Github.
+Yes it is! (Its GPLv3 licensed). If you like this app, make sure to give it a star here on Github.
 
 **Q: Are there downloads for Windows?**
 
