@@ -9,5 +9,6 @@ Tauon for Windows can be built using MSYS2
 6. Execute `pacman -S - < extra/msyspac.txt` to install required dependencies.
 7. Execute `pip install -r extra/win-requirements.txt` to install python dependencies.
 5. Compile needed Tauon modules using `bash compile-phazor.sh`.
-6. (optional) In source directory, create a directory named `fonts`, and place Noto Sans font files in there.
+5. (optional) Compile translations using `python compile-translations.py`.
+6. (optional) Add recommended fonts: In source directory, create a directory named `fonts`, and place Noto Sans font files in there.
 6. You should now be able to run using `python tauon.py`. To package into an exe: `bash win-build.sh`, then the resulting build will be in the `dist` directory.
