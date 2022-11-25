@@ -3,7 +3,7 @@ Tauon for Windows can be built using MSYS2
 1. Go to http://www.msys2.org/ and download the x86_64 installer.
 2. Follow the instructions on the page for setting up the basic environment.
 3. Run `C:\msys64\mingw64.exe` - a terminal window should pop up.
-4. Update `pacman -Syu`. (You may need to reopen mingw64.exe after this)
+4. Update by running `pacman -Syu`. (You may need to reopen mingw64.exe after this)
 4. Update again and install git `pacman -Syu git`.
 5. `git clone https://github.com/Taiko2k/TauonMusicBox.git --recursive`
 6. Execute `pacman -S - < extra/msyspac.txt` to install required dependencies.
