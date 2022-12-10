@@ -18,7 +18,7 @@ flatpak make-current com.github.taiko2k.tauonmb stable
 ```
 
 
-To remove the beta remote:
+To remove the beta remote (optional):
 ```
 flatpak remote-delete flathub-beta
 ```
