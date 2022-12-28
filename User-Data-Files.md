@@ -17,7 +17,7 @@ First you need to locate the user data folder. You can use the "Open data folder
 | ------------- | ------------- |
 | Linux AUR | `/home/<user>/.local/share/TauonMusicBox` |
 | Flatpak  | `/home/<user>/.var/app/com.github.taiko2k.tauonmb/data/TauonMusicBox`  |
-| Linux portable | `./user-data` |
+| Linux Git | `./user-data` |
 | Windows | `C:\Users\<user>\AppData\Local\Microsoft\Windows\INetCache\TauonMusicBox` |
 
 ### Partial reset
