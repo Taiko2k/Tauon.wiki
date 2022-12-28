@@ -26,4 +26,4 @@ Delete both the files `state.p` and `state.p.backup` and optionally `tauon.conf`
 
 ### Full reset
 
-Delete all the files in this folder (while app is closed). All related player data will be lost unless backed up.
+Delete all the files and folders in this folder (while app is closed). All related player data will be lost unless backed up.
