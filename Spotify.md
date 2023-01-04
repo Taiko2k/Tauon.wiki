@@ -1,5 +1,7 @@
 ## Overview
 
+> :warning: WIP Notice: This page is in the process of being updated for Tauon v7.8.0
+
 This feature allows for the importing, searching and playback control of Spotify music.
 
 > **Note:** Controlling playback of tracks will only work with a Spotify **premium account**.
@@ -14,20 +16,26 @@ This feature allows for the importing, searching and playback control of Spotify
 
 ## What you can do
 
-You can **paste** Spotify **album**, **artist** or **playlist** URL's by pressing <kbd>Ctrl</kbd> + <kbd>v</kbd>. This will import the album to the end of the current playlist in the case of album URL's, or create a new playlist in the case of artist and playlist URL's.
+Most functions will appear in the *playback menu* (the hamburger menu in the bottom right side of the main window). From this menu you can import your liked tracks, your playlists etc.
 
-You can **Search** for albums and artists. To do so, type your search query (this will trigger the standard global search). Then, press <kbd>Tab</kbd> to switch from local search to Spotify search.
+You can also import by Spotify **album**, **artist** or **playlist** URL's by pressing <kbd>Ctrl</kbd> + <kbd>v</kbd>. This will import the album to the end of the current playlist in the case of album URL's, or create a new playlist in the case of artist and playlist URL's.
 
- > **Note:** The search this uses provided by Spotify is kind of crap. You're better off searching using the official client/website.
+And you can **Search** for albums and artists. To do so, type your search query (this will trigger the standard global search). Then, press <kbd>Tab</kbd> to switch from local search to Spotify search.
+
+ > **Note:** This search function provided by the Spotify API may not be as good as searching using the official client/website.
 
 You can *monitor* active playback from a remote Spotify device by clicking `MENU` > `Start Spotify Remote`.
 
-> **Tip**: If you want to **import** the remotely playing album, scroll to the end of a playlist, right click in the empty area at the bottom and click `Add Playing Spotify Album`.
+## Audio Playback
 
-Also see [here](https://tauonmusicbox.rocks/spotify.html) for a more detailed guide.
+For playback of Audio you can use:
 
-## Limitations
+ - The official Spotify client app. This is the default setting. Tauon will try launch Spotify automatically if an instance isn't already available.
+ - The Spotify web player.
+ - A daemon such as [spotifyd](https://github.com/Spotifyd/spotifyd) (Linux only)
+ - Through Tauon itself (Due to a technical limitation you'll need to additionally provide your plaintext Spotify account password to enable this setting) (Linux only)
 
- - Playback of actual audio must be handled by an external application. For this, you can use the official Spotify client, the Spotify web player or a 3rd party client like [Spotifyd](https://github.com/Spotifyd/spotifyd) (Though the official client gives more reliable performance with this feature).
- - Search doesn't generate particularly useful results, especially when searching using an album name. Try search for artist names only.
+## Tips
 
+ - If you have a Spotify connect speaker you want to use, you'll need to do the switching using the Spotify app.
+ - If you want access to the "Release Radar" and "Discover Weekly" playlists, you can ***save*** them in the Spotify app, then they'll appear in Tauon in the import playlist list.
