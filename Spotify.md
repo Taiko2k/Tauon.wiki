@@ -35,5 +35,5 @@ For playback of Audio you can use:
 
 ## Tips
 
- - If you have a Spotify connect speaker you want to use, you'll need to do the switching using the Spotify app.
+ - If you have a Spotify Connect speaker you want to use, you'll need to do the switching using the Spotify app.
  - If you want access to the "Release Radar" and "Discover Weekly" playlists, you can ***save*** them in the Spotify app, then they'll appear in Tauon in the import playlist list.
