@@ -30,10 +30,11 @@ For playback of Audio you can use:
 
  - The official Spotify client app. This is the default setting. Tauon will try launch Spotify automatically if an instance isn't already available.
  - The Spotify web player.
- - A daemon such as [spotifyd](https://github.com/Spotifyd/spotifyd) (Linux only)
- - Through Tauon itself (Due to a technical limitation you'll need to additionally provide the plaintext password to you Spotify account in order to enable this setting) (Linux only)
+ - A daemon such as [spotifyd](https://github.com/Spotifyd/spotifyd). (Linux only)
+ - Through Tauon itself. (Due to a technical limitation you'll need to additionally provide the plaintext password to you Spotify account in order to enable this setting) (Linux only)
 
 ## Tips
 
  - If you have a Spotify Connect speaker you want to use, you'll need to do the switching using the Spotify app.
- - If you want access to the "Release Radar" and "Discover Weekly" playlists, you can ***save*** them in the Spotify app, then they'll appear in Tauon in the import playlist list.
+ - If you want access to the "Release Radar" and "Discover Weekly" playlists, you can ***save*** them in the Spotify app, then they'll appear in Tauon in the import playlist list. 
+ - You can refresh a playlist in Tauon by right clicking the playlist tab and clicking "Regenerate".
