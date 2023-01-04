@@ -14,7 +14,7 @@ This feature allows for the importing, searching and playback control of Spotify
 
 ## What you can do
 
-Most functions will appear in the *playback menu* (the hamburger menu in the bottom right side of the main window). From this menu you can import your liked tracks, your playlists etc.
+Most Spotify specific functions will appear in the *playback menu* (the hamburger menu in the bottom right side of the main window). From this menu you can import your liked tracks, your playlists etc.
 
 You can also import by Spotify **album**, **artist** or **playlist** URL's by pressing <kbd>Ctrl</kbd> + <kbd>v</kbd>. This will import the album to the end of the current playlist in the case of album URL's, or create a new playlist in the case of artist and playlist URL's.
 
