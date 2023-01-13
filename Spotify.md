@@ -33,7 +33,7 @@ For playback of Audio you can use:
    - Tauon will try launch Spotify automatically if an instance isn't already available.
  - The Spotify web player.
  - A daemon such as [spotifyd](https://github.com/Spotifyd/spotifyd). (Linux only)
- - Through Tauon itself.
+ - Tauon itself.
    - Possibly more unreliable.
    - Higher latency than official client.
    - Due to a technical limitation you'll need to additionally provide your plaintext Spotify password.
