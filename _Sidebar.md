@@ -42,7 +42,7 @@
 
  - [Data files](https://github.com/Taiko2k/tauonmb/wiki/User-Data-Files)
  - [Hi-Res Audio](https://github.com/Taiko2k/TauonMusicBox/wiki/Audio-Specs)
- - [Media Keys](https://github.com/Taiko2k/TauonMusicBox/wiki/Media-keys)
+ - [Command control and Media Keys](https://github.com/Taiko2k/TauonMusicBox/wiki/Exteral-Control-and-Media-keys)
  - [Windows-Linux dual install](https://github.com/Taiko2k/TauonMusicBox/wiki/Windows-Linux-dual-install)
  - [Creating custom themes](https://github.com/Taiko2k/TauonMusicBox/wiki/Theming)
  - [Keeping track of playcounts](https://github.com/Taiko2k/tauonmb/wiki/Keeping-track-of-playcounts)
