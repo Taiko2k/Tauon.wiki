@@ -45,8 +45,8 @@ Options:
 --stop
 --next
 --previous
---shuffle
---repeat
+--shuffle   (this toggles shuffle)
+--repeat    (this toggles repeat)
 ```
 
 For example:
@@ -75,7 +75,7 @@ For more advanced control for developers, you can use the remote API. See wiki p
 
 # Windows
 
-Basic play/pause, stop, next, previous keyboard keys should work
+Basic play/pause, stop, next, previous keyboard keys should work.
 
 # macOS
 
