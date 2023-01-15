@@ -69,7 +69,7 @@ See [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Android-Remote-Apps) fo
 
 ### Using Tauon's HTTP API
 
-For more advanced control for developers, you can use the remote API. See wiki page [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Remote-Control-API). Note this needs to be enable in Tauon in a setting.
+For more advanced control for developers, you can use the remote API. See wiki page [here](https://github.com/Taiko2k/TauonMusicBox/wiki/Remote-Control-API). Note this needs to be enabled in Tauon in a setting.
 
 # Other
 
