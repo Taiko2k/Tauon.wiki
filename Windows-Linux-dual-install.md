@@ -6,7 +6,7 @@ In this scenario we have:
 
  - A Windows drive with an install of Tauon.
  - A Linux drive with an install of Tauon.
- - A drive that contains your music collection, mountable by both systems. (i.e NTFS formatted). Ill refer to this as the '3rd' drive.
+ - A drive that contains your music collection, mountable by both systems. (i.e NTFS formatted). Ill refer to this as the '3rd drive'.
 
 ### How to set up
 
