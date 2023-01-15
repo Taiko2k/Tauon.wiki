@@ -1,4 +1,4 @@
-# Local commands and media keys (Linux only)
+# Local (Linux only)
 
 ## Media keys
 
