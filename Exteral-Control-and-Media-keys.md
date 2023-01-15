@@ -27,7 +27,7 @@ Here is an example command for switching to the next song:
 dbus-send --print-reply --session --dest=org.mpris.MediaPlayer2.tauon /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Next
 ```
 
-> **Note:** Tauon does not implement the *playlist* MPRIS interface
+> **Note:** Tauon does not implement the *tracklist* or *playlists* MPRIS interface
 
 ### Tauon launch option
 
