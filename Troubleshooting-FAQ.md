@@ -21,4 +21,4 @@ It *should* be detected if you have them. It's up to you to manage your library 
 
 **Q: Some of the thumbnails in the gallery aren't showing the right cover image, how to I change it?**
 
-For every album, while playing, switch the image in the right side panel by left clicking on the image.
+Right click the thumbnail, choose "Image...", then choose "Next".
