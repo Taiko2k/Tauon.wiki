@@ -1,6 +1,6 @@
 **Q: Is this app free?**
 
-Yes it is! (Its GPLv3 licensed). If you like this app, make sure to give it a star here on Github.
+Yes it is! (Its GPLv3 licensed). If you like this app, make sure to give it a star here on Github!
 
 **Q: Are there downloads for Windows?**
 
@@ -18,7 +18,7 @@ Depends on what you mean by that. The design goal has been to provide a smooth u
 
 **Q: Does Tauon Music Box respect my privacy?**
 
-User privacy has been a design priority. See [Privacy and Network Access](https://github.com/Taiko2k/TauonMusicBox/wiki/Privacy-and-Network-Access).
+User privacy has been a design priority. There should be no background network access except for features that require it within scope.
 
 **Q: Amazing. Are there any reasons I wouldn't want to use this player?**
 
@@ -43,7 +43,7 @@ No. It uses its own built-in audio processing solution, with miniaudio for outpu
 
 **Q: Are HiDPI displays supported?**
 
-Yes. The entire UI is capable of fractional scaling. See [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI).
+Yes. The entire UI is capable of fractional scaling. See [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI). Though there are known bugs when using multiple monitors with mixed DPI.
 
 **Q: Can I run under Wayland?**
 
@@ -65,4 +65,6 @@ Its intended to be pronounced *taw-on*. Not *2on* or *toron*.
 
 Tauon has most feature completeness with Jellyfin.
 
+**Q: Are any other platforms supported?**
 
+There are provisions for running on BSD and macOS, but no official packages are provided for these platforms.
