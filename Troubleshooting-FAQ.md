@@ -14,10 +14,9 @@ In the event of a major `python` update, all python AUR packages need to be rebu
 
 Tauon doesn't have background scanning. You need to either manually import items, or use the "Rescan Folders" function from a playlist tab context menu.
 
-
 **Q: Some of my albums don't have album art!**
 
-It *should* be detected if you have them. It's up to you to manage your library and provide them. For convenience, while playing a particular album you can right click the album art viewport in the right side panel and select "Quick fetch cover art".
+It *should* be detected if you have them. If you don't have thee it's up to you to manage your library and provide them. For convenience, while playing a particular album you can right click the album art viewport in the right side panel and select "Quick fetch cover art".
 
 **Q: Some of the thumbnails in the gallery aren't showing the right cover image, how to I change it?**
 
