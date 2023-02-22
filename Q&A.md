@@ -66,3 +66,7 @@ Tauon currently has most feature completeness with Jellyfin.
 **Q: Are any other platforms supported?**
 
 There are provisions for running on BSD and macOS, but no official packages are provided for these platforms.
+
+**Q: Why do other music players lag and chug but Tauon is dreamy smooth despite being written in Python of all things?**
+
+:wink: 
