@@ -22,3 +22,7 @@ It *should* be detected if you have them. It's up to you to manage your library 
 **Q: Some of the thumbnails in the gallery aren't showing the right cover image, how to I change it?**
 
 Right click the thumbnail, choose "Image...", then choose "Next".
+
+**Q: Always-on-top for mini-mode doesn't work on Wayland**
+
+This is a current upstream limitation. To workaround you can tell Tauon to use xwayland, to do this, open Tauon's user data dir (*"MENU" > "Settings..." > "Function" > "Open data folder"*) and create an empty file named `x11`. (You can to this by opening a terminal at that location and running `touch x11`)
