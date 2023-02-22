@@ -1,7 +1,5 @@
 ## Overview
 
-> :warning: WIP Notice: This page is in the process of being updated for Tauon v7.8.0
-
 This feature allows for the importing, searching and playback control of Spotify music. Note that controlling playback of audio will only work with a **Spotify premium account**.
 
 ## Setup
