@@ -51,9 +51,7 @@ Yes, Wayland support is enabled by default.
 
 **Q: What audio output servers does it support?**
 
-Linux: PulseAudio compatible (PipeWire). 
-
-> **Note:** PipeWire is much preferred over native PulsuAudio. 
+Linux: PipeWire via pipewire-pulse. 
 
 Windows: WASAPI
 
@@ -63,7 +61,7 @@ Its intended to be pronounced *taw-on*. Not *2on* or *toron*.
 
 **Q: I'm thinking of setting up a music server, which one is best, Plex? Airsonic? Jellyfin?**
 
-Tauon has most feature completeness with Jellyfin.
+Tauon currently has most feature completeness with Jellyfin.
 
 **Q: Are any other platforms supported?**
 
