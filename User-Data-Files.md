@@ -1,6 +1,6 @@
 ## Locating the user data file directory
 
-To locate the user data folder. You can use the "Open data folder" as described above. If that's not working, here are some common paths:
+To locate the user data folder. You can use the "Open data folder" as described above. Otherwise, here are some common paths:
 
 
 | Platform  | Path |
