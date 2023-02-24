@@ -1,6 +1,6 @@
 ## Locating the user data file directory
 
-To locate the user data folder. You can use the "Open data folder" button under "MENU" > "Settings". Otherwise, here are some common paths:
+To locate the user data folder you can use the "Open data folder" button under "MENU" > "Settings". Otherwise, here are some common paths:
 
 
 | Platform  | Path |
