@@ -24,7 +24,7 @@ There are two important files in this directory:
 
 ### Partial reset
 
-Delete both the files `state.p` and `state.p.backup` and optionally `tauon.conf` (while app is closed). This will delete all playlists and reset most settings, but keep track loves, play-counts and ratings.
+Delete both the files `state.p` and `state.p.backup` and optionally `tauon.conf` (while app is closed). This will delete all playlists and reset most settings, but keeps track loves, play-counts and ratings.
 
 ### Full reset
 
