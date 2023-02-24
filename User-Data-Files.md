@@ -1,16 +1,6 @@
-## User data files
+## Locating the user data file directory
 
-You can open the data folder by going "MENU" > "Settings..." > "Function" > "Open data folder"
-
- - `state.p` Contains playlists, track database information and settings.
-
- - `star.p` Contains track play time and love information independent of the main database. See [Keeping track of playcounts](https://github.com/Taiko2k/tauonmb/wiki/Keeping-track-of-playcounts).
-
-> **Tip:** If you want to backup or move installation, you can copy this user data folder. If you only care about keeping playcounts/loves/ratings, you only need to keep `star.p`.
-
-## Resetting the application
-
-First you need to locate the user data folder. You can use the "Open data folder" as described above. If that's not working, here are some common paths:
+To locate the user data folder. You can use the "Open data folder" as described above. If that's not working, here are some common paths:
 
 
 | Platform  | Path |
@@ -19,6 +9,18 @@ First you need to locate the user data folder. You can use the "Open data folder
 | Flatpak  | `/home/<user>/.var/app/com.github.taiko2k.tauonmb/data/TauonMusicBox`  |
 | Linux Git | `./user-data` |
 | Windows | `C:\Users\<user>\AppData\Local\Microsoft\Windows\INetCache\TauonMusicBox` |
+
+## Data files
+
+There are two important files in this directory:
+
+ - `state.p` Contains playlists, track database information and settings.
+
+ - `star.p` Contains track play time and love information independent of the main database. See [Keeping track of playcounts](https://github.com/Taiko2k/tauonmb/wiki/Keeping-track-of-playcounts).
+
+> **Tip:** If you want to backup or move installation, you can copy this user data folder. If you only care about keeping playcounts/loves/ratings, you only need to keep `star.p`.
+
+## Resetting the application
 
 ### Partial reset
 
