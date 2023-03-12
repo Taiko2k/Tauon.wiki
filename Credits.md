@@ -3,10 +3,11 @@
  - Created by Taiko2k
 
 #### Additional code contribution:
-
+ 
+ - [dannysu](https://github.com/dannysu) (various commits)
  - gSilas (Sorting bug fix)
  - krateng (Maloja native support)
- - ritlew (Jellyfin support)
+ - ritlew (Initial Jellyfin support)
 
 ### 3rd party software used includes:
 
