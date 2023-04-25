@@ -15,6 +15,7 @@ These are the general steps to building development Tauon:
     - libopusfile
     - libopenmpt
     - libsamplerate
+    - libappindicator
     - libmpg123
     - noto-fonts (optional)
     - noto-fonts-cjk (optional)
