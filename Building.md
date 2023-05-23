@@ -1,4 +1,4 @@
-These are the general steps to building development Tauon:
+These are the general steps to building Tauon:
 
  1. Clone Tauon repo `git clone https://github.com/Taiko2k/TauonMusicBox.git` then `cd TauonMusicBox`.
  2. Init submodules using `git submodule update --init --recursive`.
