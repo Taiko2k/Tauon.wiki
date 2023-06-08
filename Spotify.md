@@ -25,7 +25,7 @@ And you can **Search** for albums and artists. To do so, type your search query 
 
  > **Note:** This search function provided by the Spotify API isn't as good as the search on the official client/website.
 
-You can *monitor* active playback from a remote Spotify device by clicking the bottom hamburger menu > `Start Spotify Remote`.
+You can *monitor* active playback from a remote Spotify device by clicking the bottom hamburger menu > `Start Spotify Remote`. In this mode Tauon will just show you what's playing. If you manually start playing a Spotify track in Tauon, Tauon will take over control of playback.
 
 ## Audio Playback
 
@@ -45,3 +45,4 @@ For playback of Audio you can use:
  - If you have a Spotify Connect speaker you want to use, you'll need to do the switching using the Spotify app.
  - If you want access to the "Release Radar" and "Discover Weekly" playlists, you can ***save*** them in the Spotify app, then they'll appear in Tauon in the import playlist list. 
  - You can refresh a playlist in Tauon by right clicking the playlist tab and clicking "Regenerate".
+ - There are some track context menu functions 
