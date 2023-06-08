@@ -11,10 +11,9 @@ This feature allows for the importing, searching and playback control of Spotify
 2. In that same settings section of Tauon Music Box, click the `Authorise` button. You will be redirected to Spotify to log in.
 3. Back in Tauon Music Box, click the **`Enable`** toggle next to the Spotify tab to toggle on the Spotify specific features.
 
-## What you can do
+## Importing tracks
 
 ![Screenshot from 2023-06-09 02-39-48-cropped](https://github.com/Taiko2k/TauonMusicBox/assets/17271572/7b0790e5-4442-429f-829e-09d133080d73)
-
 
 
 Most Spotify specific functions will appear in the *playback hamburger menu* as shown above. From this menu you can import your liked tracks, your playlists etc.
@@ -24,6 +23,8 @@ You can also import via Spotify URL's by pressing <kbd>Ctrl</kbd> + <kbd>v</kbd>
 And you can **Search** for albums and artists. To do so, type your search query (this will trigger the standard global search). Then, press <kbd>Tab</kbd> to switch from local search to Spotify search.
 
  > **Note:** This search function provided by the Spotify API isn't as good as the search on the official client/website.
+
+## Remote control monitor
 
 You can *monitor* active playback from a remote Spotify device by clicking the bottom hamburger menu > `Start Spotify Remote`. In this mode Tauon will just show you what's playing. If you manually start playing a Spotify track in Tauon, Tauon will take over control of playback.
 
