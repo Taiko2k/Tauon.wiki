@@ -4,8 +4,9 @@ This feature allows for the importing, searching and playback control of Spotify
 
 ## Setup
 
+1. Make sure you have Spotify Premium.
 1. Create an app in the [Spotify developer dashboard](https://developer.spotify.com/dashboard/applications).
-2. Edit the app settings adding the following **Redirect URL**: `http://localhost:7811/spotredir`. Make sure to scroll to the bottom and click **save**.
+2. Edit the app settings adding the following **Redirect URL**: `http://localhost:7811/spotredir`. (Make sure to scroll to the bottom and click **save**!)
 3. Copy the **Client ID**, then in Tauon Music Box; paste it under `MENU` > `Settings` > `Accounts` > `Spotify`.
 2. In that same settings section of Tauon Music Box, click the `Authorise` button. You will be redirected to Spotify to log in.
 3. Back in Tauon Music Box, click the **`Enable`** toggle next to the Spotify tab to toggle on the Spotify specific features.
@@ -18,9 +19,9 @@ You can also import via Spotify URL's by pressing <kbd>Ctrl</kbd> + <kbd>v</kbd>
 
 And you can **Search** for albums and artists. To do so, type your search query (this will trigger the standard global search). Then, press <kbd>Tab</kbd> to switch from local search to Spotify search.
 
- > **Note:** This search function provided by the Spotify API may not be as good as searching using the official client/website.
+ > **Note:** This search function provided by the Spotify API isn't as good as the search on the official client/website.
 
-You can *monitor* active playback from a remote Spotify device by clicking `MENU` > `Start Spotify Remote`.
+You can *monitor* active playback from a remote Spotify device by clicking the bottom hamburger menu > `Start Spotify Remote`.
 
 ## Audio Playback
 
@@ -32,9 +33,7 @@ For playback of Audio you can use:
  - The Spotify web player.
  - A daemon such as [spotifyd](https://github.com/Spotifyd/spotifyd). (Linux only)
  - Tauon itself.
-   - Possibly more unreliable.
-   - Higher latency than official client.
-   - Due to a technical limitation you'll need to additionally provide your plaintext Spotify password.
+   - Due to a technical limitation you'll need to additionally provide your plaintext Spotify password. See MENU > Settings > Accounts > Spotify > Enable local audio playback.
    
 
 ## Tips
