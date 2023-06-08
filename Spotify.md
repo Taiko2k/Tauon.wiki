@@ -45,4 +45,7 @@ For playback of Audio you can use:
  - If you have a Spotify Connect speaker you want to use, you'll need to do the switching using the Spotify app.
  - If you want access to the "Release Radar" and "Discover Weekly" playlists, you can ***save*** them in the Spotify app, then they'll appear in Tauon in the import playlist list. 
  - You can refresh a playlist in Tauon by right clicking the playlist tab and clicking "Regenerate".
- - There are some track context menu functions 
+ - There are some track context menu functions such as Show Full Album and Get Recommended Tracks.
+    ![Screenshot from 2023-06-09 02-46-29-cropped](https://github.com/Taiko2k/TauonMusicBox/assets/17271572/3a2e9bc3-96ed-4e81-bb29-310564ccb696)
+
+   
