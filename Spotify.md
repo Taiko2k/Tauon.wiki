@@ -30,14 +30,12 @@ You can *monitor* active playback from a remote Spotify device by clicking the b
 
 ## Audio Playback
 
-For playback of Audio you can use:
+There are two modes of audio playback:
 
- - The official Spotify client app. 
+ - Through an external Spotify player such as the official Spotify client app. 
    - This is the default setting. 
-   - Tauon will try launch Spotify automatically if an instance isn't already available.
- - The Spotify web player.
- - A daemon such as [spotifyd](https://github.com/Spotifyd/spotifyd). (Linux only)
- - Tauon itself.
+   - Tauon will try launch Spotify automatically if an instance isn't detected.
+ - Through Tauon itself.
    - Due to a technical limitation you'll need to additionally provide your plaintext Spotify password. See MENU > Settings > Accounts > Spotify > Enable local audio playback.
    
 
