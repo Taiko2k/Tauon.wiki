@@ -13,7 +13,11 @@ This feature allows for the importing, searching and playback control of Spotify
 
 ## What you can do
 
-Most Spotify specific functions will appear in the *playback menu* (the hamburger menu in the bottom right side of the main window). From this menu you can import your liked tracks, your playlists etc.
+![Screenshot from 2023-06-09 02-39-48-cropped](https://github.com/Taiko2k/TauonMusicBox/assets/17271572/7b0790e5-4442-429f-829e-09d133080d73)
+
+
+
+Most Spotify specific functions will appear in the *playback menu* as shown above. From this menu you can import your liked tracks, your playlists etc.
 
 You can also import via Spotify URL's by pressing <kbd>Ctrl</kbd> + <kbd>v</kbd> to paste them on the main window. This will import the album to the end of the current playlist in the case of album URL's, or create a new playlist in the case of artist and playlist URL's.
 
