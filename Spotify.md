@@ -24,7 +24,7 @@ You can also import via Spotify URL's by pressing <kbd>Ctrl</kbd> + <kbd>v</kbd>
 
 You can **Search** for albums and artists. To do so, type your search query (this will trigger the standard global search). Then, press <kbd>Tab</kbd> to switch from local search to Spotify search.
 
- > **Note:** This search function provided by the Spotify API isn't as good as the search on the official client/website. I'd suggest searching using the Spotify website then paste the URL into Tauon.
+ > **Note:** This search function provided by the Spotify API isn't as good as the search on the official client/website. I'd suggest searching using the Spotify website then paste the URL of content you want into Tauon.
 
 ## Remote control monitor
 
