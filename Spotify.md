@@ -18,11 +18,13 @@ This feature allows for the importing, searching and playback control of Spotify
 
 Most Spotify specific functions will appear in the *playback hamburger menu* as shown above. From this menu you can import your liked tracks, your playlists etc.
 
+> **Tip:** If you want access to the "Release Radar" and "Discover Weekly" playlists, you can ***save*** them in the Spotify app, then they'll appear in the Import Spotify > Playlist... list. 
+
 You can also import via Spotify URL's by pressing <kbd>Ctrl</kbd> + <kbd>v</kbd> to paste them on the main window. This will import the album to the end of the current playlist in the case of album URL's, or create a new playlist in the case of artist and playlist URL's.
 
-And you can **Search** for albums and artists. To do so, type your search query (this will trigger the standard global search). Then, press <kbd>Tab</kbd> to switch from local search to Spotify search.
+You can **Search** for albums and artists. To do so, type your search query (this will trigger the standard global search). Then, press <kbd>Tab</kbd> to switch from local search to Spotify search.
 
- > **Note:** This search function provided by the Spotify API isn't as good as the search on the official client/website.
+ > **Note:** This search function provided by the Spotify API isn't as good as the search on the official client/website. I'd suggest searching using the Spotify website then paste the URL into Tauon.
 
 ## Remote control monitor
 
@@ -42,7 +44,6 @@ There are two modes of audio playback:
 ## Tips
 
  - If you have a Spotify Connect speaker you want to use, you'll need to do the switching using the Spotify app.
- - If you want access to the "Release Radar" and "Discover Weekly" playlists, you can ***save*** them in the Spotify app, then they'll appear in Tauon in the import playlist list. 
  - You can refresh a playlist in Tauon by right clicking the playlist tab and clicking "Regenerate".
  - There are some track context menu functions such as Show Full Album and Get Recommended Tracks.
     ![Screenshot from 2023-06-09 02-46-29-cropped](https://github.com/Taiko2k/TauonMusicBox/assets/17271572/3a2e9bc3-96ed-4e81-bb29-310564ccb696)
