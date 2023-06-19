@@ -1,3 +1,8 @@
+## Creating a Jellyfin server
+
+If you don't already have a Jellyfin server setup you can easily try it out on Linux using the [Jellyfin Server Flatpak](https://flathub.org/apps/org.jellyfin.JellyfinServer). For Windows see [Jellyfin Downloads](https://jellyfin.org/downloads/windows).
+
+> **Tip:** If using the Flatpak server, use Flatseal to grant access to your music library path.
 
 ## Connect to your server and import your library
 
