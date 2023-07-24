@@ -6,6 +6,7 @@ Tauon for Windows can be built using MSYS2
 4. Update by running `pacman -Syu`. (You may need to reopen mingw64.exe after this)
 4. Update again and install git `pacman -Syu git`.
 5. Clone Tauon repo `git clone https://github.com/Taiko2k/TauonMusicBox.git --recursive`
+5. `cd TauonMusicBox`
 6. Execute `pacman -S - < extra/msyspac.txt` to install required dependencies.
 7. Execute `pip install -r extra/win-requirements.txt` to install python dependencies.
 5. Compile needed Tauon modules using `bash compile-phazor.sh`.
