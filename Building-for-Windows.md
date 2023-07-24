@@ -16,5 +16,5 @@ Tauon for Windows can be built using MSYS2
    1. Install Visual Studio
    2. Open `src/smtc/TauonSMTC.sln`
    3. Select the release configuration and build.
-   4. From the build directory copy `TauonSMTC.dll` to `TauonMusicBox/lib`.
+   4. From the build directory copy `TauonSMTC.dll` to `/lib`.
 6. You should now be able to run using `python tauon.py`. To package into an exe: `bash win-build.sh`, then the resulting build will be in the `dist` directory.
