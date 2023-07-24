@@ -12,4 +12,9 @@ Tauon for Windows can be built using MSYS2
 5. Compile needed Tauon modules using `bash compile-phazor.sh`.
 5. (optional) Compile translations using `python compile-translations.py`.
 6. (optional) Add recommended fonts: In source directory, create a directory named `fonts`, and place Noto Sans font files in there.
+6. (optional) Build the SMTC module:
+   1. Install Visual Studio
+   2. Open `src/smtc/TauonSMTC.sln`
+   3. Select the release configuration and build.
+   4. From the build directory copy `TauonSMTC.dll` to `TauonMusicBox/lib`.
 6. You should now be able to run using `python tauon.py`. To package into an exe: `bash win-build.sh`, then the resulting build will be in the `dist` directory.
