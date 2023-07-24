@@ -12,7 +12,7 @@ Tauon for Windows can be built using MSYS2
 5. Compile needed Tauon modules using `bash compile-phazor.sh`.
 5. (optional) Compile translations using `python compile-translations.py`.
 6. (optional) Add recommended fonts: In source directory, create a directory named `fonts`, and place Noto Sans font files in there.
-6. (optional) Build the SMTC module:
+6. (optional) Build the SMTC module (needed for media keys to work):
    1. Install Visual Studio
    2. Open `src/smtc/TauonSMTC.sln`
    3. Select the release configuration and build.
