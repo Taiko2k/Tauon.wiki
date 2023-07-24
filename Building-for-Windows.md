@@ -8,7 +8,7 @@ Tauon for Windows can be built using MSYS2
 5. Clone Tauon repo `git clone https://github.com/Taiko2k/TauonMusicBox.git --recursive`
 5. `cd TauonMusicBox`
 6. Execute `pacman -S - < extra/msyspac.txt` to install required dependencies.
-7. Execute `pip install -r extra/win-requirements.txt` to install python dependencies.
+7. Execute `pip install -r extra/win-requirements.txt` to install python dependencies. (Might need `pacman -S mingw-w64-x86_64-rust`)
 5. Compile needed Tauon modules using `bash compile-phazor.sh`.
 5. (optional) Compile translations using `python compile-translations.py`.
 6. (optional) Add recommended fonts: In source directory, create a directory named `fonts`, and place Noto Sans font files in there.
