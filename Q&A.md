@@ -1,10 +1,10 @@
-**Q: Is this app free?**
+**Q: What audio engine does this app use?**
 
-Yes it is! (Its GPLv3 licensed). If you like this app, make sure to give it a star here on Github!
+It uses its own audio playback with miniaudio for output.
 
 **Q: Are there downloads for Windows?**
 
-Yes. See the [Releases](https://github.com/Taiko2k/TauonMusicBox/releases) page.
+Yes, but builds my lag behind the latest release. See the [Releases](https://github.com/Taiko2k/TauonMusicBox/releases) page.
 
 **Q: Can this application handle large music collections?**
 
@@ -12,13 +12,13 @@ Tauon Music Box is intended to work well with ***medium*** to large music librar
 
 There's no hard limit to the number of tracks you can import, but to give a ballpark number, it should handle at least up to ~50k tracks comfortably.
 
-**Q: Is this application lightweight?**
+**Q: What toolkit is this program using?**
 
-Depends on what you mean by that. The design goal has been to provide a smooth user experience. In terms of optimization of resource usage, this has not been as much of a priority as you may find with other projects. You can expect system RAM usage to be around 300MB with a medium sized music library, and VRAM usage to around 150MB.
+It's using a custom GPU accelerated UI written in Python built upon SDL2 with dependency on Cairo.
 
-**Q: Does Tauon Music Box respect my privacy?**
+**Q: What is the license?**
 
-User privacy has been a design priority. There should be no background network access except for features that require it within scope.
+Its GPLv3+ licensed. If you like this app, make sure to give it a star here on Github!
 
 **Q: Amazing. Are there any reasons I wouldn't want to use this player?**
 
@@ -29,35 +29,11 @@ Maybe? Here are some reasons I can think of.
  - You want a player that handles importing millions of tracks.
  - You want a player that's ultra stable. Tauon can crash, maybe.
 
-**Q: What is the license?**
+**Q: Can I load music from network folders?**
 
-GPLv3+. 
+On Linux if you can mount the folder you can access it like any other filesystem. Network folders aren't supported on Windows.
 
-**Q: What toolkit is this program using?**
-
-It's using a custom GPU accelerated UI written in Python built upon SDL2 with dependency on Cairo/GTK.
-
-**Q: What audio framework does this application use? Does it use GStreamer?**
-
-No. It uses its own built-in audio processing solution, with miniaudio for output.
-
-**Q: Are HiDPI displays supported?**
-
-Yes. The entire UI is capable of fractional scaling. See [HiDPI](https://github.com/Taiko2k/TauonMusicBox/wiki/HiDPI). Though there are known bugs when using multiple monitors with mixed DPI.
-
-**Q: Can I run under Wayland?**
-
-Yes, Wayland support is enabled by default.
-
-**Q: What audio output servers does it support?**
-
-Linux: PipeWire via pipewire-pulse. 
-
-Windows: WASAPI
-
-**Q: How to I pronounce the name Tauon?**
-
-Its intended to be pronounced *taw-on*. Not *2on* or *toron*. 
+This isn't necessarily the ideal way of doing it however. Better to run a music network server designed specifically for music.
 
 **Q: I'm thinking of setting up a music server, which one is best, Plex? Airsonic? Jellyfin?**
 
@@ -66,7 +42,3 @@ Tauon currently has most feature completeness with Jellyfin.
 **Q: Are any other platforms supported?**
 
 There are provisions for running on BSD and macOS, but no official packages are provided for these platforms.
-
-**Q: Why do other music players lag and chug but Tauon is dreamy smooth despite being written in Python of all things?**
-
-:wink: 
