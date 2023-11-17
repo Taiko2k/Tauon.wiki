@@ -4,7 +4,7 @@ It uses its own audio playback with miniaudio for output.
 
 **Q: Are there downloads for Windows?**
 
-Yes, but builds my lag behind the latest release. See the [Releases](https://github.com/Taiko2k/TauonMusicBox/releases) page.
+Yes, but builds may lag behind the latest release. See the [Releases](https://github.com/Taiko2k/TauonMusicBox/releases) page.
 
 **Q: Can this application handle large music collections?**
 
