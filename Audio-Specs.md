@@ -2,7 +2,7 @@ DSD files are not supported.
 
 High resolution playback is supported but only with FLAC.
 
-**Tauon's codec support is as follows:**
+Tauon's codec implementation status:
 
 
 |            | Codec                   | Preserve high resolution? | Preserve Samplerate?           |
