@@ -32,12 +32,12 @@ These are the general steps to building Tauon:
 
     ### Debian/Ubuntu
 
-    *todo add `libgme`, `libpipewire`*
+    *todo add `libpipewire` (`libpipewire-0.3-dev`?)*
 
-    > sudo apt install libsdl2-2.0-0 libsdl2-image-2.0-0 fonts-noto python3-gi python3-cairo gir1.2-notify-0.7 python3-gi-cairo libwavpack-dev libsamplerate0-dev libopenmpt-dev libvorbis-dev libopusfile-dev libflac-dev libmpg123-dev
+    > sudo apt install -y libsdl2-2.0-0 libsdl2-image-2.0-0 fonts-noto python3-gi python3-cairo gir1.2-notify-0.7 python3-gi-cairo libwavpack-dev libsamplerate0-dev libopenmpt-dev libvorbis-dev libopusfile-dev libflac-dev libgme-dev libmpg123-dev
     
  5. Run `bash compile-phazor.sh`.
- 6. Run `python compile-translations.py` (optional).
+ 6. Run `python compile_translations.py` (optional).
  7. To start Tauon, run `python3 tauon.py`.
 
 
