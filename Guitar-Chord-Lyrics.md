@@ -1,3 +1,11 @@
+# This feature was removed!
+
+...due to lack of maintenance, and seeming lack of users.  
+
+If you used this feature and desire to get it back, create an Issue about it.
+
+---
+
 ### This feature allows you to import lyrics that have guitar chord highlighting. :musical_note: :guitar: 
 
 To enable, go `MENU` > `Settings...` > `Function` > `Enable guitar chord lyrics`
