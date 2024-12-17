@@ -10,7 +10,7 @@ Tauon for Windows can be built using MSYS2
 6. Execute `pacman -S --needed --noconfirm - < extra/msyspac.txt` to install required dependencies
 6. (optional) Download and place `librespot.exe` in the root of the folder
 7. Execute `pip install -r requirements_windows.txt`\* to install python dependencies. (Might need `pacman -S mingw-w64-x86_64-rust`)
-5. Compile needed Tauon modules using `bash compile-phazor.sh`
+5. Compile needed Tauon modules using `bash run.sh` and select Compile Phazor
 5. (optional) Compile translations using `python compile_translations.py`\**
 6. (optional) Add recommended fonts: In source directory, create a directory named `fonts`, and place Noto Sans font files in there.<br>
   Easiest way to get these is to copy the folder from an existing Tauon installation
@@ -21,8 +21,4 @@ Tauon for Windows can be built using MSYS2
    3. Select the release configuration and build
    4. From the build directory copy `TauonSMTC.dll` to `/lib`
 6. You should now be able to run using `python __main__.py`<br>
-  To package into an exe: `bash win-build.sh`, then the resulting build will be in the `dist` directory.
-
-\* 7.8.3 version and earlier uses `extra/win-requirements.txt`
-\* 7.8.3 version and earlier uses `compile-translations.py`
-\* 7.8.3 version and earlier uses `tauon.py` instead of `__main__.py`
+  To package into an exe: `bash run.sh` and select Windows Build,  then the resulting build will be in the `dist` directory.
