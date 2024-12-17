@@ -9,9 +9,9 @@ Tauon for Windows can be built using MSYS2
 5. `cd TauonMusicBox`
 6. Execute `pacman -S --needed --noconfirm - < extra/msyspac.txt` to install required dependencies
 6. (optional) Download and place `librespot.exe` in the root of the folder
-7. Execute `pip install -r requirements_windows.txt`\* to install python dependencies. (Might need `pacman -S mingw-w64-x86_64-rust`)
+7. Execute `pip install -r requirements_windows.txt` to install python dependencies. (Might need `pacman -S mingw-w64-x86_64-rust`)
 5. Compile needed Tauon modules using `bash run.sh` and select Compile Phazor
-5. (optional) Compile translations using `python compile_translations.py`\**
+5. (optional) Compile translations using `python compile_translations.py`
 6. (optional) Add recommended fonts: In source directory, create a directory named `fonts`, and place Noto Sans font files in there.<br>
   Easiest way to get these is to copy the folder from an existing Tauon installation
 6. (optional) Build the SMTC module, which is needed for the media keys to work.<br>
