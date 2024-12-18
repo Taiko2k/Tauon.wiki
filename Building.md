@@ -38,6 +38,6 @@ These are the general steps to building Tauon:
     
  5. Run `bash compile-phazor.sh`.
  6. Run `python compile_translations.py` (optional).
- 7. To start Tauon, run `python3 tauon.py`.
+ 7. To start Tauon, run `python __main__.py`.
 
 
