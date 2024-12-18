@@ -36,7 +36,7 @@ These are the general steps to building Tauon:
 
     > sudo apt install -y libdbus-1-dev libsdl2-2.0-0 libsdl2-image-2.0-0 fonts-noto gir1.2-notify-0.7 libcairo2-dev python3-gi-cairo libwavpack-dev libsamplerate0-dev libopenmpt-dev libvorbis-dev libopusfile-dev libflac-dev libgme-dev libmpg123-dev
     
- 5. Run `bash compile-phazor.sh`.
+ 5. Run `./run.sh` and select Compile Phazor.
  6. Run `python compile_translations.py` (optional).
  7. To start Tauon, run `python __main__.py`.
 
