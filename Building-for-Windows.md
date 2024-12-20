@@ -20,4 +20,4 @@ Tauon for Windows can be built using MSYS2
    3. Select the release configuration and build
    4. From the build directory copy `TauonSMTC.dll` to `/lib`
 6. You should now be able to run using `python src/tauon/__main__.py`<br>
-  To package into an exe: `bash run.sh` and select Windows Build,  then the resulting build will be in the `dist` directory.
+  To package into an exe: `./run.sh` and select Windows Build,  then the resulting build will be in the `dist` directory.
