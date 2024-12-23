@@ -17,6 +17,7 @@ These are the general steps to building Tauon:
     - libsamplerate
     - libappindicator
     - libmpg123
+    - librsvg
     - noto-fonts (optional)
     - noto-fonts-cjk (optional)
       
