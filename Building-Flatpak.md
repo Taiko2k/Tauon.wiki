@@ -8,7 +8,7 @@ You can build from source and install it by cloning that repo and using:
 
 Note that you may need to install the relevant SDK's in addition to the runtimes.
 
-## Maintenance scatchpad
+## Maintenance scratchpad
 
 :warning: wip
 
