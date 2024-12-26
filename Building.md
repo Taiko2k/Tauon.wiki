@@ -39,4 +39,5 @@ These are the general steps to building Tauon:
  6. Run `python compile_translations.py` (optional).
  7. To start Tauon, run `python src/tauon/__main__.py`.
 
+If you run into issues and think these instructions are wrong/out-of-date, you can check what the [CI action](https://github.com/Taiko2k/Tauon/blob/master/.github/workflows/build_Linux.yaml) does and compare - open an Issue if it does turn out to be this way.
 
