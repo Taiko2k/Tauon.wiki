@@ -35,8 +35,10 @@
 #### Development Related
 
  - [Translations](https://github.com/Taiko2k/tauonmb/wiki/Translations)
+ - [Development builds](https://github.com/Taiko2k/TauonMusicBox/wiki/Development-builds)
  - [Building for Linux](https://github.com/Taiko2k/TauonMusicBox/wiki/Building)
  - [Building for Windows](https://github.com/Taiko2k/TauonMusicBox/wiki/Building-for-Windows)
+ - [Building for macOS](https://github.com/Taiko2k/TauonMusicBox/wiki/Building-for-macOS)
 
 #### Other
 
