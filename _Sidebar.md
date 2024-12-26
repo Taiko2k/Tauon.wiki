@@ -37,8 +37,8 @@
  - [Translations](https://github.com/Taiko2k/Tauon/wiki/Translations)
  - [Development builds](https://github.com/Taiko2k/Tauon/wiki/Development-builds)
  - [Building for Linux](https://github.com/Taiko2k/Tauon/wiki/Building)
- - [Building for Windows](https://github.com/Taiko2k/Tauon/wiki/Building-for-Windows)
  - [Building for macOS](https://github.com/Taiko2k/Tauon/wiki/Building-for-macOS)
+ - [Building for Windows](https://github.com/Taiko2k/Tauon/wiki/Building-for-Windows)
 
 #### Other
 
