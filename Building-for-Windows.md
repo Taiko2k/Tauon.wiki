@@ -14,7 +14,7 @@ Tauon for Windows can be built using MSYS2
 1. (optional) Compile translations using `python compile_translations.py`
 1. (optional) Add recommended fonts: In source directory, create a directory named `fonts`, and place Noto Sans font files in there.<br>
   Easiest way to get these is to copy the folder from an existing Tauon installation
-1. (optional) Build the SMTC module, which is needed for the media keys to work.<br>
+1. (optional) [Download](https://github.com/Taiko2k/Tauon/releases/latest)  or build the SMTC module, which is needed for the media keys to work.<br>
   You can also grab this from an existing installation if you're lazy, the code doesn't change often:  
     1. Install via Visual studio:
         1. Install Visual Studio
