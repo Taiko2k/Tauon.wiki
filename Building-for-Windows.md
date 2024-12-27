@@ -15,11 +15,17 @@ Tauon for Windows can be built using MSYS2
 1. (optional) Add recommended fonts: In source directory, create a directory named `fonts`, and place Noto Sans font files in there.<br>
   Easiest way to get these is to copy the folder from an existing Tauon installation
 1. (optional) Build the SMTC module, which is needed for the media keys to work.<br>
-  You can also grab this from an existing installation if you're lazy, the code doesn't change often:
-   1. Install Visual Studio
-   2. Open `src/smtc/TauonSMTC.sln`
-   3. Select the release configuration and build
-   4. From the build directory copy `TauonSMTC.dll` to `/lib`
+  You can also grab this from an existing installation if you're lazy, the code doesn't change often:  
+    1. Install via Visual studio:
+        1. Install Visual Studio
+        2. Open `src/smtc/TauonSMTC.sln`
+        3. Select the release configuration and build
+        4. From the build directory copy `TauonSMTC.dll` to `/lib`  
+    2. Install via MS Build Tools in cmd.exe (MSBuild.exe):
+        1. Install MS Build Tools
+        2. Open cmd.exe and set the PATH variable to the tools: `set PATH=%PATH%;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin`
+        3. Run `msbuild.exe /p:Configuration=Release TauonSMTC.sln` 
+
 1. You should now be able to run using `python src/tauon/__main__.py`<br>
   To package into an exe: `./run.sh` and select Windows Build,  then the resulting build will be in the `dist` directory.
 
