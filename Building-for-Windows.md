@@ -25,7 +25,6 @@ Tauon for Windows can be built using MSYS2
         1. Install MS Build Tools
         2. Open cmd.exe and set the PATH variable to the tools: `set PATH=%PATH%;C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Current\Bin`
         3. Run `msbuild.exe /p:Configuration=Release TauonSMTC.sln` 
-
 1. You should now be able to run using `python src/tauon/__main__.py`<br>
   To package into an exe: `./run.sh` and select Windows Build,  then the resulting build will be in the `dist` directory.
 
