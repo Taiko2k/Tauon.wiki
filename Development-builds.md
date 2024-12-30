@@ -2,14 +2,18 @@ Every commit to Tauon attempts to build a release for Linux, macOS and Windows.
 
 Note that if you intend to run a development release, make sure to backup your user data beforehand, as there can be breaking changes or serious bugs.
 
-You can run these releases by downloading them from the Summary of the GitHub Action that created it, and launching the executable file after extracting the double-packed archive.
+You can run these releases by downloading them from the Summary of the GitHub Action that created it:
 
 ![image](https://github.com/user-attachments/assets/65d887b9-7574-4c8f-8c85-65809aaeeb3d)
 
-You can also view all builds from `master` branch are [here](https://github.com/Taiko2k/Tauon/actions?query=branch%3Amaster).
+You can also view all builds from `master` branch are [here](https://github.com/Taiko2k/Tauon/actions?query=branch%3Amaster):
 
 ![image](https://github.com/user-attachments/assets/88ada53e-876c-4800-a331-f02323b35afd)
 
 And then locate the download on the Summary page:
 
 ![image](https://github.com/user-attachments/assets/e4a3b202-457a-4ec5-8062-3dc1d08666dd)
+
+Extract the downloaded archive (twice, it is double packed) and launch the executable, the archive structure looks like this at the moment (the useless top level directories will hopefully be removed soon):
+
+![image](https://github.com/user-attachments/assets/b2f52911-43d2-4259-ae0c-0aae29f4f121)
