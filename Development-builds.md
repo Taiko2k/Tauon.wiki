@@ -14,7 +14,7 @@ And then locate the download on the Summary page:
 
 ![image](https://github.com/user-attachments/assets/e4a3b202-457a-4ec5-8062-3dc1d08666dd)
 
-Extract the downloaded archive (and then the extracted archive file, it is double packed, feature of GitHub CI, unfortunately) and launch the executable.
+For Windows and Linux, extract the downloaded archive (and then the extracted archive file, it is double packed, feature of GitHub CI, unfortunately) and launch the executable.
 
 The archive structure looks like this at the moment (the useless top level directories will hopefully be removed soon):
 
