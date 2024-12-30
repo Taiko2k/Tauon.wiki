@@ -6,3 +6,5 @@ One can run these releases by downloading them from the Summary of the GitHub Ac
 
 ![image](https://github.com/user-attachments/assets/65d887b9-7574-4c8f-8c85-65809aaeeb3d)
 ![image](https://github.com/user-attachments/assets/e4a3b202-457a-4ec5-8062-3dc1d08666dd)
+
+One can view all builds from `master` branch are [here](https://github.com/Taiko2k/Tauon/actions?query=branch%3Amaster)
