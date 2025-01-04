@@ -6,6 +6,10 @@ You can build from source and install it by cloning that repo and using:
 
 `flatpak-builder --force-clean --user --install build-dir com.github.taiko2k.tauonmb.json`
 
+Or alternatively:
+
+`flatpak-builder --force-clean --repo=repo build com.github.taiko2k.tauonmb.json; flatpak build-bundle repo com.github.taiko2k.tauonmb.flatpak com.github.taiko2k.tauonmb`
+
 Note that you may need to install the relevant SDK's in addition to the runtimes.
 
 ## Maintenance scratchpad
