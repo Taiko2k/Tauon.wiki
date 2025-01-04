@@ -22,4 +22,28 @@ Get `Cargo.lock` from librespot repo
 
 #### Generating python sources:
 
-`./flatpak-pip-generator pillow dbus-python pylast mutagen pysdl2 send2trash requests beautifulsoup4 plexapi musicbrainzngs pypresence setproctitle pulsectl natsort tekore websocket-client pychromecast opencc-python-reimplemented colored_traceback jxlpy tidalapi`
+```bash
+flatpak-pip-generator \
+	pillow \
+	dbus-python \
+	pylast \
+	mutagen \
+	pysdl2 \
+	send2trash \
+	requests \
+	beautifulsoup4 \
+	plexapi \
+	musicbrainzngs \
+	pypresence \
+	setproctitle \
+	unidecode \
+	pulsectl \
+	natsort \
+	tekore \
+	websocket-client \
+	pychromecast \
+	opencc-python-reimplemented \
+	colored_traceback \
+	jxlpy \
+	tidalapi
+```
