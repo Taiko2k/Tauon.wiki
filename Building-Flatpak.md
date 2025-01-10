@@ -18,6 +18,10 @@ Note that you may need to install the relevant SDK's in addition to the runtimes
 
 Using scripts from https://github.com/flatpak/flatpak-builder-tools
 
+#### Bumping up the submodules symlink
+
+TODO, this is needed to update some deps.
+
 #### Generating librespot sources:
 
 Get `Cargo.lock` from librespot repo
