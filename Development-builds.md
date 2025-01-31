@@ -1,8 +1,9 @@
+*Note that if you intend to run a development release, make sure to backup your user data beforehand, as there can be breaking changes or serious bugs.*
+
 Every commit to Tauon attempts to build a release for Linux, macOS and Windows.
 
-Note that if you intend to run a development release, make sure to backup your user data beforehand, as there can be breaking changes or serious bugs.
 
-You can locate the Action run for the release by clicking on the green checkmark next to a specific commit, then on Details:
+You can locate the Action run responsible for building the release by clicking on the green checkmark next to a specific commit, then on Details:
 
 ![image](https://github.com/user-attachments/assets/65d887b9-7574-4c8f-8c85-65809aaeeb3d)
 
