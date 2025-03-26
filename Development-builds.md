@@ -1,6 +1,6 @@
 *Note that if you intend to run a development release, make sure to backup your user data beforehand, as there can be breaking changes or serious bugs.*
 
-Every commit to Tauon attempts to build a release for Linux, macOS and Windows.
+Every commit to Tauon attempts to build a release for Linux, macOS and Windows. The latest release from `master` branch is available as a Pre-Release in the [Releases](https://github.com/Taiko2k/Tauon/releases) section.
 
 
 You can locate the Action run responsible for building the release by clicking on the green checkmark next to a specific commit, then on Details:
