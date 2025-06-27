@@ -12,19 +12,21 @@ These are the general steps to building Tauon:
 
     *todo add `libgme`, `libpipewire`*
 
-    > sudo dnf install gcc pygobject2-devel libnotify-devel SDL2-devel SDL2_image-devel wavpack-devel flac-devel libvorbis-devel opusfile-devel libopenmpt-devel libsamplerate-devel libmpg123-devel
+    > sudo dnf install gcc pygobject2-devel libnotify-devel SDL3-devel SDL3_image-devel wavpack-devel flac-devel libvorbis-devel opusfile-devel libopenmpt-devel libsamplerate-devel libmpg123-devel
 
     ### Debian/Ubuntu
 
-    > sudo apt install -y libayatana-appindicator3-dev gir1.2-rsvg-2.0 libpipewire-0.3-dev libdbus-1-dev libsdl2-2.0-0 libsdl2-image-2.0-0 fonts-noto gir1.2-notify-0.7 libcairo2-dev python3-gi-cairo libwavpack-dev libsamplerate0-dev libopenmpt-dev libvorbis-dev libopusfile-dev libflac-dev libgme-dev libmpg123-dev
+    > sudo apt install -y libayatana-appindicator3-dev gir1.2-rsvg-2.0 libpipewire-0.3-dev libdbus-1-dev libsdl3 libsdl3 fonts-noto gir1.2-notify-0.7 libcairo2-dev python3-gi-cairo libwavpack-dev libsamplerate0-dev libopenmpt-dev libvorbis-dev libopusfile-dev libflac-dev libgme-dev libmpg123-dev
+
+    > Note that SDL3 is not packaged yet
 
     ### Generic
 
     - pygobject 
     - ffmpeg
     - libnotify
-    - sdl2
-    - sdl2-image
+    - sdl3
+    - sdl3-image
     - libwavpak
     - flac
     - libvorbis
@@ -45,4 +47,5 @@ These are the general steps to building Tauon:
  7. To start Tauon, run `python src/tauon/__main__.py`.
 
 If you run into issues and think these instructions are wrong/out-of-date, you can check what the [CI action](https://github.com/Taiko2k/Tauon/blob/master/.github/workflows/build_Linux.yaml) does and compare - open an Issue if it does turn out to be this way.
+
 
