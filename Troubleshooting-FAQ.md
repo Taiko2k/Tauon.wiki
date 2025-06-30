@@ -1,3 +1,7 @@
+**Q: My music isn't detected any more! (Its in `/run` or `/mnt` and I'm using Flatpak)**
+
+Its unfortunate that Flatpak is designed to inconvenience the user in this way. You can work around this "*feature*" by using the instructions here: https://github.com/Taiko2k/Tauon/wiki/Flatpak-Extra-Steps
+
 **Q: I'm using Flatpak with NVIDIA and the window just shows an empty border on launch**
 
 Try run `flatpak update`.
