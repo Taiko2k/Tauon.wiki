@@ -1,8 +1,10 @@
-If your music is located outside of `~Music` you will need to add Flatpak permission to access that. 
+If your music is located outside of `~Music` such as in `/mnt`, you will need to add an explicit Flatpak permission to access that, otherwise file access cannot persist over a reboot.
+
+After applying the permission, reboot Tauon then try import your music again.
 
 Topics covered:
 
- - [Granting file access](#gui-way-using-flatseal) (GUI way)
+ - [Granting file access](#gui-way-using-flatseal) (GUI way with Flatseal)
  - [Granting file access](#granting-file-access) (Terminal way)
  - [Edit with Picard](#edit-with-picard)
  - [Discord Rich Presence](#discord-rich-presence)
@@ -60,11 +62,7 @@ Note that only ***host*** installed Picard will work. Picard installed using Fla
 
 #### Flatpak Tauon to non-Flatpack Discord:
 
-`flatpak override --user com.github.taiko2k.tauonmb --filesystem=xdg-run/discord-ipc-0`
-
-> **Note**: Omit `--user` and run as sudo if Tauon was installed to system rather than user
-
-> **Note**: You may need to have Tauon running *before* Discord for RP to work, or vice-versa.
+No special configuration should be necessary.
 
 #### Non-Flatpak Tauon to Flatpak Discord:
 
