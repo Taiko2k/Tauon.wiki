@@ -1,3 +1,5 @@
-There is experimental support for [macOS](https://github.com/Taiko2k/Tauon/issues/577), in lieu of nicer instructions for now, one can follow what the CI action for macOS does - https://github.com/Taiko2k/Tauon/blob/master/.github/workflows/build_macOS.yaml
+In lieu of nicer instructions for now, one can follow what the CI action for macOS does - https://github.com/Taiko2k/Tauon/blob/master/.github/workflows/build_and_release.yaml
 
-If you simply want to get a DMG and 7.9.0+ which should start to ship with them was not released yet, you can grab one by means of using a [Development build](https://github.com/Taiko2k/Tauon/wiki/Development-builds)
+We build both x64 and arm64 images.
+
+You do not need to build Tauon yourself if you're not a developer, we have official releases available in the Releases tab.
