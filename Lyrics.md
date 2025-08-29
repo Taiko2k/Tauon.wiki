@@ -1,6 +1,6 @@
 You can view lyrics in either the ***right side panel*** (playing track only) or the "**Showcase + Lyrics**" view. Both of these have a **right click** context menu that gives various operations regarding lyrics.
 
-There are three kinds of lyrics that can be shown: ***Standard***, ***Synced*** and ***Chord*** (Chord can only be shown in showcase view).
+There are three kinds of lyrics that can be shown: ***Standard***, ***Synced*** and ***Chord*** (Chord can only be shown in showcase view). Standard and Synced lyrics can both be modified or created in the new [Lyrics Editor](https://github.com/Taiko2k/Tauon/wiki/Lyrics-Editor).
 
 ## Standard Lyrics
 
