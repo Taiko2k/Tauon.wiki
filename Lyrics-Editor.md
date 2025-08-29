@@ -93,10 +93,6 @@ Tauon uses the LRC format for synced lyrics, and plain text for unsynced lyrics.
 
 If none of the lines are timed, lyrics will save as **unsynced**, even if they were edited in the **synced editor**.
 
-### Backups
-Tauon will automatically save backups of your current synced lyrics. These are not the same as normal saves - they're not shown in the player or written to the track. They're for getting back your progress if you make a big mistake, like closing the program without saving, clearing all the lyrics or searching for new lyrics by accident. If you do any of those, visit the right-click menu and click `Backups...` > `Load Current Backup` to get your progress back. 
-- **Note:** backups are tied to a track's internal ID. Only one backup will exist per track.
-
 A full save will write your finished lyrics back to the database, as well as to your filesystem. 
 - **Tip:** by default, it will write **unsynced** lyrics to the `lyrics` field in the original file's metadata, and **synced** lyrics to a separate `.lrc` lyric file. You can turn this off in the right-click menu - but heed the warning.
 
@@ -104,6 +100,10 @@ Besides clicking the green `SAVE` button, you can also press **Ctrl + S** to sav
 - **Note:** end-of-track behavior only runs if the lyrics editor is **open** when the track changes! It does not occur in the background.
 
 If you get any warnings while saving, don't worry, it will save a backup no matter what. If there's nothing wrong with the lyrics themselves, they will also save to Tauon's internal database. 
+
+### Backups
+Tauon will automatically save backups of your current synced lyrics. These are not the same as normal saves - they're not shown in the player or written to the track. They're for getting back your progress if you make a big mistake, like closing the program without saving, clearing all the lyrics or searching for new lyrics by accident. If you do any of those, visit the right-click menu and click `Backups...` > `Load Current Backup` to get your progress back. 
+- **Note:** backups are tied to a track's internal ID. Only one backup will exist per track.
 
 ***
 
