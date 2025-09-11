@@ -65,10 +65,11 @@ Timestamps display to the left of the lyrics text. A full timestamp can be telep
 
 You can edit timestamps even after they've been put in! Hover your mouse over a timestamp and hold **Alt**, then scroll or use the left and right arrow keys to nudge the timestamp. 
 - **Hint:** hold **Ctrl** for even finer editing. 
-- **Tip:** If your mouse is somewhere else entirely (outside the line editing section), these same controls will edit the active line.
+- **Tip:** If your mouse is somewhere else entirely (outside the line editing section), or (pending feature merge) if Tauon is currently playing, these same controls will edit the active line.
 
-We'll also warp you straight to the timestamp so you can make sure it's timed correctly :) UNLESS you edited an inactive line while Tauon was already playing. Then we won't do that.
+We'll also warp you straight to the timestamp so you can make sure it's timed correctly :)
 - **Tip:** if you're doing fine-grained editing, make sure your lyrics are displaying at the right time. Find your `synced-lyrics-time-offset` setting in the config file (accessible via the main Settings menu) and tune it by trial and error.
+- **Tip:** (pending feature merge) while playing, press and release **Alt** on its own to warp back to the start of the current line.
 
 ***
 
