@@ -46,7 +46,9 @@ If you do make a mistake, you can go back and try again! Click the `≪5` button
 - **Tip:** the `Previous` button will remove your faulty timestamp for you. 
 
 You can also **Right-click** the `TIME` button, or press **Backspace**, to combine the `≪5` and the `Previous` buttons together. The player will seek back to whichever of the two is the most recent, deleting the current timestamp if necessary.
-- **Tip:** hold **Alt** while pressing any of these to seek back *without* removing any timestamps. 
+- **Tip:** hold **Alt** while pressing any of these to seek back *without* removing any timestamps.
+
+To navigate between lines while playing, press **Alt** + **arrow keys** (up or down). This only works on lines that are already timed, because we also warp you to the timestamp :)
 
 There are also some modifiers you can use while clicking the `TIME` button (or pressing **Enter**) to do more specific things. 
 - Hold **Alt** to time the current line instead of the next one.
