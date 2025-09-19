@@ -65,11 +65,11 @@ Timestamps display to the left of the lyrics text. A full timestamp can be telep
 
 You can edit timestamps even after they've been put in! Hover your mouse over a timestamp and hold **Alt**, then scroll or use the left and right arrow keys to nudge the timestamp. 
 - **Hint:** hold **Ctrl** for even finer editing. 
-- **Tip:** If your mouse is somewhere else entirely (outside the line editing section), or (pending feature merge) if Tauon is currently playing, these same controls will edit the active line.
+- **Tip:** If your mouse is somewhere else entirely (outside the line editing section), or if Tauon is currently playing, these same controls will edit the active line.
 
 We'll also warp you straight to the timestamp so you can make sure it's timed correctly :)
 - **Tip:** if you're doing fine-grained editing, make sure your lyrics are displaying at the right time. Find your `synced-lyrics-time-offset` setting in the config file (accessible via the main Settings menu) and tune it by trial and error.
-- **Tip:** (pending feature merge) while playing, press and release **Alt** on its own to warp back to the start of the current line.
+- **Tip:** while playing, press and release **Alt** on its own to warp back to the start of the current line.
 
 ***
 
@@ -95,7 +95,7 @@ Tauon uses the LRC format for synced lyrics, and plain text for unsynced lyrics.
 If none of the lines are timed, lyrics will save as **unsynced**, even if they were edited in the **synced editor**.
 
 A full save will write your finished lyrics back to the database, as well as to your filesystem. 
-- **Tip:** by default, it will write **unsynced** lyrics to the `lyrics` field in the original file's metadata, and **synced** lyrics to a separate `.lrc` lyric file. You can turn this off in the right-click menu - but heed the warning.
+- **Tip:** we will always write **unsynced** lyrics to the `lyrics` field in the original file's metadata. However, by default, **synced** lyrics will write to a separate `.lrc` lyric file. You can turn this off in the right-click menu - but heed the warning.
 
 Besides clicking the green `SAVE` button, you can also press **Ctrl + S** to save your lyrics. If you have set your end-of-track behavior to `Fully save and continue` (in the right-click menu), you don't have to do anything special, just let it play :)
 - **Note:** end-of-track behavior only runs if the lyrics editor is **open** when the track changes! It does not occur in the background.
