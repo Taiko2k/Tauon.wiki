@@ -1,4 +1,4 @@
-If your music is located outside of `~Music` such as in `/mnt`, you will need to add an explicit Flatpak permission to access that, otherwise file access cannot persist over a reboot.
+If your music is located outside of `~/Music` such as in `/mnt`, you will need to add an explicit Flatpak permission to access that, otherwise file access cannot persist over a reboot.
 
 After applying the permission, reboot Tauon then try import your music again.
 
