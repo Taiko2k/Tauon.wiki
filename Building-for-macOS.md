@@ -1,4 +1,4 @@
-We only build the arm64 images, x64(Intel-based Macs) support was removed as runners became paid.
+We only build the arm64 images, x64(Intel-based Macs) support was [removed](https://github.com/Taiko2k/Tauon/pull/1829) as runners became paid.
 
 In lieu of nicer instructions for now, one can follow what the CI action for macOS does - https://github.com/Taiko2k/Tauon/blob/master/.github/workflows/build_and_release.yaml
 
