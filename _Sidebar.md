@@ -20,7 +20,6 @@
  - [Guitar Chord Lyrics](https://github.com/Taiko2k/Tauon/wiki/Guitar-Chord-Lyrics)
  - [Chromecast](https://github.com/Taiko2k/Tauon/wiki/Chromecast)
  - [Field Editing](https://github.com/Taiko2k/Tauon/wiki/Edit-Fields)
- - [Generators (Smart Playlists)](https://github.com/Taiko2k/Tauon/wiki/Generator-Codes)
 
 #### Network Sources
  
