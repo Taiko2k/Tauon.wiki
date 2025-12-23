@@ -45,5 +45,4 @@
  - [Windows-Linux dual install](https://github.com/Taiko2k/Tauon/wiki/Windows-Linux-dual-install)
  - [Creating custom themes](https://github.com/Taiko2k/Tauon/wiki/Theming)
  - [Keeping track of playcounts](https://github.com/Taiko2k/Tauon/wiki/Keeping-track-of-playcounts)
- - [HiDPI](https://github.com/Taiko2k/Tauon/wiki/HiDPI)
  - [Community submissions](https://github.com/Taiko2k/Tauon/discussions/categories/show-and-tell)
