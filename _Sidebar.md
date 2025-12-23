@@ -7,7 +7,6 @@
 
 #### Advanced features
 
- - [Controller Mapping](https://github.com/Taiko2k/Tauon/wiki/Controller-Mapping)
  - [Context Menu Functions](https://github.com/Taiko2k/Tauon/wiki/Context-Menu-Details)
  - [Delete and Rename Folders](https://github.com/Taiko2k/Tauon/wiki/Delete-and-Rename-Physical-Folders)
  - [Export and Import Playlists](https://github.com/Taiko2k/Tauon/wiki/Export-and-Import-Playlists)
