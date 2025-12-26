@@ -17,7 +17,6 @@
  - [Sync](https://github.com/Taiko2k/Tauon/wiki/Transcode-and-Sync)
  - [Lyrics](https://github.com/Taiko2k/Tauon/wiki/Lyrics)
  - [Editing Lyrics](https://github.com/Taiko2k/Tauon/wiki/Lyrics-Editor)
- - [Guitar Chord Lyrics](https://github.com/Taiko2k/Tauon/wiki/Guitar-Chord-Lyrics)
  - [Chromecast](https://github.com/Taiko2k/Tauon/wiki/Chromecast)
  - [Field Editing](https://github.com/Taiko2k/Tauon/wiki/Edit-Fields)
 
