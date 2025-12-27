@@ -1,7 +1,6 @@
 #### Main
 
  - [Project Q&A](https://github.com/Taiko2k/Tauon/wiki/Q&A)
- - [Troubleshooting FAQ](https://github.com/Taiko2k/Tauon/wiki/Troubleshooting-FAQ)
  - [Flatpak Extra Steps](https://github.com/Taiko2k/Tauon/wiki/Flatpak-Extra-Steps)
  - [Discord Rich Presence](https://github.com/Taiko2k/Tauon/wiki/Discord-RP)
 
