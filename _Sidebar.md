@@ -24,7 +24,6 @@
  - [Jellyfin](https://github.com/Taiko2k/Tauon/wiki/Jellyfin)
  - [Tauon](https://github.com/Taiko2k/Tauon/wiki/Tauon-Satellite)
  - [Offline caching](https://github.com/Taiko2k/Tauon/wiki/Offline-Caching)
- - [Spotify](https://github.com/Taiko2k/Tauon/wiki/Spotify)
 
 #### Development Related
 
