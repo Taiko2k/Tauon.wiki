@@ -36,7 +36,6 @@
 
 #### Other
 
- - [Data files](https://github.com/Taiko2k/Tauon/wiki/User-Data-Files)
  - [Command control and Media Keys](https://github.com/Taiko2k/Tauon/wiki/Exteral-Control-and-Media-keys)
  - [Windows-Linux dual install](https://github.com/Taiko2k/Tauon/wiki/Windows-Linux-dual-install)
  - [Creating custom themes](https://github.com/Taiko2k/Tauon/wiki/Theming)
