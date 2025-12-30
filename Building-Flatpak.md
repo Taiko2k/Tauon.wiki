@@ -10,6 +10,7 @@ cd com.github.taiko2k.tauonmb.git
 git submodule init
 git submodule update
 flatpak install -y org.gnome.Sdk/x86_64/49
+flatpak install -y org.freedesktop.Sdk.Extension.rust-stable/x86_64/25.08
 ```
 
 and then using:
