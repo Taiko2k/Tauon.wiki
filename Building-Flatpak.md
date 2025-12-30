@@ -2,7 +2,17 @@ For end users you can install the built Flatpak from Flathub by using `flatpak i
 
 The Flatpak manifest lives at https://github.com/flathub/com.github.taiko2k.tauonmb.
 
-You can build from source and install it by cloning that repo and using:
+You can build from source by setting up the prerequsities:
+
+```bash
+git clone git@github.com:flathub/com.github.taiko2k.tauonmb.git
+cd com.github.taiko2k.tauonmb.git
+git submodule init
+git submodule update
+flatpak install -y org.gnome.Sdk/x86_64/49
+```
+
+and then using:
 
 `flatpak-builder --force-clean --user --install build-dir com.github.taiko2k.tauonmb.json`
 
