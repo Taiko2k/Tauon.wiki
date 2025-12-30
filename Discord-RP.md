@@ -1,6 +1,6 @@
 Discord Rich Presence allows you to show your currently playing track as your Discord game status.
 
-> **AUR users:** Install AUR dependency `python-lynxpresence` (previously, and hopefully in the future, `python-pypresence`). (Restart Tauon if running after installing)
+> **AUR users:** Install AUR dependency `python-pypresence`. (Restart Tauon if running after installing)
 
 To enable:
 
