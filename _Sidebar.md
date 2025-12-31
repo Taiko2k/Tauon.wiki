@@ -20,7 +20,6 @@
 #### Network Sources
  
  - [PLEX | Koel | Airsonic](https://github.com/Taiko2k/Tauon/wiki/Network-source-setup)
- - [Jellyfin](https://github.com/Taiko2k/Tauon/wiki/Jellyfin)
  - [Tauon](https://github.com/Taiko2k/Tauon/wiki/Tauon-Satellite)
  - [Offline caching](https://github.com/Taiko2k/Tauon/wiki/Offline-Caching)
 
