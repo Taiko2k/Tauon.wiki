@@ -10,7 +10,6 @@
  - [Export and Import Playlists](https://github.com/Taiko2k/Tauon/wiki/Export-and-Import-Playlists)
  - [Artist List](https://github.com/Taiko2k/Tauon/wiki/Artist-list)
  - [Folder Relocate](https://github.com/Taiko2k/Tauon/wiki/Folder-Relocate)
- - [Sync](https://github.com/Taiko2k/Tauon/wiki/Transcode-and-Sync)
  - [Lyrics](https://github.com/Taiko2k/Tauon/wiki/Lyrics)
  - [Editing Lyrics](https://github.com/Taiko2k/Tauon/wiki/Lyrics-Editor)
  - [Chromecast](https://github.com/Taiko2k/Tauon/wiki/Chromecast)
