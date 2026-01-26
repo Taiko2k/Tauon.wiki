@@ -1,11 +1,7 @@
-#### Main
+#### Notes
 
  - [Flatpak Extra Steps](https://github.com/Taiko2k/Tauon/wiki/Flatpak-Extra-Steps)
  - [Discord Rich Presence](https://github.com/Taiko2k/Tauon/wiki/Discord-RP)
-
-#### Advanced features
-
- - [Chromecast](https://github.com/Taiko2k/Tauon/wiki/Chromecast)
 
 #### Development Related
 
