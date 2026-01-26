@@ -6,7 +6,6 @@
 #### Advanced features
 
  - [Chromecast](https://github.com/Taiko2k/Tauon/wiki/Chromecast)
- - [Field Editing](https://github.com/Taiko2k/Tauon/wiki/Edit-Fields)
 
 #### Development Related
 
