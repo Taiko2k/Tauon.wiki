@@ -8,12 +8,6 @@
  - [Chromecast](https://github.com/Taiko2k/Tauon/wiki/Chromecast)
  - [Field Editing](https://github.com/Taiko2k/Tauon/wiki/Edit-Fields)
 
-#### Network Sources
- 
- - [PLEX | Koel | Airsonic](https://github.com/Taiko2k/Tauon/wiki/Network-source-setup)
- - [Tauon](https://github.com/Taiko2k/Tauon/wiki/Tauon-Satellite)
- - [Offline caching](https://github.com/Taiko2k/Tauon/wiki/Offline-Caching)
-
 #### Development Related
 
  - [Translations](https://github.com/Taiko2k/Tauon/wiki/Translations)
