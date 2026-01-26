@@ -8,7 +8,6 @@ Tauon for Windows can be built using MSYS2
 1. `cd TauonMusicBox`
 1. Execute `pacman -S --needed --noconfirm - < extra/msyspac.txt` to install required dependencies
 1. (optional) [Download](https://github.com/Taiko2k/Tauon/releases/latest) (or compile: `cargo install librespot`) and place `librespot.exe` in the root of the folder
-1. (optional) [Download](https://github.com/Taiko2k/Tauon/releases/latest) (or compile as per instructions in `extra/TaskbarLib.idl`) and place `TaskbarLib.tlb` in the root of the folder
 1. Execute `pip install -r requirements.txt` to install python dependencies
 1. Compile needed Tauon modules using `./run.sh` and select Compile Phazor
 1. (optional) Compile translations using `python compile_translations.py`
