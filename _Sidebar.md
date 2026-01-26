@@ -5,8 +5,6 @@
 
 #### Advanced features
 
- - [Delete and Rename Folders](https://github.com/Taiko2k/Tauon/wiki/Delete-and-Rename-Physical-Folders)
- - [Folder Relocate](https://github.com/Taiko2k/Tauon/wiki/Folder-Relocate)
  - [Chromecast](https://github.com/Taiko2k/Tauon/wiki/Chromecast)
  - [Field Editing](https://github.com/Taiko2k/Tauon/wiki/Edit-Fields)
 
