@@ -47,7 +47,7 @@ flatpak-pip-generator \
 	dbus-python \
 	pylast \
 	mutagen \
-	pysdl2 \
+	pysdl3 \
 	send2trash \
 	requests \
 	beautifulsoup4 \
