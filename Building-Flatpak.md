@@ -45,7 +45,6 @@ Get `Cargo.lock` from librespot repo
 flatpak-pip-generator \
 	pillow \
 	dbus-python \
-	pylast \
 	mutagen \
 	pysdl3 \
 	send2trash \
@@ -66,3 +65,5 @@ flatpak-pip-generator \
 	jxlpy \
 	tidalapi
 ```
+
+`pylast` and some other things are built separately because TODO
