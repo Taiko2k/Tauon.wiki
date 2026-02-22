@@ -43,7 +43,7 @@ Get `Cargo.lock` from librespot repo
 
 ```bash
 flatpak-pip-generator \
-	pillow \
+	pillow pybind11 \
 	dbus-python \
 	mutagen \
 	pysdl3 \
