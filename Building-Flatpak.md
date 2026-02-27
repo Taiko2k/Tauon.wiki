@@ -46,7 +46,7 @@ flatpak-pip-generator \
 	pybind11 pillow \
 	dbus-python \
 	mutagen \
-	pysdl3 \
+	PySDL3 \
 	send2trash \
 	requests \
 	beautifulsoup4 \
