@@ -47,10 +47,10 @@ flatpak-pip-generator \
 	dbus-python \
 	mutagen \
 	PySDL3 \
-	send2trash \
+	Send2Trash \
 	requests \
 	beautifulsoup4 \
-	plexapi \
+	PlexAPI \
 	musicbrainzngs \
 	pypresence \
 	setproctitle \
