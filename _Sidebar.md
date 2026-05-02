@@ -5,7 +5,6 @@
 
 #### Development Related
 
- - [Translations](https://github.com/Taiko2k/Tauon/wiki/Translations)
  - [Development builds](https://github.com/Taiko2k/Tauon/wiki/Development-builds)
  - [Building for Android](https://github.com/Taiko2k/Tauon/wiki/Building-for-Android)
  - [Building for Linux](https://github.com/Taiko2k/Tauon/wiki/Building)
