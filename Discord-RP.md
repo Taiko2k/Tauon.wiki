@@ -4,7 +4,7 @@ Discord Rich Presence allows you to show your currently playing track as your Di
 
 To enable:
 
- - Go to `MENU` > `Settings...` > `Function` > Page `4` > and tick `Enable Discord Rich Presence`.
+ - Go to `MENU` > `Settings...` > `Connections` category > and check `Enable Discord Rich Presence`.
 
 > **Note:** Status will only be displayed while a track is playing
 
