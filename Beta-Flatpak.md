@@ -8,7 +8,7 @@ flatpak install flathub-beta com.github.taiko2k.tauonmb
 flatpak make-current com.github.taiko2k.tauonmb beta
 ```
 
-Again, once you finished testing, you should switch back to stable using because beta may not always be up to date with stable.
+Once you finished testing you can switch back to stable:
 
 
 ### To perform the reverse of the above steps:
