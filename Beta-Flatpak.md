@@ -1,4 +1,4 @@
-Releases of Tauon on the Flathub beta channel are released situationally for testing and may not be up to date with latest development commit or stable release.
+Releases of Tauon on the Flathub beta channel are released situationally for testing and may not be up to date with latest development version.
 
 ### To install:
 
