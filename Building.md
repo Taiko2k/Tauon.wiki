@@ -1,8 +1,8 @@
 These are the general steps to building Tauon:
 
- 1. Clone Tauon repo `git clone https://github.com/Taiko2k/TauonMusicBox.git` then `cd TauonMusicBox`.
- 2. Init submodules using `git submodule update --init --recursive`.
- 4. Install system dependencies. Package names might differ between distros.
+ 1. Clone Tauon repo `git clone https://github.com/Taiko2k/TauonMusicBox.git` then `cd TauonMusicBox`
+ 1. Init submodules using `git submodule update --init --recursive`
+ 1. Install system dependencies. Package names might differ between distros
 
     ### Arch Linux
 
@@ -39,12 +39,10 @@ These are the general steps to building Tauon:
     - noto-fonts (optional)
     - noto-fonts-cjk (optional)
  
- 3. Setup a python venv `python -m venv venv`
- 4. Activate the venv `source venv/bin/activate`
- 3. Install python dependencies. You can use `pip install -r requirements.txt`.
- 5. Run `./run.sh` and select Compile Phazor with PipeWire support.
- 6. Run `python compile_translations.py` (optional).
- 7. To start Tauon, run `python src/tauon/__main__.py`.
+ 1. Setup a python venv `python -m venv venv`
+ 1. Activate the venv `source venv/bin/activate`
+ 1. Build Tauon via `pip install .`
+ 1. To start Tauon, run `python src/tauon/__main__.py`
 
 If you run into issues and think these instructions are wrong/out-of-date, you can check what the [CI action](https://github.com/Taiko2k/Tauon/blob/master/.github/workflows/build_Linux.yaml) does and compare - open an Issue if it does turn out to be this way.
 
