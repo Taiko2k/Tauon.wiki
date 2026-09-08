@@ -33,7 +33,7 @@ These are the general steps to building Tauon:
     - libopusfile
     - libopenmpt
     - libsamplerate
-    - libappindicator
+    - libappindicator (no longer needed on SDL 3.6.0+)
     - libmpg123
     - librsvg
     - noto-fonts (optional)
