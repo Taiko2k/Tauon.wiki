@@ -10,9 +10,9 @@ These are the general steps to building Tauon:
 
     ### Fedora
 
-    *todo add `libgme`, `libpipewire`*
+    *todo add `libpipewire`*
 
-    > sudo dnf install gcc pygobject2-devel libnotify-devel SDL3-devel SDL3_image-devel wavpack-devel flac-devel libvorbis-devel opusfile-devel libopenmpt-devel libsamplerate-devel libmpg123-devel
+    > sudo dnf install ffmpeg-devel gcc gcc-c++ pygobject2-devel python3-gobject libjxl-devel libnotify-devel librsvg2-devel SDL3-devel SDL3_image-devel flac-devel game-music-emu-devel opusfile-devel libopenmpt-devel libsamplerate-devel libmpg123-devel libvorbis-devel wavpack-devel google-noto-fonts-common google-noto-cjk-fonts
 
     ### Debian/Ubuntu
 
