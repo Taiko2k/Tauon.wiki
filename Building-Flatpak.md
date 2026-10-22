@@ -1,69 +1,46 @@
-For end users you can install the built Flatpak from Flathub by using `flatpak install com.github.taiko2k.tauonmb`
+End users can install Tauon from Flathub:
+
+```bash
+flatpak install flathub com.github.taiko2k.tauonmb
+```
 
 The Flatpak manifest lives at https://github.com/flathub/com.github.taiko2k.tauonmb.
 
-You can build from source by setting up the prerequsities:
+## Building from source
+
+You need `flatpak-builder`, either from your distro or as `org.flatpak.Builder` from Flathub, and the Flathub remote set up.
 
 ```bash
-git clone git@github.com:flathub/com.github.taiko2k.tauonmb.git
-cd com.github.taiko2k.tauonmb.git
-git submodule init
-git submodule update
-flatpak install -y org.gnome.Sdk/x86_64/50
-flatpak install -y org.freedesktop.Sdk.Extension.rust-stable/x86_64/25.08
+git clone --recurse-submodules https://github.com/flathub/com.github.taiko2k.tauonmb.git
+cd com.github.taiko2k.tauonmb
 ```
 
-and then using:
-
-`flatpak-builder --force-clean --user --install build-dir com.github.taiko2k.tauonmb.json`
-
-Or alternatively:
-
-`flatpak-builder --force-clean --repo=repo build com.github.taiko2k.tauonmb.json; flatpak build-bundle repo com.github.taiko2k.tauonmb.flatpak com.github.taiko2k.tauonmb`
-
-Note that you may need to install the relevant SDK's in addition to the runtimes.
-
-## Maintenance scratchpad
-
-:warning: wip
-
-Using scripts from https://github.com/flatpak/flatpak-builder-tools
-
-#### Bumping up the submodules symlink
-
-TODO, this is needed to update some deps.
-
-#### Generating librespot sources:
-
-Get `Cargo.lock` from librespot repo
-
-`./flatpak-cargo-generator.py Cargo.lock`
-
-#### Generating python sources:
+Build and install it for your user. `--install-deps-from=flathub` fetches the right GNOME SDK and Rust extension automatically:
 
 ```bash
-flatpak-pip-generator \
-	pybind11 pillow \
-	dbus-python \
-	mutagen \
-	PySDL3 \
-	Send2Trash \
-	requests \
-	beautifulsoup4 \
-	PlexAPI \
-	musicbrainzngs \
-	pypresence \
-	setproctitle \
-	unidecode \
-	pulsectl \
-	natsort \
-	tekore \
-	websocket-client \
-	pychromecast \
-	opencc-python-reimplemented \
-	colored_traceback \
-	jxlpy \
-	tidalapi
+flatpak-builder --force-clean --user --install-deps-from=flathub --install build-dir com.github.taiko2k.tauonmb.json
+flatpak run com.github.taiko2k.tauonmb
 ```
 
-`pylast` and some other things are built separately because TODO
+Or build a single-file bundle you can share:
+
+```bash
+flatpak-builder --force-clean --install-deps-from=flathub --repo=repo build-dir com.github.taiko2k.tauonmb.json
+flatpak build-bundle repo tauon.flatpak com.github.taiko2k.tauonmb
+```
+
+## Building a local checkout
+
+The manifest builds a pinned Tauon commit. To test your own changes, edit the `tauonmb-git` module in `com.github.taiko2k.tauonmb.json` and replace its `git` source with your checkout:
+
+```json
+{
+    "type": "dir",
+    "path": "/path/to/your/Tauon"
+}
+```
+
+Then build as above.
+
+> [!NOTE]
+> Since the move to the native launcher, Tauon is built as a wheel and installed into a prefix (see [BUILDING.md](https://github.com/Taiko2k/Tauon/blob/master/BUILDING.md#bundles)). For Flatpak, that means `python -m build --wheel`, then installing the wheel into `/app` and running `/app/bin/tauon`.
