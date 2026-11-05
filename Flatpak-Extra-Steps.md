@@ -6,7 +6,6 @@ Topics covered:
 
  - [Granting file access](#gui-way-using-flatseal) (GUI way with Flatseal)
  - [Granting file access](#granting-file-access) (Terminal way)
- - [Edit with Picard](#edit-with-picard)
  - [Discord Rich Presence](#discord-rich-presence)
 
 
@@ -48,15 +47,6 @@ Run: `flatpak override --user com.github.taiko2k.tauonmb --filesystem=/mnt/mymus
 
 If Tauon is running, close and re-open to apply the change.
 
-## Edit with Picard
-
-In order to be able to use the *Edit with Picard* feature, Tauon needs to be able to run commands on your host system, for this you'll need to grant ***full sandbox escape***. To do so, run:
-
-`flatpak override --user com.github.taiko2k.tauonmb --talk-name=org.freedesktop.Flatpak`
-
-> **Note**: Omit `--user` and run as sudo if Tauon was installed to system rather than user
-
-Note that only ***host*** installed Picard will work. Picard installed using Flatpak will not be detected.
 
 ## Discord Rich Presence
 
